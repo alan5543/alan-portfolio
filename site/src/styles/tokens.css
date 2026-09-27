@@ -1,0 +1,89 @@
+/*
+  World: "Atlas — the living wiki". An encyclopedia article that compiles itself.
+  Ground = the reference page (white / night-wiki slate), ink = wiki ink, link = wiki blue,
+  red link = page not yet written, and ONE committed fluorescent marker = "verified by a source".
+*/
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --chrome: #f8f9fa;
+  --chrome-2: #eaecf0;
+  --rule: #a2a9b1;
+  --rule-soft: #c8ccd1;
+  --ink: #202122;
+  --ink-2: #54595d;
+  --ink-3: #656a70;
+  --link: #3366cc;
+  --link-hover: #4b77d6;
+  --on-link: #ffffff;
+  --link-visited: #6b4ba1;
+  --redlink: #d73333;
+  --marker: #dcff3d;         /* fluorescent highlighter: the one committed accent */
+  --marker-ink: #202122;
+  --add: #006400;            /* revision diff green */
+  --add-bg: #d8f5d0;
+  --del: #b32424;
+  --shadow: 0 1px 2px rgba(32, 33, 34, .06), 0 8px 24px -8px rgba(32, 33, 34, .18);
+  --shadow-lift: 0 2px 4px rgba(32, 33, 34, .08), 0 24px 48px -16px rgba(32, 33, 34, .28);
+
+  --serif: 'Libertinus Serif', 'Linux Libertine', 'Georgia', 'Times', serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --measure: 68ch;
+  --gutter: clamp(16px, 3vw, 32px);
+  --radius: 2px;             /* wiki is square; soft only on floating UI */
+  --radius-float: 10px;
+
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --paper: #101418;
+    --chrome: #161b21;
+    --chrome-2: #202630;
+    --rule: #54595d;
+    --rule-soft: #3a3f46;
+    --ink: #eaecf0;
+    --ink-2: #b1b5ba;
+    --ink-3: #8f959c;
+    --link: #88a3e8;
+    --link-hover: #a8bdf0;
+    --on-link: #101418;
+    --link-visited: #a48fd6;
+    --redlink: #fd7865;
+    --marker: #c6ec1f;
+    --marker-ink: #101418;
+    --add: #7fd67a;
+    --add-bg: #173a1a;
+    --del: #ff8a80;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px -8px rgba(0, 0, 0, .6);
+    --shadow-lift: 0 2px 4px rgba(0, 0, 0, .5), 0 24px 48px -16px rgba(0, 0, 0, .75);
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #101418;
+  --chrome: #161b21;
+  --chrome-2: #202630;
+  --rule: #54595d;
+  --rule-soft: #3a3f46;
+  --ink: #eaecf0;
+  --ink-2: #b1b5ba;
+  --ink-3: #8f959c;
+  --link: #88a3e8;
+  --link-hover: #a8bdf0;
+  --on-link: #101418;
+  --link-visited: #a48fd6;
+  --redlink: #fd7865;
+  --marker: #c6ec1f;
+  --marker-ink: #101418;
+  --add: #7fd67a;
+  --add-bg: #173a1a;
+  --del: #ff8a80;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px -8px rgba(0, 0, 0, .6);
+  --shadow-lift: 0 2px 4px rgba(0, 0, 0, .5), 0 24px 48px -16px rgba(0, 0, 0, .75);
+}

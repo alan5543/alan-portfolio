@@ -1,0 +1,47 @@
+/* ───────────── Figure 2 · BeeverBench ───────────── */
+.bench { padding: 14px 16px 12px; background: var(--paper); color: var(--ink); }
+
+/* segmented toggle */
+.bench-seg { display: flex; padding: 2px; gap: 2px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--chrome); }
+.bench-seg__btn { position: relative; flex: 1 1 0; min-width: 0; min-height: 44px; padding: 0 8px; border: 0; border-radius: var(--radius); background: none; color: var(--ink-2); font-size: .86rem; cursor: pointer; transition: color .2s; }
+.bench-seg__btn:hover { color: var(--ink); }
+.bench-seg__btn:focus-visible { outline-offset: -2px; }
+.bench-seg__btn.is-on { color: var(--ink); font-weight: 600; }
+.bench-seg__ind { position: absolute; inset: 0; background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: 0 1px 2px rgba(0, 0, 0, .06); }
+.bench-seg__label { position: relative; white-space: nowrap; }
+
+.bench .bench-head { margin: 14px 0 8px; max-width: none; font-family: var(--serif); font-size: 1.12rem; line-height: 1.35; min-height: 2.7em; text-wrap: pretty; }
+
+.bench-legend { display: flex; gap: 16px; font-size: .76rem; color: var(--ink-2); margin-bottom: 8px; }
+.bench-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.bench-sw { display: inline-block; width: 14px; height: 10px; background: var(--chrome-2); border: 1px solid var(--rule); border-radius: 1px; }
+.bench-sw--atlas { background: var(--marker); border-color: var(--ink); }
+
+/* plot: bars share one track geometry so the grid lines up */
+.bench-plot { --val: 64px; position: relative; }
+.bench-grid { position: absolute; top: 0; bottom: 38px; left: 0; right: var(--val); pointer-events: none; }
+.bench-grid__line { position: absolute; top: 0; bottom: 0; width: 0; border-left: 1px solid var(--chrome-2); }
+.bench-grid__line.is-zero { border-left-color: var(--rule); }
+
+.bench-rows { position: relative; list-style: none; margin: 0; padding: 0; min-height: calc(4 * 50px + 3 * 8px); display: flex; flex-direction: column; gap: 8px; }
+.bench-row { display: flex; flex-direction: column; gap: 3px; height: 50px; }
+.bench-name { font-size: .84rem; line-height: 1.3; color: var(--ink-2); padding-left: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bench-name.is-atlas { color: var(--ink); font-weight: 600; }
+.bench-track { position: relative; display: block; height: 22px; margin-right: var(--val); }
+.bench-bar { position: absolute; left: 0; top: 0; bottom: 0; display: block; background: var(--chrome-2); border: 1px solid var(--rule); border-left: 0; border-radius: 0 2px 2px 0; }
+.bench-bar--atlas { background: var(--marker); border-color: var(--ink); }
+.bench-val { position: absolute; top: 50%; transform: translateY(-50%); padding-left: 7px; font-size: .84rem; font-weight: 600; color: var(--ink); white-space: nowrap; }
+
+.bench-axis { position: relative; height: 18px; margin: 8px var(--val) 0 0; border-top: 1px solid var(--rule); }
+.bench-axis__tick { position: absolute; top: 3px; transform: translateX(-50%); font-size: .72rem; color: var(--ink-3); white-space: nowrap; }
+.bench-axis__tick:first-child { transform: none; }
+.bench .bench-axis__title { margin: 4px 0 0; max-width: none; font-size: .74rem; color: var(--ink-3); height: 16px; }
+
+.bench .bench-note { margin: 12px 0 0; padding-top: 8px; max-width: none; border-top: 1px solid var(--chrome-2); font-size: .76rem; color: var(--ink-3); }
+
+@media (max-width: 440px) {
+  .bench { padding: 12px 12px 10px; }
+  .bench-seg__btn { font-size: .8rem; padding: 0 4px; }
+  .bench .bench-head { font-size: 1.04rem; min-height: 2.8em; }
+  .bench-plot { --val: 56px; }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-27T00:00:00Z",
+  "title": "Design System: Alan Yang · Atlas",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Reference White", "canonical": "#ffffff", "dark": "#101418", "tonalRamp": ["#101418", "#1a2027", "#2a323b", "#3f4954", "#6b747d", "#9aa1a8", "#d3d6d9", "#ffffff"] },
+      "chrome": { "role": "neutral", "displayName": "Infobox Grey", "canonical": "#f8f9fa", "dark": "#161b21", "tonalRamp": ["#161b21", "#20262d", "#30373f", "#474f58", "#767d84", "#a4a9ae", "#dee0e2", "#f8f9fa"] },
+      "chrome-2": { "role": "neutral", "displayName": "Chrome Divider", "canonical": "#eaecf0", "dark": "#202630" },
+      "rule": { "role": "neutral", "displayName": "Hairline Rule", "canonical": "#a2a9b1", "dark": "#54595d" },
+      "rule-soft": { "role": "neutral", "displayName": "Soft Rule", "canonical": "#c8ccd1", "dark": "#3a3f46" },
+      "ink": { "role": "neutral", "displayName": "Wiki Ink", "canonical": "#202122", "dark": "#eaecf0" },
+      "ink-2": { "role": "neutral", "displayName": "Wiki Ink, Secondary", "canonical": "#54595d", "dark": "#b1b5ba" },
+      "ink-3": { "role": "neutral", "displayName": "Wiki Ink, Tertiary", "canonical": "#656a70", "dark": "#8f959c" },
+      "link": { "role": "primary", "displayName": "Wiki Link Blue", "canonical": "#3366cc", "dark": "#88a3e8" },
+      "link-hover": { "role": "primary", "displayName": "Wiki Link Blue, Hover", "canonical": "#4b77d6", "dark": "#a8bdf0" },
+      "on-link": { "role": "primary", "displayName": "On-Link Text", "canonical": "#ffffff", "dark": "#101418" },
+      "link-visited": { "role": "neutral", "displayName": "Wiki Link, Visited", "canonical": "#6b4ba1", "dark": "#a48fd6" },
+      "redlink": { "role": "semantic", "displayName": "Redlink (Page Not Yet Written)", "canonical": "#d73333", "dark": "#fd7865" },
+      "marker": { "role": "accent", "displayName": "Verified Fluorescent Marker", "canonical": "#dcff3d", "dark": "#c6ec1f" },
+      "marker-ink": { "role": "accent", "displayName": "Text-on-Marker", "canonical": "#202122", "dark": "#101418" },
+      "add": { "role": "semantic", "displayName": "Diff Green (revision add)", "canonical": "#006400", "dark": "#7fd67a" },
+      "add-bg": { "role": "semantic", "displayName": "Diff Green Background", "canonical": "#d8f5d0", "dark": "#173a1a" },
+      "del": { "role": "semantic", "displayName": "Diff Red (revision delete)", "canonical": "#b32424", "dark": "#ff8a80" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The page title only ('Alan Yang'). Real HTML text, never an image, for LCP." },
+      "headline": { "displayName": "Headline", "purpose": "h2 section titles; carries the bottom rule border." },
+      "title": { "displayName": "Title", "purpose": "Serif title set inside boxed chrome: infobox caption, talk-page title, hover-preview titles." },
+      "body": { "displayName": "Body", "purpose": "Article prose, capped at the 68ch measure." },
+      "label": { "displayName": "Label", "purpose": "kbd hints, TOC numbers, feed timestamps, uppercase micro-labels." },
+      "mono": { "displayName": "Mono", "purpose": "Citation hashes, source metadata, physics/spring readouts. Never headings or prose." }
+    },
+    "shadows": [
+      { "name": "shadow", "value": "0 1px 2px rgba(32,33,34,.06), 0 8px 24px -8px rgba(32,33,34,.18)", "purpose": "Resting lift for small floating elements (source-feed chips)." },
+      { "name": "shadow-lift", "value": "0 2px 4px rgba(32,33,34,.08), 0 24px 48px -16px rgba(32,33,34,.28)", "purpose": "Heavier lift for menus, hover previews, the mobile Contents sheet." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "Default site easing: buttons, chips, highlighter draw, citation pop, expandable-row tweens." },
+      { "name": "ease-in-out", "value": "cubic-bezier(.65, 0, .35, 1)", "purpose": "Symmetric transitions." },
+      { "name": "spring-walletdeck", "value": "{ type: 'spring', stiffness: 195, damping: 22, mass: 1 }", "purpose": "The Stamplx app's own single spring — reused for every WalletDeck gesture (drag, lift, snap, stamp). Settles in ~290ms. Do not retune; it is a citation of the real app's physics, not a site-generic spring." },
+      { "name": "spring-atlaspipeline", "value": "{ type: 'spring', stiffness: 240, damping: 32, mass: 0.9 }", "purpose": "Snappier spring for the compile/pipeline figure's stage transitions." },
+      { "name": "spring-beeverbench-indicator", "value": "{ type: 'spring', stiffness: 420, damping: 38 }", "purpose": "Fast segmented-control indicator movement in the BeeverBench chart." },
+      { "name": "spring-beeverbench-segment", "value": "{ type: 'spring', stiffness: 260, damping: 34 }", "purpose": "Segment content swap in the BeeverBench chart." },
+      { "name": "reduced-motion-policy", "value": "global CSS collapses all animation/transition durations to .001ms under prefers-reduced-motion: reduce; Motion-driven figures additionally branch to duration: 0 transitions (see BeeverBenchChart)", "purpose": "Accessibility floor — every new animated component must honor both layers." }
+    ],
+    "breakpoints": [
+      { "name": "toc-collapse", "value": "1100px" },
+      { "name": "lead-collapse", "value": "900px" },
+      { "name": "topbar-compact", "value": "640px" },
+      { "name": "figure-float", "value": "1180px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one filled/solid button variant; carries the navigational link-blue as a fill.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Talk to Alan</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border: 1px solid var(--rule); border-radius: 2px; font-weight: 600; font-size: .94rem; cursor: pointer; transition: background .15s, border-color .15s, transform .15s cubic-bezier(.16,1,.3,1); } .ds-btn:active { transform: translateY(1px); } .ds-btn-primary { background: var(--link); border-color: var(--link); color: var(--on-link); } .ds-btn-primary:hover { background: var(--link-hover); border-color: var(--link-hover); } .ds-btn-primary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }"
+    },
+    {
+      "name": "Default Button",
+      "kind": "button",
+      "refersTo": "button-default",
+      "description": "The ghost/chrome button used for secondary actions (Résumé, theme toggle).",
+      "html": "<button class=\"ds-btn ds-btn-default\">Résumé</button>",
+      "css": ".ds-btn-default { background: var(--chrome); border-color: var(--rule); color: var(--ink); } .ds-btn-default:hover { background: var(--chrome-2); border-color: var(--ink-3); } .ds-btn-default:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }"
+    },
+    {
+      "name": "Citation + Wikilink",
+      "kind": "custom",
+      "refersTo": "wiki-grammar",
+      "description": "The core wiki grammar: a superscript citation and an internal wikilink, including the honest redlink state for a page that doesn't exist yet.",
+      "html": "<p class=\"ds-p\">Atlas is an agentic memory layer<sup class=\"ds-cite\"><a href=\"#ref-1\">[1]</a></sup>, built by <a class=\"ds-wikilink\" href=\"#beever-ai\">Beever AI</a> and cited by <a class=\"ds-wikilink ds-redlink\">a page not yet written</a>.</p>",
+      "css": ".ds-p { font-size: 1rem; color: var(--ink); max-width: 68ch; } .ds-cite { font-size: .68em; line-height: 0; margin-left: 1px; } .ds-cite a { padding: 0 1px; border-radius: 3px; color: var(--link); } .ds-wikilink { color: var(--link); text-decoration: none; } .ds-wikilink:hover { color: var(--link-hover); text-decoration: underline; } .ds-redlink { color: var(--redlink); cursor: help; } .ds-redlink:hover { text-decoration: underline dotted; }"
+    },
+    {
+      "name": "Verified Highlighter",
+      "kind": "custom",
+      "refersTo": "highlighter-mark",
+      "description": "The one committed accent: a fluorescent highlighter drawn across a claim once it's confirmed. This is the system's only saturated color — see The One Marker Rule.",
+      "html": "<p class=\"ds-p\">Atlas answered <mark class=\"ds-hl ds-hl-on\">72% of questions correctly against 37%</mark> for a reranked RAG baseline.</p>",
+      "css": ".ds-hl { color: inherit; background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 60% / 0% 92%; padding: 0 .14em; margin: 0 -.04em; border-radius: .12em .22em .16em .26em; transition: background-size .9s cubic-bezier(.16,1,.3,1), color .35s; } .ds-hl-on { background-size: 100% 92%; color: var(--marker-ink); }"
+    },
+    {
+      "name": "Infobox Row",
+      "kind": "card",
+      "refersTo": "infobox",
+      "description": "A single label/value row from the Wikipedia-style vertical fact table.",
+      "html": "<table class=\"ds-infobox\"><tbody><tr><th scope=\"row\">Employer</th><td><a class=\"ds-wikilink\" href=\"#\">Beever AI</a></td></tr></tbody></table>",
+      "css": ".ds-infobox { width: 100%; border: 1px solid var(--rule); background: var(--chrome); border-collapse: collapse; font-size: .86rem; line-height: 1.45; } .ds-infobox th, .ds-infobox td { padding: 5px 8px; vertical-align: top; text-align: left; border-top: 1px solid var(--chrome-2); } .ds-infobox th { font-weight: 700; width: 36%; white-space: nowrap; }"
+    },
+    {
+      "name": "Source Feed Chip",
+      "kind": "card",
+      "refersTo": "chip",
+      "description": "A transient floating card in the lead's live source feed — the one place a 6px radius and a shadow are used instead of the wiki's 2px/border convention.",
+      "html": "<div class=\"ds-chip\"><span class=\"ds-chip-host\">pr-newswire.com</span><span class=\"ds-chip-line\">Beever AI open-sources Atlas…</span></div>",
+      "css": ".ds-chip { display: flex; flex-direction: column; gap: 2px; padding: 9px 11px; background: var(--chrome); border: 1px solid var(--rule-soft); border-radius: 6px; box-shadow: 0 1px 2px rgba(32,33,34,.06), 0 8px 24px -8px rgba(32,33,34,.18); } .ds-chip-host { font-size: .7rem; color: var(--ink-3); } .ds-chip-line { font-size: .86rem; line-height: 1.35; color: var(--ink); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Living Wiki",
+    "overview": "The site is the reference page Alan's own agent-memory system would compile about him: a Wikipedia-shaped article, not a portfolio grid. It refuses the dark dev-portfolio hero and card-of-projects layout on principle — every surface is reference white (or night-wiki slate in dark mode), wiki ink, wiki-link blue, and one fluorescent highlighter reserved for the moment a claim is verified. Libertinus Serif carries titles the way an encyclopedia would set them; a system sans body carries prose; mono is rationed to sources, hashes, and tabular numbers. The tone is documentary, not promotional: claims are cited, unfinished pages are honest red links, and depth is proven by evidence sitting right next to the sentence that makes the claim, never by adjectives alone.\n\nDensity follows Wikipedia's own: a sticky Contents rail, a wide flowing article column, floated thumbnail figures, an infobox fact table, a References section in newspaper columns. Motion is restrained and citational rather than decorative — text reveals as sources 'compile' into it, citations pop once when they resolve, and the highlighter draws itself across a claim the first time it scrolls into view. The one deliberate exception is the Stamplx figure, which imports its host app's own interaction physics (its signature spring) because that spring is the evidence being cited.",
+    "keyCharacteristics": [
+      "Reference-page chrome: white paper, grey infobox/table backgrounds, hairline rules, square corners.",
+      "One accent, doctrinally: the fluorescent marker, never a second brand color.",
+      "Serif display type over a sans body, with a sans-bold (not serif) third tier for subsection headings.",
+      "Mono is a citation device, not a UI font.",
+      "Every claim is cited (<Cite>) and every load-bearing number or phrase is highlighted (<Mark>) the first time it's read.",
+      "Unbuilt or unlaunched things stay honestly red-linked rather than hidden or oversold."
+    ],
+    "rules": [
+      { "name": "The One Marker Rule", "body": "The palette carries exactly one saturated, attention-grabbing color: marker. It is spent on verified claims, the live compiling pulse dot, the active-Contents indicator, and confidence/status dots inside figures — never on a second brand hue, a CTA glow, or a decorative gradient.", "section": "colors" },
+      { "name": "The Frame/Face Split", "body": "Interactive figures render their frame entirely in root tokens so a figure never looks like a foreign embed. Inside that frame, a figure may render a face that is a literal reproduction of the thing being cited (e.g. WalletDeck's card faces keep Stamplx's own brand colors), because the face's fidelity to the real product is the evidence. Never let a face's local palette leak outward into the frame.", "section": "colors" },
+      { "name": "The Mono-Is-Evidence Rule", "body": "Mono only appears next to something verifiable — a hash, a timestamp, a measured number, a source. It never substitutes for a UI font or a techy label.", "section": "typography" },
+      { "name": "The Flat-Chrome Rule", "body": "If it's part of the reference page (infobox, tables, article body, figure frames), it's flat and bordered. If it floats above the page (menu, preview, sheet, a lifted wallet card), it takes a shadow token. Never add a shadow to at-rest wiki chrome to give it presence.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do spend the one marker accent for 'verified' / 'live' meaning only (highlighter, compile pulse, active-TOC dot, figure confidence dots) — never introduce a second saturated color.",
+      "Do keep wiki chrome flat and square (2px radius, borders not shadows); reserve the 10px float radius and shadow tokens for floating layers only.",
+      "Do cite every factual claim with <Cite> and highlight the load-bearing phrase with <Mark> the first time it's read.",
+      "Do render unbuilt/unlaunched things as honest redlinks (or explicit pre-launch/in-house labelling) rather than omitting or overselling them.",
+      "Do give each interactive figure its own scoped CSS file and local custom properties for figure-specific chrome, while still inheriting root tokens for the frame.",
+      "Do respect prefers-reduced-motion at both the global CSS layer and inside Motion-driven figures with an explicit reduced branch."
+    ],
+    "donts": [
+      "Don't add a second accent color (a brand hue, a CTA glow, a decorative gradient) — the marker is the only one, by doctrine.",
+      "Don't repurpose add/add-bg/del as generic success/error colors; they mean 'revision diff' and are scoped to Revision History.",
+      "Don't put a shadow on at-rest wiki chrome (infobox, tables, article body) — depth there is a border, not a shadow.",
+      "Don't promote a figure's local face palette (e.g. WalletDeck's Stamplx brand colors) into site-wide tokens.",
+      "Don't set h3 in the serif — the subsection tier is intentionally sans-bold, breaking the serif ladder on purpose.",
+      "Don't invent kickers/eyebrows, icon fonts, or hard offset (neobrutalist) shadows — icons are hand-built inline SVGs and every shadow in the system is a soft ambient pair."
+    ]
+  }
+}
