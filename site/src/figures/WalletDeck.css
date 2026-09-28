@@ -2,9 +2,13 @@
 .deck-wrap { container-type: inline-size; background: var(--paper); }
 .deck {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) min(360px, 100%) minmax(0, 1fr);
-  grid-template-areas: 'legend stage panel';
-  gap: 32px;
+  /* the phone stage is the hero; controls and a compact legend share one column beside it */
+  grid-template-columns: min(360px, 100%) minmax(0, 300px);
+  grid-template-areas: 'stage panel' 'stage legend';
+  grid-template-rows: auto 1fr;
+  justify-content: center;
+  column-gap: 44px;
+  row-gap: 0;
   align-items: start;
   padding: 28px 24px 30px;
   background: var(--paper);
@@ -54,7 +58,7 @@
   text-align: left;
   color: var(--deck-fg);
   background:
-    radial-gradient(130% 90% at 14% -10%, rgba(255, 255, 255, .17), rgba(255, 255, 255, 0) 58%),
+    radial-gradient(130% 90% at 14% -10%, rgba(255, 255, 255, .10), rgba(255, 255, 255, 0) 58%),
     linear-gradient(168deg, var(--deck-bg2), var(--deck-bg) 62%);
   box-shadow:
     inset 0 0 0 1px var(--deck-edge),
@@ -111,7 +115,7 @@
   align-items: center;
   gap: 8px;
   min-height: 18px;
-  font-size: .74rem;
+  font-size: .76rem;
   line-height: 1;
   color: var(--deck-sub);
   white-space: nowrap;
@@ -125,7 +129,7 @@
   border-radius: 999px;
   background: #f2c14e;
   color: #3a2900;
-  font-size: .68rem;
+  font-size: .75rem;
   font-weight: 700;
   letter-spacing: .005em;
   box-shadow: 0 1px 2px rgba(0, 0, 0, .22), inset 0 1px 0 rgba(255, 255, 255, .45);
@@ -165,7 +169,7 @@
 .deck-slot--empty {
   border: 1.5px dashed var(--deck-ring);
   color: var(--deck-ring);
-  font-size: .66rem;
+  font-size: .75rem;
   font-weight: 600;
 }
 .deck-slot--wrap { position: relative; }
@@ -191,18 +195,19 @@
   line-height: 1.3;
 }
 .deck-reward__text { min-width: 0; font-weight: 600; }
-.deck-reward__k { display: block; font-size: .7rem; font-weight: 500; color: var(--deck-sub); margin-bottom: 1px; }
+.deck-reward__k { display: block; font-size: .75rem; font-weight: 500; color: var(--deck-sub); margin-bottom: 1px; }
 .deck-card__mark { display: block; flex: none; opacity: .38; margin-bottom: 2px; }
 
 /* ── side panels ── */
-.deck-legend { grid-area: legend; justify-self: end; max-width: 230px; padding-top: 52px; }
-.deck-wrap .deck-legend__title { margin: 0 0 8px; font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); }
-.deck-keys { margin: 0; display: grid; gap: 9px; font-size: .84rem; line-height: 1.4; }
-.deck-keys > div { padding-top: 9px; border-top: 1px solid var(--chrome-2); }
+.deck-legend { grid-area: legend; min-width: 0; padding-top: 22px; }
+.deck-wrap .deck-legend__title { margin: 0 0 6px; font-family: var(--serif); font-size: 1rem; font-weight: 600; color: var(--ink); }
+.deck-keys { margin: 0; display: grid; font-size: .82rem; line-height: 1.45; border-top: 1px solid var(--chrome-2); }
+.deck-keys > div { display: grid; grid-template-columns: 7.2em minmax(0, 1fr); column-gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--chrome-2); }
 .deck-keys dt { font-weight: 700; color: var(--ink); }
-.deck-keys dd { margin: 1px 0 0; color: var(--ink-2); }
+.deck-keys dd { margin: 0; color: var(--ink-2); }
+:root[data-lang^="zh"] .deck-keys { line-height: 1.6; }
 
-.deck-panel { grid-area: panel; max-width: 250px; padding-top: 52px; }
+.deck-panel { grid-area: panel; min-width: 0; padding-top: 52px; }
 .deck-actions { display: grid; gap: 8px; }
 .deck-btn {
   display: inline-flex;
@@ -238,7 +243,7 @@
   border: 1px solid var(--chrome-2);
   background: var(--chrome);
   font-family: var(--mono);
-  font-size: .7rem;
+  font-size: .8rem;
   line-height: 1.6;
   color: var(--ink-2);
   font-variant-numeric: tabular-nums;
@@ -257,27 +262,16 @@
   box-shadow: 0 0 0 1px var(--ink-3);
 }
 
-/* ── narrower bodies: stage first, controls under it, legend last ── */
-@container (max-width: 860px) {
-  .deck {
-    grid-template-columns: min(360px, 100%) minmax(0, 250px);
-    grid-template-areas: 'stage panel' 'stage legend';
-    justify-content: center;
-    column-gap: 28px;
-    row-gap: 0;
-  }
-  .deck-legend { justify-self: start; padding-top: 22px; }
-}
-@container (max-width: 640px) {
+/* ── narrow bodies: stage, then controls, then the legend ── */
+@container (max-width: 700px) {
   .deck {
     grid-template-columns: min(360px, 100%);
+    grid-template-rows: none;
     grid-template-areas: 'stage' 'panel' 'legend';
     padding: 12px 0 20px;
     row-gap: 20px;
   }
-  .deck-panel, .deck-legend { max-width: none; width: 100%; padding-top: 0; justify-self: stretch; }
-  .deck-panel { padding: 0 2px; }
-  .deck-legend { padding: 0 2px; }
+  .deck-panel, .deck-legend { width: 100%; padding: 0 2px; justify-self: stretch; }
   .deck-actions { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
   .deck-actions .deck-btn--primary { grid-column: 1 / -1; justify-content: center; }
   .deck-btn { justify-content: center; white-space: nowrap; padding: 0 12px; }

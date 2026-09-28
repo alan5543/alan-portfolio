@@ -1,0 +1,799 @@
+{
+  "source": "site/src/data/content.ts",
+  "exportedAt": "2026-09-28T04:58:42.538Z",
+  "facts": [
+    {
+      "id": "f01",
+      "text": {
+        "en": "Alan Yang is an AI Research Engineer at Beever AI in Toronto, since February 2026.",
+        "zh-Hant": "Alan Yang 自 2026 年 2 月起在多倫多的 Beever AI 擔任 AI 研究工程師。",
+        "zh-Hans": "Alan Yang 自 2026 年 2 月起在多伦多的 Beever AI 担任 AI 研究工程师。"
+      },
+      "refs": [
+        2,
+        20
+      ],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
+        },
+        {
+          "id": "beever-ai",
+          "name": "Beever AI"
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "text": {
+        "en": "He is the lead engineer and top contributor of Beever Atlas, with 573 of 677 commits on the open-source repository.",
+        "zh-Hant": "他是 Beever Atlas 的工程負責人及最大貢獻者：開源代碼庫的 677 次提交中，573 次出自他手。",
+        "zh-Hans": "他是 Beever Atlas 的工程负责人和头号贡献者：开源代码仓库的 677 次提交中，573 次出自他手。"
+      },
+      "refs": [
+        1
+      ],
+      "entities": [
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "text": {
+        "en": "Beever Atlas has 448 GitHub stars and was announced by PR Newswire and syndicated to Yahoo Finance in May 2026.",
+        "zh-Hant": "Beever Atlas 已獲 448 個 GitHub 星標；2026 年 5 月經 PR Newswire 正式發布，並由 Yahoo Finance 轉載。",
+        "zh-Hans": "Beever Atlas 已获得 448 个 GitHub 星标，并于 2026 年 5 月通过 PR Newswire 发布，由 Yahoo Finance 转载。"
+      },
+      "refs": [
+        1,
+        2,
+        3
+      ],
+      "entities": [
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "text": {
+        "en": "Atlas distils team chats and documents from 15+ sources into vector (Weaviate), graph (Neo4j) and wiki memory with a multi-agent Google ADK pipeline.",
+        "zh-Hant": "Atlas 以 Google ADK 構建的多智能體管線，把來自 15 個以上來源的團隊聊天與文件，提煉成向量（Weaviate）、圖譜（Neo4j）及維基三種記憶。",
+        "zh-Hans": "Atlas 借助基于 Google ADK 的多智能体流水线，把来自 15 个以上来源的团队聊天与文档，提炼成向量（Weaviate）、图谱（Neo4j）和维基三种记忆。"
+      },
+      "refs": [
+        1
+      ],
+      "entities": [
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        },
+        {
+          "id": "weaviate",
+          "name": "Weaviate"
+        },
+        {
+          "id": "neo4j",
+          "name": "Neo4j"
+        },
+        {
+          "id": "adk",
+          "name": "Google ADK"
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "text": {
+        "en": "On BeeverBench, an in-house 92-question eval, Atlas scored 72% accuracy vs 37% for a reranked-RAG baseline, and 67% vs 10% on multi-hop questions.",
+        "zh-Hant": "在內部評測 BeeverBench（共 92 題）中，Atlas 準確率達 72%，經重排序的 RAG 基線為 37%；多跳問題則為 67% 對 10%。",
+        "zh-Hans": "在内部评测 BeeverBench（共 92 题）上，Atlas 准确率为 72%，经重排序的 RAG 基线为 37%；多跳问题则为 67% 对 10%。"
+      },
+      "refs": [
+        6
+      ],
+      "entities": [
+        {
+          "id": "beeverbench",
+          "name": "BeeverBench"
+        },
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        }
+      ]
+    },
+    {
+      "id": "f06",
+      "text": {
+        "en": "Atlas enforces per-fact ACLs that mirror each source’s sharing rules; adversarial access tests found no leaks.",
+        "zh-Hant": "Atlas 的存取控制（ACL）細至每項事實，並沿用各來源的共享規則；對抗式存取測試未發現任何洩漏。",
+        "zh-Hans": "Atlas 的访问控制（ACL）细化到每条事实，并沿用各来源的共享规则；对抗式访问测试未发现任何泄露。"
+      },
+      "refs": [
+        7
+      ],
+      "entities": [
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        }
+      ]
+    },
+    {
+      "id": "f07",
+      "text": {
+        "en": "Atlas ships an MCP server so Claude Code and Cursor can use it as long-term memory; it is listed on the Official MCP Registry.",
+        "zh-Hant": "Atlas 提供 MCP 伺服器，Claude Code 與 Cursor 可直接把它當作長期記憶；該伺服器已登上官方 MCP Registry。",
+        "zh-Hans": "Atlas 提供 MCP 服务器，Claude Code 与 Cursor 可直接把它当作长期记忆；该服务器已收录于官方 MCP Registry。"
+      },
+      "refs": [
+        5,
+        1
+      ],
+      "entities": [
+        {
+          "id": "mcp",
+          "name": "Model Context Protocol"
+        },
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        }
+      ]
+    },
+    {
+      "id": "f08",
+      "text": {
+        "en": "Alan co-founded Stamplx in January 2026 and is its CTO and sole engineer. Stamplx has launched; its App Store release is coming soon.",
+        "zh-Hant": "Alan 於 2026 年 1 月聯合創辦 Stamplx，擔任技術總監兼唯一工程師。Stamplx 已正式推出，App Store 版即將上架。",
+        "zh-Hans": "Alan 于 2026 年 1 月联合创立 Stamplx，担任 CTO 兼唯一工程师。Stamplx 已正式上线，App Store 版即将上架。"
+      },
+      "refs": [
+        8
+      ],
+      "entities": [
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        }
+      ]
+    },
+    {
+      "id": "f09",
+      "text": {
+        "en": "Stamplx’s customer and merchant apps run on iOS, Android, iPad and web from one React Native (New Architecture) + Expo codebase with 86 screens.",
+        "zh-Hant": "Stamplx 的顧客端與商戶端應用共用一套 React Native（New Architecture）+ Expo 代碼庫，共 86 個畫面，覆蓋 iOS、Android、iPad 及網頁。",
+        "zh-Hans": "Stamplx 的顾客端与商户端应用基于一套 React Native（New Architecture）+ Expo 代码库，共 86 个页面，覆盖 iOS、Android、iPad 和 Web。"
+      },
+      "refs": [
+        8
+      ],
+      "entities": [
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        },
+        {
+          "id": "rn",
+          "name": "React Native"
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "text": {
+        "en": "Frame-level profiling of the Stamplx wallet deck cut gesture stalls from 550ms to 43ms and card-open latency from 729ms to 419ms.",
+        "zh-Hant": "逐幀剖析 Stamplx 錢包卡組後，手勢卡頓由 550 ms 降至 43 ms，開卡延遲由 729 ms 縮短至 419 ms。",
+        "zh-Hans": "逐帧分析 Stamplx 钱包卡组后，手势卡顿从 550 ms 降至 43 ms，开卡延迟从 729 ms 缩短至 419 ms。"
+      },
+      "refs": [
+        9
+      ],
+      "entities": [
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        },
+        {
+          "id": "reanimated",
+          "name": "Reanimated"
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "text": {
+        "en": "Stamplx stamps are fraud-resistant: rotating one-time QR codes block replay and screenshot abuse; the backend is multi-tenant PostgreSQL with row-level security.",
+        "zh-Hant": "Stamplx 的蓋章機制可防作弊：輪換的一次性 QR 碼杜絕重放及截圖濫用；後端採用多租戶 PostgreSQL，並啟用行級安全。",
+        "zh-Hans": "Stamplx 的盖章机制可防作弊：轮换的一次性二维码杜绝重放和截图滥用；后端采用多租户 PostgreSQL，并启用行级安全。"
+      },
+      "refs": [
+        8
+      ],
+      "entities": [
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "text": {
+        "en": "Stamplx is gated by about 3,400 automated tests, built with parallel Claude Code agents under human review.",
+        "zh-Hant": "Stamplx 由約 3,400 項自動化測試把關；開發由多個 Claude Code 智能體並行完成，並經人工審查。",
+        "zh-Hans": "Stamplx 由约 3,400 项自动化测试把关；开发由多个 Claude Code 智能体并行完成，并经人工审查。"
+      },
+      "refs": [
+        9
+      ],
+      "entities": [
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        }
+      ]
+    },
+    {
+      "id": "f13",
+      "text": {
+        "en": "As a McGill Research Assistant, Alan led BotOrNot: a fine-tuned Phi-3.5-mini (3.8B) raised GPT-4o bot-detector evasion from 4% to 34%; presented at Mila.",
+        "zh-Hant": "擔任麥基爾大學研究助理期間，Alan 主導 BotOrNot：經微調的 Phi-3.5-mini（3.8B）將 GPT-4o 機器人偵測器的規避率由 4% 提升至 34%，成果於 Mila 發表。",
+        "zh-Hans": "担任麦吉尔大学研究助理期间，Alan 主导了 BotOrNot：经过微调的 Phi-3.5-mini（3.8B）将 GPT-4o 机器人检测器的规避率从 4% 提升至 34%，成果在 Mila 发表。"
+      },
+      "refs": [
+        10
+      ],
+      "entities": [
+        {
+          "id": "botornot",
+          "name": "BotOrNot"
+        },
+        {
+          "id": "mcgill",
+          "name": "McGill University"
+        },
+        {
+          "id": "phi",
+          "name": "Phi-3.5-mini"
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "text": {
+        "en": "He built McGill UAsk, a Slack-style course platform (React, Node.js, MongoDB) with WebSocket notifications and role-based access.",
+        "zh-Hant": "他開發了 McGill UAsk，一個 Slack 風格的課程平台（React、Node.js、MongoDB），具備 WebSocket 通知及基於角色的存取控制。",
+        "zh-Hans": "他开发了 McGill UAsk，一个 Slack 风格的课程平台（React、Node.js、MongoDB），支持 WebSocket 通知和基于角色的访问控制。"
+      },
+      "refs": [
+        11
+      ],
+      "entities": [
+        {
+          "id": "uask",
+          "name": "McGill UAsk"
+        },
+        {
+          "id": "mcgill",
+          "name": "McGill University"
+        }
+      ]
+    },
+    {
+      "id": "f15",
+      "text": {
+        "en": "At Lalamove he shipped features for the Android Driver app (Google Play, 20+ markets) and led a Java-to-Kotlin refactor that cut crashes 30% and raised coverage to 85%.",
+        "zh-Hant": "在 Lalamove，他為 Android 司機應用（Google Play，20+ 個市場）開發功能，並主導由 Java 遷移至 Kotlin 的重構，使崩潰減少 30%，測試覆蓋率提升至 85%。",
+        "zh-Hans": "在 Lalamove，他为 Android 司机端应用（Google Play，20+ 个市场）交付功能，并主导从 Java 到 Kotlin 的重构，使崩溃减少 30%，测试覆盖率提升至 85%。"
+      },
+      "refs": [
+        12
+      ],
+      "entities": [
+        {
+          "id": "lalamove",
+          "name": "Lalamove"
+        },
+        {
+          "id": "kotlin",
+          "name": "Kotlin"
+        }
+      ]
+    },
+    {
+      "id": "f16",
+      "text": {
+        "en": "At Solos Alan developed the whole Solos AirGo smart-glasses app (Swift and Kotlin, with Bluetooth Low Energy), trained a CNN that recognises motion from IMU sensor data for posture coaching, and led a 4-person team to the CES 2022 demo.",
+        "zh-Hant": "在 Solos，Alan 開發了整個 Solos AirGo 智能眼鏡應用（Swift 及 Kotlin，配合低功耗藍牙），以 IMU 感測器數據訓練 CNN 動作識別模型用於姿勢指導，並帶領四人團隊完成 CES 2022 展示。",
+        "zh-Hans": "在 Solos，Alan 开发了整个 Solos AirGo 智能眼镜应用（Swift 及 Kotlin，配合低功耗蓝牙），用 IMU 传感器数据训练 CNN 动作识别模型用于姿势指导，并带领四人团队完成 CES 2022 演示。"
+      },
+      "refs": [
+        13
+      ],
+      "entities": [
+        {
+          "id": "solos",
+          "name": "Solos"
+        },
+        {
+          "id": "swift",
+          "name": "Swift"
+        },
+        {
+          "id": "kotlin",
+          "name": "Kotlin"
+        }
+      ]
+    },
+    {
+      "id": "f17",
+      "text": {
+        "en": "He holds an M.Sc. in Computer Science from McGill (GPA 3.92/4.0) and a First Class B.Eng. from CityU, ranked 2 of 80.",
+        "zh-Hant": "他持有麥基爾大學計算機科學碩士學位（GPA 3.92/4.0），以及香港城市大學一級榮譽工程學士學位，80 人中排名第 2。",
+        "zh-Hans": "他拥有麦吉尔大学计算机科学硕士学位（GPA 3.92/4.0），以及香港城市大学一等荣誉工学学士学位，80 人中排名第 2。"
+      },
+      "refs": [
+        17,
+        18
+      ],
+      "entities": [
+        {
+          "id": "mcgill",
+          "name": "McGill University"
+        },
+        {
+          "id": "cityu",
+          "name": "City University of Hong Kong"
+        }
+      ]
+    },
+    {
+      "id": "f18",
+      "text": {
+        "en": "EduMate is the voice AI behind 60AI, a pocket-sized AI learning device made with 60pins HK for Hong Kong schools: a student presses one button, asks aloud, and hears the answer in Cantonese, Mandarin or English. Alan is its AI Architect; it is deployed in Hong Kong secondary schools.",
+        "zh-Hant": "EduMate 是 60AI 背後的語音 AI。60AI 是與 60pins HK 合作、為香港學校打造的袖珍 AI 學習機：學生按一下按鈕、開口提問，就會聽到粵語、普通話或英語的回答。Alan 擔任其 AI 架構師，產品已在香港中學投入使用。",
+        "zh-Hans": "EduMate 是 60AI 背后的语音 AI。60AI 是与 60pins HK 合作、为香港学校打造的袖珍 AI 学习机：学生按一下按钮、开口提问，就会听到粤语、普通话或英语的回答。Alan 担任其 AI 架构师，产品已在香港中学投入使用。"
+      },
+      "refs": [],
+      "entities": [
+        {
+          "id": "edumate",
+          "name": "EduMate"
+        }
+      ]
+    },
+    {
+      "id": "f20",
+      "text": {
+        "en": "Alan is an AI Engineer who builds AI products end to end: agent memory, LLM systems, and mobile apps.",
+        "zh-Hant": "Alan 是 AI 工程師，從構思到上線一手打造 AI 產品：智能體記憶、LLM 系統及手機應用。",
+        "zh-Hans": "Alan 是 AI 工程师，从构思到上线一手打造 AI 产品：智能体记忆、LLM 系统和移动应用。"
+      },
+      "refs": [
+        20
+      ],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
+        }
+      ]
+    },
+    {
+      "id": "f21",
+      "text": {
+        "en": "He has shipped software professionally since 2021, across Solos, Lalamove, McGill, Beever AI and Stamplx.",
+        "zh-Hant": "他自 2021 年起從事專業軟件開發，經歷包括 Solos、Lalamove、麥基爾大學、Beever AI 及 Stamplx。",
+        "zh-Hans": "他自 2021 年起从事专业软件开发，经历涵盖 Solos、Lalamove、麦吉尔大学、Beever AI 和 Stamplx。"
+      },
+      "refs": [
+        20
+      ],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
+        }
+      ]
+    },
+    {
+      "id": "f22",
+      "text": {
+        "en": "He is based in Toronto and open to remote work and relocation.",
+        "zh-Hant": "他常駐多倫多，可遠程工作，亦願意遷居。",
+        "zh-Hans": "他常驻多伦多，可远程办公，也接受异地入职。"
+      },
+      "refs": [
+        20
+      ],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
+        },
+        {
+          "id": "toronto",
+          "name": "Toronto"
+        }
+      ]
+    },
+    {
+      "id": "f23",
+      "text": {
+        "en": "For work authorization, availability or compensation, Atlas has no source; ask Alan directly through Contact.",
+        "zh-Hant": "關於工作許可、到職時間或薪酬，Atlas 沒有相關來源；請透過「聯絡」直接詢問 Alan。",
+        "zh-Hans": "关于工作许可、到岗时间或薪酬，Atlas 没有相关来源；请通过“联系”直接询问 Alan。"
+      },
+      "refs": [],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
+        }
+      ]
+    },
+    {
+      "id": "f24",
+      "text": {
+        "en": "His React Native work is Stamplx (2026): customer and merchant apps from one React Native + Expo codebase. Earlier mobile work was native: the Lalamove Android Driver app in Kotlin and Java (2022–23), and the Solos AirGo app in Swift and Kotlin (2021–22).",
+        "zh-Hant": "他以 React Native 開發的產品是 Stamplx（2026 年）：顧客端與商戶端應用共用一套 React Native + Expo 代碼。更早的手機應用則是原生開發：以 Kotlin 及 Java 開發 Lalamove 的 Android 司機應用（2022–23 年），以 Swift 及 Kotlin 開發 Solos AirGo 應用（2021–22 年）。",
+        "zh-Hans": "他用 React Native 开发的产品是 Stamplx（2026 年）：顾客端与商户端应用共用一套 React Native + Expo 代码。更早的移动应用则是原生开发：用 Kotlin 和 Java 开发 Lalamove 的 Android 司机端应用（2022–23 年），用 Swift 和 Kotlin 开发 Solos AirGo 应用（2021–22 年）。"
+      },
+      "refs": [
+        8,
+        12,
+        13
+      ],
+      "entities": [
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        },
+        {
+          "id": "rn",
+          "name": "React Native"
+        },
+        {
+          "id": "lalamove",
+          "name": "Lalamove"
+        },
+        {
+          "id": "solos",
+          "name": "Solos"
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "text": {
+        "en": "Beever Atlas, the LLM memory system he leads, is open-source software running in production deployments; its MCP server is listed on the Official MCP Registry.",
+        "zh-Hant": "Beever Atlas 是他主導開發的 LLM 記憶系統，已開源，並在生產環境中運行；其 MCP 伺服器已登上官方 MCP Registry。",
+        "zh-Hans": "Beever Atlas 是他主导开发的 LLM 记忆系统，已开源，并在生产环境中运行；其 MCP 服务器已收录于官方 MCP Registry。"
+      },
+      "refs": [
+        1,
+        5
+      ],
+      "entities": [
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        },
+        {
+          "id": "mcp",
+          "name": "Model Context Protocol"
+        }
+      ]
+    },
+    {
+      "id": "f26",
+      "text": {
+        "en": "On seniority: he has shipped software professionally since 2021, leads engineering on Beever Atlas and is CTO of Stamplx.",
+        "zh-Hant": "關於資歷：他自 2021 年起從事專業軟件工作，主導 Beever Atlas 的工程開發，並擔任 Stamplx 技術總監。",
+        "zh-Hans": "关于资历：他自 2021 年起从事专业软件工作，主导 Beever Atlas 的工程研发，并担任 Stamplx 的 CTO。"
+      },
+      "refs": [
+        20,
+        1,
+        8
+      ],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "text": {
+        "en": "Why hire Alan: he builds AI products end to end. He leads engineering on Beever Atlas (573 of 677 commits; 72% vs 37% for a reranked-RAG baseline on BeeverBench), and as Stamplx’s CTO and sole engineer he built and launched customer and merchant apps for four platforms from one React Native codebase.",
+        "zh-Hant": "為什麼要聘請 Alan：他能從構思到上線，一手打造 AI 產品。他主導 Beever Atlas 的工程開發（677 次提交中 573 次出自他手；BeeverBench 準確率 72%，重排序 RAG 基線僅 37%）；身為 Stamplx 技術總監兼唯一工程師，他以一套 React Native 代碼打造並推出顧客端與商戶端應用，覆蓋四個平台。",
+        "zh-Hans": "为什么要聘请 Alan：他能从构思到上线，一手打造 AI 产品。他主导 Beever Atlas 的工程研发（677 次提交中 573 次出自他手；BeeverBench 准确率 72%，重排序 RAG 基线仅 37%）；作为 Stamplx 的 CTO 兼唯一工程师，他用一套 React Native 代码打造并上线了顾客端与商户端应用，覆盖四个平台。"
+      },
+      "refs": [
+        1,
+        6,
+        8
+      ],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
+        },
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        },
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        }
+      ]
+    },
+    {
+      "id": "f28",
+      "text": {
+        "en": "The hardest AI problem Alan solved on Beever Atlas was making answers trustworthy: every fact keeps its source and access rules, retrieval cites each answer and abstains when the evidence is missing, and adversarial access tests found no permission leaks.",
+        "zh-Hant": "Alan 在 Beever Atlas 解決過最難的 AI 問題，是讓答案值得信任：每項事實都保留來源及存取權限，檢索時每個答案都附引用，證據不足時會拒答；對抗式存取測試沒有發現權限洩漏。",
+        "zh-Hans": "Alan 在 Beever Atlas 解决过最难的 AI 问题，是让答案值得信任：每条事实都保留来源及访问权限，检索时每个答案都附引用，证据不足时会拒答；对抗式访问测试没有发现权限泄露。"
+      },
+      "refs": [
+        1,
+        7
+      ],
+      "entities": [
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        }
+      ]
+    },
+    {
+      "id": "f29",
+      "text": {
+        "en": "The hardest mobile problem Alan solved was on Stamplx: he profiled the Apple Wallet–style card deck frame by frame and cut gesture stalls from 550 ms to 43 ms and card-open time from 729 ms to 419 ms.",
+        "zh-Hant": "Alan 解決過最難的手機應用問題在 Stamplx：他逐幀剖析 Apple Wallet 風格的卡片堆疊，把手勢卡頓由 550 ms 降至 43 ms，卡片展開時間由 729 ms 降至 419 ms。",
+        "zh-Hans": "Alan 解决过最难的移动端问题在 Stamplx：他逐帧剖析 Apple Wallet 风格的卡片堆叠，把手势卡顿从 550 ms 降至 43 ms，卡片展开时间从 729 ms 降至 419 ms。"
+      },
+      "refs": [
+        9
+      ],
+      "entities": [
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        }
+      ]
+    },
+    {
+      "id": "f30",
+      "text": {
+        "en": "Alan’s biggest impact so far is Beever Atlas: an open-source agent memory platform with 448 GitHub stars, listed on the Official MCP Registry, open-sourced through PR Newswire and Yahoo Finance, and showcased at Toronto Tech Week 2026.",
+        "zh-Hant": "Alan 至今影響力最大的作品是 Beever Atlas：這個開源智能體記憶平台獲得 448 個 GitHub 星標，已在官方 MCP Registry 上架，經 PR Newswire 及 Yahoo Finance 宣布開源，並在 2026 年多倫多科技週展示。",
+        "zh-Hans": "Alan 至今影响力最大的作品是 Beever Atlas：这个开源智能体记忆平台获得 448 个 GitHub 星标，已在官方 MCP Registry 上架，经 PR Newswire 及 Yahoo Finance 宣布开源，并在 2026 年多伦多科技周展示。"
+      },
+      "refs": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "entities": [
+        {
+          "id": "atlas",
+          "name": "Beever Atlas"
+        }
+      ]
+    },
+    {
+      "id": "f31",
+      "text": {
+        "en": "How Alan works: he builds with AI agents under human review. Stamplx is gated by about 3,400 automated tests written with parallel Claude Code agents, and he reviews every change himself.",
+        "zh-Hant": "Alan 的工作方式：與 AI 智能體協作開發，由人把關。Stamplx 約 3,400 項自動化測試由多個 Claude Code 智能體並行編寫，每項改動都由他親自審查。",
+        "zh-Hans": "Alan 的工作方式：与 AI 智能体协作开发，由人把关。Stamplx 约 3,400 项自动化测试由多个 Claude Code 智能体并行编写，每项改动都由他亲自审查。"
+      },
+      "refs": [
+        8
+      ],
+      "entities": [
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        }
+      ]
+    },
+    {
+      "id": "f32",
+      "text": {
+        "en": "Mobile apps Alan has shipped to users: the Lalamove Driver app on Google Play (20+ markets), the Solos AirGo app, and Stamplx, which has launched with its App Store release coming soon.",
+        "zh-Hant": "Alan 已交到用戶手上的手機應用：Google Play 上的 Lalamove 司機應用（覆蓋 20 多個市場）、Solos AirGo 應用，以及已正式推出、App Store 版即將上架的 Stamplx。",
+        "zh-Hans": "Alan 已交付用户的移动应用：Google Play 上的 Lalamove 司机端应用（覆盖 20 多个市场）、Solos AirGo 应用，以及已正式上线、App Store 版即将上架的 Stamplx。"
+      },
+      "refs": [
+        12,
+        13,
+        8
+      ],
+      "entities": [
+        {
+          "id": "lalamove",
+          "name": "Lalamove"
+        },
+        {
+          "id": "solos",
+          "name": "Solos"
+        },
+        {
+          "id": "stamplx",
+          "name": "Stamplx"
+        }
+      ]
+    },
+    {
+      "id": "f33",
+      "text": {
+        "en": "The biggest milestone on EduMate was solving latency. Its voice pipeline is pluggable (speech recognition, the LLM and text-to-speech each swap by configuration; today SenseVoice, GLM and MiniMax), and replies start quickly because the LLM streams its answer into text-to-speech while it is still generating, the stages run in parallel as an overlapping pipeline, fast models were chosen for each stage, and the server and network were tuned.",
+        "zh-Hant": "EduMate 最大的里程碑是攻克延遲。其語音管線可插拔：語音識別、LLM 及語音合成改一下設定即可替換，目前採用 SenseVoice、GLM 及 MiniMax。回覆之所以能迅速響起，是因為 LLM 邊生成邊把答案串流給語音合成，各環節重疊成並行流水線，每個環節都選用快速模型，伺服器與網絡也經過調校。",
+        "zh-Hans": "EduMate 最大的里程碑是攻克延迟。其语音管线可插拔：语音识别、LLM 和语音合成改一下配置即可替换，目前采用 SenseVoice、GLM 和 MiniMax。回复之所以能迅速响起，是因为 LLM 边生成边把答案流式传给语音合成，各环节重叠成并行流水线，每个环节都选用快速模型，服务器与网络也经过调优。"
+      },
+      "refs": [],
+      "entities": [
+        {
+          "id": "edumate",
+          "name": "EduMate"
+        }
+      ]
+    },
+    {
+      "id": "f34",
+      "text": {
+        "en": "At Lalamove Alan built an end-to-end ML pipeline that processes real-time sensor data for the \"Sticker Camera\" driver-validation feature, integrated the model’s outputs into the Kotlin Android app, and worked with QA engineers and designers in Agile Scrum.",
+        "zh-Hant": "Alan 在 Lalamove 為「Sticker Camera」司機驗證功能打造了處理即時感測器數據的端到端機器學習管線，把模型輸出整合進 Kotlin Android 應用，並在敏捷 Scrum 流程中與 QA 工程師及設計師協作。",
+        "zh-Hans": "Alan 在 Lalamove 为“Sticker Camera”司机验证功能打造了处理实时传感器数据的端到端机器学习管线，把模型输出集成进 Kotlin Android 应用，并在敏捷 Scrum 流程中与 QA 工程师及设计师协作。"
+      },
+      "refs": [
+        12
+      ],
+      "entities": [
+        {
+          "id": "lalamove",
+          "name": "Lalamove"
+        }
+      ]
+    },
+    {
+      "id": "f19",
+      "text": {
+        "en": "Reach Alan at kai.y.yang@mail.mcgill.ca; he is based in Toronto.",
+        "zh-Hant": "聯絡 Alan：kai.y.yang@mail.mcgill.ca；他常駐多倫多。",
+        "zh-Hans": "联系 Alan：kai.y.yang@mail.mcgill.ca；他常驻多伦多。"
+      },
+      "refs": [
+        20
+      ],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "id": 1,
+      "title": "Beever-AI/beever-atlas: LLM-first wiki knowledge base",
+      "publisher": "GitHub"
+    },
+    {
+      "id": 2,
+      "title": "Hong Kong's Votee AI and Toronto's Beever AI Open-Source Beever Atlas",
+      "publisher": "PR Newswire"
+    },
+    {
+      "id": 3,
+      "title": "Votee AI and Beever AI open-source Beever Atlas (syndicated)",
+      "publisher": "Yahoo Finance"
+    },
+    {
+      "id": 4,
+      "title": "Beever Atlas coverage",
+      "publisher": "Taiwan News"
+    },
+    {
+      "id": 5,
+      "title": "io.github.Beever-AI/beever-atlas",
+      "publisher": "Official MCP Registry"
+    },
+    {
+      "id": 6,
+      "title": "BeeverBench: QA, memory and wiki benchmark report",
+      "publisher": "Beever AI"
+    },
+    {
+      "id": 7,
+      "title": "Permission-leak benchmark (API, facts, graph, wiki, MCP surfaces)",
+      "publisher": "Beever AI"
+    },
+    {
+      "id": 8,
+      "title": "Stamplx: paperless loyalty for Hong Kong shops",
+      "publisher": "stamplx.com"
+    },
+    {
+      "id": 9,
+      "title": "Wallet deck physics and measuring gesture smoothness",
+      "publisher": "Stamplx engineering notes"
+    },
+    {
+      "id": 10,
+      "title": "alan5543/BotOrNot",
+      "publisher": "GitHub"
+    },
+    {
+      "id": 11,
+      "title": "alan5543/mcgill-cs-chat (McGill UAsk)",
+      "publisher": "GitHub"
+    },
+    {
+      "id": 12,
+      "title": "Lalamove Driver",
+      "publisher": "Google Play"
+    },
+    {
+      "id": 13,
+      "title": "Solos AirGo",
+      "publisher": "Google Play"
+    },
+    {
+      "id": 14,
+      "title": "alan5543/TelegramTravelAgent",
+      "publisher": "GitHub"
+    },
+    {
+      "id": 15,
+      "title": "alan5543/Grocery-Share-App",
+      "publisher": "GitHub"
+    },
+    {
+      "id": 16,
+      "title": "alan5543/phi-2-tuning (FLAN-Phi-2)",
+      "publisher": "GitHub"
+    },
+    {
+      "id": 17,
+      "title": "Master of Science in Computer Science",
+      "publisher": "McGill University"
+    },
+    {
+      "id": 18,
+      "title": "Bachelor of Engineering in Information Engineering",
+      "publisher": "City University of Hong Kong"
+    },
+    {
+      "id": 19,
+      "title": "8th HK Innovation & Entrepreneurship Competition: prize list",
+      "publisher": "HK Challenge+"
+    },
+    {
+      "id": 20,
+      "title": "Alan Yang",
+      "publisher": "LinkedIn"
+    },
+    {
+      "id": 21,
+      "title": "alan5543",
+      "publisher": "GitHub"
+    }
+  ]
+}

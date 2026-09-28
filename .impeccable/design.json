@@ -1,54 +1,260 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-27T00:00:00Z",
-  "title": "Design System: Alan Yang · Atlas",
+  "generatedAt": "2026-09-28T12:00:00Z",
+  "title": "Design System: Alan Yang · Night Portfolio",
   "extensions": {
     "colorMeta": {
-      "paper": { "role": "neutral", "displayName": "Reference White", "canonical": "#ffffff", "dark": "#101418", "tonalRamp": ["#101418", "#1a2027", "#2a323b", "#3f4954", "#6b747d", "#9aa1a8", "#d3d6d9", "#ffffff"] },
-      "chrome": { "role": "neutral", "displayName": "Infobox Grey", "canonical": "#f8f9fa", "dark": "#161b21", "tonalRamp": ["#161b21", "#20262d", "#30373f", "#474f58", "#767d84", "#a4a9ae", "#dee0e2", "#f8f9fa"] },
-      "chrome-2": { "role": "neutral", "displayName": "Chrome Divider", "canonical": "#eaecf0", "dark": "#202630" },
-      "rule": { "role": "neutral", "displayName": "Hairline Rule", "canonical": "#a2a9b1", "dark": "#54595d" },
-      "rule-soft": { "role": "neutral", "displayName": "Soft Rule", "canonical": "#c8ccd1", "dark": "#3a3f46" },
-      "ink": { "role": "neutral", "displayName": "Wiki Ink", "canonical": "#202122", "dark": "#eaecf0" },
-      "ink-2": { "role": "neutral", "displayName": "Wiki Ink, Secondary", "canonical": "#54595d", "dark": "#b1b5ba" },
-      "ink-3": { "role": "neutral", "displayName": "Wiki Ink, Tertiary", "canonical": "#656a70", "dark": "#8f959c" },
-      "link": { "role": "primary", "displayName": "Wiki Link Blue", "canonical": "#3366cc", "dark": "#88a3e8" },
-      "link-hover": { "role": "primary", "displayName": "Wiki Link Blue, Hover", "canonical": "#4b77d6", "dark": "#a8bdf0" },
-      "on-link": { "role": "primary", "displayName": "On-Link Text", "canonical": "#ffffff", "dark": "#101418" },
-      "link-visited": { "role": "neutral", "displayName": "Wiki Link, Visited", "canonical": "#6b4ba1", "dark": "#a48fd6" },
-      "redlink": { "role": "semantic", "displayName": "Redlink (Page Not Yet Written)", "canonical": "#d73333", "dark": "#fd7865" },
-      "marker": { "role": "accent", "displayName": "Verified Fluorescent Marker", "canonical": "#dcff3d", "dark": "#c6ec1f" },
-      "marker-ink": { "role": "accent", "displayName": "Text-on-Marker", "canonical": "#202122", "dark": "#101418" },
-      "add": { "role": "semantic", "displayName": "Diff Green (revision add)", "canonical": "#006400", "dark": "#7fd67a" },
-      "add-bg": { "role": "semantic", "displayName": "Diff Green Background", "canonical": "#d8f5d0", "dark": "#173a1a" },
-      "del": { "role": "semantic", "displayName": "Diff Red (revision delete)", "canonical": "#b32424", "dark": "#ff8a80" }
+      "paper": {
+        "role": "neutral",
+        "displayName": "Night Paper (White in light)",
+        "canonical": "#0a0e14",
+        "light": "#ffffff",
+        "tonalRamp": [
+          "#0a0e14",
+          "#141a23",
+          "#252d38",
+          "#3a4451",
+          "#67707b",
+          "#979fa6",
+          "#d2d5d8",
+          "#ffffff"
+        ]
+      },
+      "chrome": {
+        "role": "neutral",
+        "displayName": "Card Slate (Soft Grey in light)",
+        "canonical": "#10161f",
+        "light": "#f8f9fa",
+        "tonalRamp": [
+          "#10161f",
+          "#1a212b",
+          "#2b333d",
+          "#424b57",
+          "#737a83",
+          "#a2a7ad",
+          "#dddfe2",
+          "#f8f9fa"
+        ]
+      },
+      "chrome-2": {
+        "role": "neutral",
+        "displayName": "Hover Slate",
+        "canonical": "#18202b",
+        "light": "#eaecf0"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "#3a4452",
+        "light": "#a2a9b1"
+      },
+      "rule-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "canonical": "#252e3a",
+        "light": "#c8ccd1"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#e9edf2",
+        "light": "#202122"
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink, Secondary",
+        "canonical": "#aeb6c1",
+        "light": "#54595d"
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink, Tertiary",
+        "canonical": "#8a94a1",
+        "light": "#656a70"
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Mobile / Action Blue",
+        "canonical": "#8fb0ff",
+        "light": "#3366cc"
+      },
+      "link-hover": {
+        "role": "primary",
+        "displayName": "Mobile / Action Blue, Hover",
+        "canonical": "#b3caff",
+        "light": "#4b77d6"
+      },
+      "on-link": {
+        "role": "primary",
+        "displayName": "On-Blue Text",
+        "canonical": "#0a0e14",
+        "light": "#ffffff"
+      },
+      "marker": {
+        "role": "accent",
+        "displayName": "AI Lime",
+        "canonical": "#c9f53f",
+        "light": "#d8f935"
+      },
+      "marker-ink": {
+        "role": "accent",
+        "displayName": "Text-on-Lime",
+        "canonical": "#0a0e14",
+        "light": "#202122"
+      },
+      "glow-ai": {
+        "role": "accent",
+        "displayName": "AI Glow",
+        "canonical": "rgba(201, 245, 63, .55)",
+        "light": "rgba(150, 190, 0, .35)"
+      },
+      "glow-mobile": {
+        "role": "primary",
+        "displayName": "Mobile Glow",
+        "canonical": "rgba(143, 176, 255, .55)",
+        "light": "rgba(51, 102, 204, .3)"
+      }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "The page title only ('Alan Yang'). Real HTML text, never an image, for LCP." },
-      "headline": { "displayName": "Headline", "purpose": "h2 section titles; carries the bottom rule border." },
-      "title": { "displayName": "Title", "purpose": "Serif title set inside boxed chrome: infobox caption, talk-page title, hover-preview titles." },
-      "body": { "displayName": "Body", "purpose": "Article prose, capped at the 68ch measure." },
-      "label": { "displayName": "Label", "purpose": "kbd hints, TOC numbers, feed timestamps, uppercase micro-labels." },
-      "mono": { "displayName": "Mono", "purpose": "Citation hashes, source metadata, physics/spring readouts. Never headings or prose." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name 'Alan Yang' only, as real HTML for LCP; faint blue starlight text-shadow in dark. 'Let's talk' uses a sibling size clamp(3rem, 2rem + 4vw, 5.6rem)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2s (Selected work, Experience, Ask my AI about me). Serif, no borders."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles 1.9rem (featured up to 2.8rem), case-dialog title up to 3.2rem, More projects 1.7rem, the asked question 1.35rem."
+      },
+      "role": {
+        "displayName": "Role",
+        "purpose": "Hero role line (sans 750) colored by --role: lime with glow in dark, ink on a lime highlighter band in light. Tracking resets to 0 in Chinese."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero tagline (34ch), section intros (1.12rem, balanced) and the case summary (1.16rem/1.65, 62ch)."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Stat values on cards (1.28rem, featured 1.6rem) and case results (1.55rem); sans 700 with tabular figures and a lane-colored square or bar."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Timeline roles, side headings (Education, Toolbox) and case section heads. Always sans."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text, 16px/1.65 system sans."
+      },
+      "body-zh-hant": {
+        "displayName": "Body (Traditional Chinese)",
+        "purpose": "PingFang TC / Noto Sans TC / Microsoft JhengHei first; letter-spacing 0, line-break: strict, lead text 1.75, no italics. Serif headings fall back to Noto Serif TC 600 (loaded only for zh-Hant) then Songti TC."
+      },
+      "body-zh-hans": {
+        "displayName": "Body (Simplified Chinese)",
+        "purpose": "PingFang SC / Noto Sans SC / Microsoft YaHei first; letter-spacing 0, line-break: strict, lead text 1.75, no italics. Serif headings fall back to Noto Serif SC 600 then Songti SC."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Card roles, dates, stat captions, meta and source labels at .8-.88rem in ink-3."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Data only: the EduMate VAD/ASR/LLM/TTS stage chips and readouts inside case-study figures. Never UI costume."
+      }
     },
     "shadows": [
-      { "name": "shadow", "value": "0 1px 2px rgba(32,33,34,.06), 0 8px 24px -8px rgba(32,33,34,.18)", "purpose": "Resting lift for small floating elements (source-feed chips)." },
-      { "name": "shadow-lift", "value": "0 2px 4px rgba(32,33,34,.08), 0 24px 48px -16px rgba(32,33,34,.28)", "purpose": "Heavier lift for menus, hover previews, the mobile Contents sheet." }
+      {
+        "name": "panel-edge",
+        "value": "inset 0 1px 0 rgba(255, 255, 255, .045)",
+        "purpose": "Hairline top highlight on project cards, the Ask panel and the case dialog. Light: inset 0 1px 0 rgba(255, 255, 255, .8)."
+      },
+      {
+        "name": "card-hover",
+        "value": "var(--panel-edge), 0 24px 60px -30px var(--lane-glow)",
+        "purpose": "Card hover: lifts 4px, border mixes 45% of --lane, and the lane glow falls below."
+      },
+      {
+        "name": "shadow-lift",
+        "value": "0 2px 4px rgba(0, 0, 0, .55), 0 28px 60px -18px rgba(0, 0, 0, .85)",
+        "purpose": "Floating menus (Resume, Language). Light: 0 2px 4px rgba(32, 33, 34, .08), 0 24px 48px -16px rgba(32, 33, 34, .28)."
+      },
+      {
+        "name": "ask-panel",
+        "value": "var(--panel-edge), 0 40px 90px -60px rgba(0, 0, 0, .7)",
+        "purpose": "The Ask panel."
+      },
+      {
+        "name": "case-dialog",
+        "value": "0 40px 120px -30px rgba(0, 0, 0, .7), var(--panel-edge)",
+        "purpose": "The case-study dialog, over a rgba(4, 7, 11, .7) backdrop with 6px blur."
+      }
     ],
     "motion": [
-      { "name": "ease-out", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "Default site easing: buttons, chips, highlighter draw, citation pop, expandable-row tweens." },
-      { "name": "ease-in-out", "value": "cubic-bezier(.65, 0, .35, 1)", "purpose": "Symmetric transitions." },
-      { "name": "spring-walletdeck", "value": "{ type: 'spring', stiffness: 195, damping: 22, mass: 1 }", "purpose": "The Stamplx app's own single spring — reused for every WalletDeck gesture (drag, lift, snap, stamp). Settles in ~290ms. Do not retune; it is a citation of the real app's physics, not a site-generic spring." },
-      { "name": "spring-atlaspipeline", "value": "{ type: 'spring', stiffness: 240, damping: 32, mass: 0.9 }", "purpose": "Snappier spring for the compile/pipeline figure's stage transitions." },
-      { "name": "spring-beeverbench-indicator", "value": "{ type: 'spring', stiffness: 420, damping: 38 }", "purpose": "Fast segmented-control indicator movement in the BeeverBench chart." },
-      { "name": "spring-beeverbench-segment", "value": "{ type: 'spring', stiffness: 260, damping: 34 }", "purpose": "Segment content swap in the BeeverBench chart." },
-      { "name": "reduced-motion-policy", "value": "global CSS collapses all animation/transition durations to .001ms under prefers-reduced-motion: reduce; Motion-driven figures additionally branch to duration: 0 transitions (see BeeverBenchChart)", "purpose": "Accessibility floor — every new animated component must honor both layers." }
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Default exponential ease-out for everything: buttons (.2s), card lift (.45s), arrow nudges (.3s), screenshot (.8s), nav hide (.38s), dialog caseIn (.5s), Ask answer swap (.35s)."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(.65, 0, .35, 1)",
+        "purpose": "Only the EduMate voice waveform."
+      },
+      {
+        "name": "scroll-rise",
+        "value": "@keyframes rise { from { opacity: 0; transform: translateY(22px) } } with animation-timeline: view(); animation-range: entry 0% entry 55%",
+        "purpose": "Cards, timeline items, more-project rows and the Ask panel rise in. Only inside @supports (animation-timeline: view()) and prefers-reduced-motion: no-preference; visible by default elsewhere."
+      },
+      {
+        "name": "case-in",
+        "value": "from { opacity: 0; transform: translateY(18px) scale(.985) } .5s ease-out",
+        "purpose": "Case-study dialog entrance; backdrop fades in over .35s."
+      },
+      {
+        "name": "status-loops",
+        "value": "live dot 2.4s, busy dot 1.2s, skeleton shimmer 1.3s, waveform 1.4s",
+        "purpose": "The only looping motion, and only on status."
+      },
+      {
+        "name": "lenis",
+        "value": "new Lenis({ lerp: 0.12, anchors: { offset: -72 } })",
+        "purpose": "Smooth scroll on fine pointers without reduced motion; stopped while a case dialog is open (v4:lock / v4:unlock)."
+      },
+      {
+        "name": "starmap-budget",
+        "value": "lazy three.js after first paint; DPR <= 1.5; low-power profile at <= 900px or <= 4 cores / 4 GB; paused offscreen and on hidden tabs",
+        "purpose": "The hero sky is the single signature and must never cost the text. Without WebGL the page is complete."
+      },
+      {
+        "name": "reduced-motion-policy",
+        "value": "global CSS collapses animation/transition durations to .001ms; Motion skips transitions; StarMap draws one static frame; Lenis off; Cmd-K jumps without smooth scroll",
+        "purpose": "Accessibility floor: every animated component honours all layers."
+      }
     ],
     "breakpoints": [
-      { "name": "toc-collapse", "value": "1100px" },
-      { "name": "lead-collapse", "value": "900px" },
-      { "name": "topbar-compact", "value": "640px" },
-      { "name": "figure-float", "value": "1180px" }
+      {
+        "name": "bento-two",
+        "value": "1000px"
+      },
+      {
+        "name": "hero-stack",
+        "value": "900px"
+      },
+      {
+        "name": "mobile-nav",
+        "value": "760px"
+      },
+      {
+        "name": "single-column",
+        "value": "640px"
+      },
+      {
+        "name": "compact",
+        "value": "420px"
+      }
     ]
   },
   "components": [
@@ -56,83 +262,102 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The one filled/solid button variant; carries the navigational link-blue as a fill.",
-      "html": "<button class=\"ds-btn ds-btn-primary\">Talk to Alan</button>",
-      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border: 1px solid var(--rule); border-radius: 2px; font-weight: 600; font-size: .94rem; cursor: pointer; transition: background .15s, border-color .15s, transform .15s cubic-bezier(.16,1,.3,1); } .ds-btn:active { transform: translateY(1px); } .ds-btn-primary { background: var(--link); border-color: var(--link); color: var(--on-link); } .ds-btn-primary:hover { background: var(--link-hover); border-color: var(--link-hover); } .ds-btn-primary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }"
+      "description": "The filled pill in action blue: hero \"Get in touch\", Ask, the contact mailto. Hover brightens and casts a soft blue glow; the arrow nudges 3px.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#contact\">Get in touch <span aria-hidden=\"true\">&rarr;</span></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 20px; border: 1px solid var(--rule); border-radius: 999px; font: 600 .96rem/1 var(--sans); cursor: pointer; white-space: nowrap; text-decoration: none; transition: background .2s, border-color .2s, transform .2s cubic-bezier(.16,1,.3,1), box-shadow .3s; } .ds-btn:active { transform: translateY(1px); } .ds-btn-primary { background: var(--link); border-color: var(--link); color: var(--on-link); } .ds-btn-primary:hover { background: var(--link-hover); border-color: var(--link-hover); box-shadow: 0 8px 28px -10px var(--glow-mobile); } .ds-btn-primary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }"
     },
     {
       "name": "Default Button",
       "kind": "button",
       "refersTo": "button-default",
-      "description": "The ghost/chrome button used for secondary actions (Résumé, theme toggle).",
+      "description": "The quiet pill for secondary actions: the Resume menu in the hero, case-study links.",
       "html": "<button class=\"ds-btn ds-btn-default\">Résumé</button>",
-      "css": ".ds-btn-default { background: var(--chrome); border-color: var(--rule); color: var(--ink); } .ds-btn-default:hover { background: var(--chrome-2); border-color: var(--ink-3); } .ds-btn-default:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }"
+      "css": ".ds-btn-default { background: color-mix(in srgb, var(--chrome) 80%, transparent); border-color: var(--rule); color: var(--ink); } .ds-btn-default:hover { background: var(--chrome-2); border-color: var(--ink-3); }"
     },
     {
-      "name": "Citation + Wikilink",
-      "kind": "custom",
-      "refersTo": "wiki-grammar",
-      "description": "The core wiki grammar: a superscript citation and an internal wikilink, including the honest redlink state for a page that doesn't exist yet.",
-      "html": "<p class=\"ds-p\">Atlas is an agentic memory layer<sup class=\"ds-cite\"><a href=\"#ref-1\">[1]</a></sup>, built by <a class=\"ds-wikilink\" href=\"#beever-ai\">Beever AI</a> and cited by <a class=\"ds-wikilink ds-redlink\">a page not yet written</a>.</p>",
-      "css": ".ds-p { font-size: 1rem; color: var(--ink); max-width: 68ch; } .ds-cite { font-size: .68em; line-height: 0; margin-left: 1px; } .ds-cite a { padding: 0 1px; border-radius: 3px; color: var(--link); } .ds-wikilink { color: var(--link); text-decoration: none; } .ds-wikilink:hover { color: var(--link-hover); text-decoration: underline; } .ds-redlink { color: var(--redlink); cursor: help; } .ds-redlink:hover { text-decoration: underline dotted; }"
-    },
-    {
-      "name": "Verified Highlighter",
-      "kind": "custom",
-      "refersTo": "highlighter-mark",
-      "description": "The one committed accent: a fluorescent highlighter drawn across a claim once it's confirmed. This is the system's only saturated color — see The One Marker Rule.",
-      "html": "<p class=\"ds-p\">Atlas answered <mark class=\"ds-hl ds-hl-on\">72% of questions correctly against 37%</mark> for a reranked RAG baseline.</p>",
-      "css": ".ds-hl { color: inherit; background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 60% / 0% 92%; padding: 0 .14em; margin: 0 -.04em; border-radius: .12em .22em .16em .26em; transition: background-size .9s cubic-bezier(.16,1,.3,1), color .35s; } .ds-hl-on { background-size: 100% 92%; color: var(--marker-ink); }"
-    },
-    {
-      "name": "Infobox Row",
+      "name": "Project Card",
       "kind": "card",
-      "refersTo": "infobox",
-      "description": "A single label/value row from the Wikipedia-style vertical fact table.",
-      "html": "<table class=\"ds-infobox\"><tbody><tr><th scope=\"row\">Employer</th><td><a class=\"ds-wikilink\" href=\"#\">Beever AI</a></td></tr></tbody></table>",
-      "css": ".ds-infobox { width: 100%; border: 1px solid var(--rule); background: var(--chrome); border-collapse: collapse; font-size: .86rem; line-height: 1.45; } .ds-infobox th, .ds-infobox td { padding: 5px 8px; vertical-align: top; text-align: left; border-top: 1px solid var(--chrome-2); } .ds-infobox th { font-weight: 700; width: 36%; white-space: nowrap; }"
+      "refersTo": "project-card",
+      "description": "A bento card: lane-tinted visual, serif title, role, one line, two stats with lane squares, and a blue CTA. The whole card opens the case-study dialog. Add ds-card--mobile for the blue lane; the first card (Beever Atlas) is featured and spans the row.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-visual\"></div><div class=\"ds-card-body\"><h3 class=\"ds-card-title\">Beever Atlas</h3><p class=\"ds-card-role\">Lead engineer · Beever AI · 2026–now</p><ul class=\"ds-card-stats\"><li><b>448</b><span>GitHub stars</span></li><li><b>72%</b><span>accuracy, vs 37% for reranked RAG</span></li></ul><span class=\"ds-card-cta\">Read the case study &rarr;</span></div></article>",
+      "css": ".ds-card { --lane: var(--marker); --lane-glow: var(--glow-ai); display: flex; flex-direction: column; border: 1px solid var(--rule-soft); border-radius: 20px; background: linear-gradient(180deg, color-mix(in srgb, var(--chrome-2) 55%, var(--chrome)) 0%, var(--chrome) 42%); box-shadow: var(--panel-edge); overflow: hidden; transition: transform .45s cubic-bezier(.16,1,.3,1), border-color .3s, box-shadow .45s cubic-bezier(.16,1,.3,1); } .ds-card--mobile { --lane: var(--link); --lane-glow: var(--glow-mobile); } .ds-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--lane) 45%, var(--rule-soft)); box-shadow: var(--panel-edge), 0 24px 60px -30px var(--lane-glow); } .ds-card-visual { height: 140px; border-bottom: 1px solid var(--rule-soft); background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--lane) 9%, transparent), transparent 70%), var(--paper); } .ds-card-body { display: flex; flex-direction: column; padding: 22px 24px; } .ds-card-title { margin: 0; font: 400 1.9rem/1.1 var(--serif); letter-spacing: -.01em; color: var(--ink); } .ds-card-role { margin: 8px 0 0; font-size: .86rem; color: var(--ink-3); } .ds-card-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 20px 0 0; padding: 16px 0 0; list-style: none; border-top: 1px solid var(--rule-soft); } .ds-card-stats li { display: flex; flex-direction: column; gap: 4px; } .ds-card-stats b { font: 700 1.28rem/1.1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; } .ds-card-stats b::before { content: \"\"; display: inline-block; width: 7px; height: 7px; margin: 0 8px 3px 0; border-radius: 2px; background: var(--lane); box-shadow: 0 0 10px var(--lane-glow); vertical-align: middle; } .ds-card-stats span { font-size: .82rem; color: var(--ink-3); } .ds-card-cta { margin-top: 18px; font-weight: 600; font-size: .94rem; color: var(--link); }"
     },
     {
-      "name": "Source Feed Chip",
+      "name": "Ask Answer",
       "kind": "card",
+      "refersTo": "ask-panel",
+      "description": "A grounded answer inside the Ask panel: the question in serif, a lime status label, the answer, and source pills (up to four, linked when public). While the AI answer loads, three shimmer bars replace the text.",
+      "html": "<div class=\"ds-answer\"><p class=\"ds-answer-q\">How well does Atlas work?</p><p class=\"ds-answer-label\"><span class=\"ds-dot\"></span>From the sources</p><p class=\"ds-answer-text\">On BeeverBench (in-house, 92 questions) Atlas answered 72% correctly against 37% for reranked RAG.</p><div class=\"ds-sources\"><span>Sources</span><a href=\"#\">GitHub</a><a href=\"#\">PR Newswire</a></div></div>",
+      "css": ".ds-answer { padding: 22px 24px; border-radius: 16px; background: var(--paper); border: 1px solid var(--rule-soft); } .ds-answer-q { margin: 0; font: 400 1.35rem/1.3 var(--serif); color: var(--ink); } .ds-answer-label { display: flex; align-items: center; gap: 8px; margin: 10px 0 0; font-size: .8rem; color: var(--ink-3); } .ds-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--marker); box-shadow: 0 0 8px var(--glow-ai); } .ds-answer-text { margin: 12px 0 0; font-size: 1.1rem; line-height: 1.65; color: var(--ink); } .ds-sources { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--rule-soft); font-size: .84rem; color: var(--ink-3); } .ds-sources a { padding: 4px 10px; border-radius: 999px; border: 1px solid var(--rule-soft); color: var(--ink-2); text-decoration: none; } .ds-sources a:hover { color: var(--link); border-color: var(--link); }"
+    },
+    {
+      "name": "Timeline Item",
+      "kind": "custom",
+      "refersTo": "timeline",
+      "description": "An experience row: 11px dot on a fading 1px rail (lime with glow for the two current roles, neutral otherwise), date, \"role · org\" and one line.",
+      "html": "<ol class=\"ds-timeline\"><li class=\"ds-tl-item ds-tl-item--now\"><span class=\"ds-tl-when\">2026 – now</span><h3 class=\"ds-tl-role\">AI Research Engineer <span class=\"ds-tl-org\">· Beever AI</span></h3><p class=\"ds-tl-line\">Lead engineer on Beever Atlas, the open-source agent memory platform.</p></li></ol>",
+      "css": ".ds-timeline { position: relative; margin: 0; padding: 0; list-style: none; } .ds-timeline::before { content: \"\"; position: absolute; left: 5px; top: 10px; bottom: 10px; width: 1px; background: linear-gradient(var(--rule), var(--rule-soft) 80%, transparent); } .ds-tl-item { position: relative; padding: 0 0 30px 34px; } .ds-tl-item::before { content: \"\"; position: absolute; left: 0; top: 6px; width: 11px; height: 11px; border-radius: 50%; background: var(--paper); border: 2px solid var(--rule); } .ds-tl-item--now::before { border-color: var(--marker); box-shadow: 0 0 12px var(--glow-ai); } .ds-tl-when { display: block; font-size: .84rem; color: var(--ink-3); margin-bottom: 4px; } .ds-tl-role { margin: 0; font: 650 1.12rem/1.35 var(--sans); color: var(--ink); } .ds-tl-org { font-weight: 400; color: var(--ink-2); } .ds-tl-line { margin: 6px 0 0; color: var(--ink-2); font-size: .97rem; line-height: 1.55; }"
+    },
+    {
+      "name": "Chip",
+      "kind": "custom",
       "refersTo": "chip",
-      "description": "A transient floating card in the lead's live source feed — the one place a 6px radius and a shadow are used instead of the wiki's 2px/border convention.",
-      "html": "<div class=\"ds-chip\"><span class=\"ds-chip-host\">pr-newswire.com</span><span class=\"ds-chip-line\">Beever AI open-sources Atlas…</span></div>",
-      "css": ".ds-chip { display: flex; flex-direction: column; gap: 2px; padding: 9px 11px; background: var(--chrome); border: 1px solid var(--rule-soft); border-radius: 6px; box-shadow: 0 1px 2px rgba(32,33,34,.06), 0 8px 24px -8px rgba(32,33,34,.18); } .ds-chip-host { font-size: .7rem; color: var(--ink-3); } .ds-chip-line { font-size: .86rem; line-height: 1.35; color: var(--ink); }"
+      "description": "Pill tags for the toolbox (small variant, about 20 in total) and case-study stacks. Labels only; never links.",
+      "html": "<ul class=\"ds-chips\"><li>LangGraph</li><li>MCP</li><li>React Native (New Arch)</li></ul>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; } .ds-chips li { padding: 4px 10px; border: 1px solid var(--rule-soft); border-radius: 999px; font-size: .8rem; color: var(--ink-2); background: color-mix(in srgb, var(--chrome) 70%, transparent); }"
     }
   ],
   "narrative": {
-    "northStar": "The Living Wiki",
-    "overview": "The site is the reference page Alan's own agent-memory system would compile about him: a Wikipedia-shaped article, not a portfolio grid. It refuses the dark dev-portfolio hero and card-of-projects layout on principle — every surface is reference white (or night-wiki slate in dark mode), wiki ink, wiki-link blue, and one fluorescent highlighter reserved for the moment a claim is verified. Libertinus Serif carries titles the way an encyclopedia would set them; a system sans body carries prose; mono is rationed to sources, hashes, and tabular numbers. The tone is documentary, not promotional: claims are cited, unfinished pages are honest red links, and depth is proven by evidence sitting right next to the sentence that makes the claim, never by adjectives alone.\n\nDensity follows Wikipedia's own: a sticky Contents rail, a wide flowing article column, floated thumbnail figures, an infobox fact table, a References section in newspaper columns. Motion is restrained and citational rather than decorative — text reveals as sources 'compile' into it, citations pop once when they resolve, and the highlighter draws itself across a claim the first time it scrolls into view. The one deliberate exception is the Stamplx figure, which imports its host app's own interaction physics (its signature spring) because that spring is the evidence being cited.",
+    "northStar": "Clear in ten seconds, deep on request",
+    "overview": "v4 is a simple, stylish one-scroll night portfolio. A visitor knows in ten seconds who Alan is (AI Engineer), sees four products he built end to end with one or two outcomes each, and goes deeper only by opening a case-study dialog. The night sky (dark paper, a faint fixed star field and the WebGL memory star map in the hero) is the single signature; everything else is quiet type, cards and pills. v4 replaced v3's Wikipedia/LLM-wiki article, which is archived in backups/site-v3.",
     "keyCharacteristics": [
-      "Reference-page chrome: white paper, grey infobox/table backgrounds, hairline rules, square corners.",
-      "One accent, doctrinally: the fluorescent marker, never a second brand color.",
-      "Serif display type over a sans body, with a sans-bold (not serif) third tier for subsection headings.",
-      "Mono is a citation device, not a UI font.",
-      "Every claim is cited (<Cite>) and every load-bearing number or phrase is highlighted (<Mark>) the first time it's read.",
-      "Unbuilt or unlaunched things stay honestly red-linked rather than hidden or oversold."
+      "Dark by default with the night sky as the only decoration; light theme is a full alternate one click away.",
+      "Palette roles: lime = AI, blue = mobile and actions, ink = everything else.",
+      "Libertinus Serif for names of things over a system sans; mono only for data; per-script CJK stacks with letter-spacing 0 and no italics.",
+      "Soft geometry: 20px cards, pill controls, a 24px dialog.",
+      "One scroll, five stops: Hero, Selected work (bento with featured Beever Atlas, then More projects), Experience with Education and Toolbox, Ask my AI, Let's talk.",
+      "One idea per section; details live in native <dialog> case studies. The Ask panel answers only from site facts, shows sources, and abstains honestly."
     ],
     "rules": [
-      { "name": "The One Marker Rule", "body": "The palette carries exactly one saturated, attention-grabbing color: marker. It is spent on verified claims, the live compiling pulse dot, the active-Contents indicator, and confidence/status dots inside figures — never on a second brand hue, a CTA glow, or a decorative gradient.", "section": "colors" },
-      { "name": "The Frame/Face Split", "body": "Interactive figures render their frame entirely in root tokens so a figure never looks like a foreign embed. Inside that frame, a figure may render a face that is a literal reproduction of the thing being cited (e.g. WalletDeck's card faces keep Stamplx's own brand colors), because the face's fidelity to the real product is the evidence. Never let a face's local palette leak outward into the frame.", "section": "colors" },
-      { "name": "The Mono-Is-Evidence Rule", "body": "Mono only appears next to something verifiable — a hash, a timestamp, a measured number, a source. It never substitutes for a UI font or a techy label.", "section": "typography" },
-      { "name": "The Flat-Chrome Rule", "body": "If it's part of the reference page (infobox, tables, article body, figure frames), it's flat and bordered. If it floats above the page (menu, preview, sheet, a lifted wallet card), it takes a shadow token. Never add a shadow to at-rest wiki chrome to give it presence.", "section": "elevation" }
+      {
+        "name": "The Palette-Role Rule",
+        "body": "Two saturated hues, each with a job: lime means AI, blue means mobile or action. A card's lane sets --lane for its stat squares, hover border and dialog. Glows are light emitted by a lane mark. Never mint a third hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Frame/Face Split",
+        "body": "Visuals may keep the palette of the thing shown (the Atlas screenshot in GitHub-dark chrome, the Stamplx wallet's demo cards) in both themes. Face palettes never leak into tokens.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono-Is-Data Rule",
+        "body": "Mono appears only on data: stage chips, ids, scores, measured values. Never a techy UI costume.",
+        "section": "typography"
+      },
+      {
+        "name": "The Openable Rule",
+        "body": "Lift, glow and lane borders mean \"this opens or acts\": cards, the Ask panel, the dialog, menus. Prose, headings and lists stay flat. Blur only on the scrolled nav and the dialog backdrop.",
+        "section": "elevation"
+      }
     ],
     "dos": [
-      "Do spend the one marker accent for 'verified' / 'live' meaning only (highlighter, compile pulse, active-TOC dot, figure confidence dots) — never introduce a second saturated color.",
-      "Do keep wiki chrome flat and square (2px radius, borders not shadows); reserve the 10px float radius and shadow tokens for floating layers only.",
-      "Do cite every factual claim with <Cite> and highlight the load-bearing phrase with <Mark> the first time it's read.",
-      "Do render unbuilt/unlaunched things as honest redlinks (or explicit pre-launch/in-house labelling) rather than omitting or overselling them.",
-      "Do give each interactive figure its own scoped CSS file and local custom properties for figure-specific chrome, while still inheriting root tokens for the frame.",
-      "Do respect prefers-reduced-motion at both the global CSS layer and inside Motion-driven figures with an explicit reduced branch."
+      "Do make the first viewport answer \"who is this\" in ten seconds: name, role, one sentence, two actions.",
+      "Do keep one idea per section and one or two outcomes per card; put details in the case study.",
+      "Do follow the palette roles (lime = AI, blue = mobile and actions) and design dark first, then verify light.",
+      "Do label pre-launch as pre-launch and in-house benchmarks as in-house.",
+      "Do keep the page complete with no interaction, no WebGL and reduced motion; lazy-load heavy figures and pause loops offscreen.",
+      "Do keep 44px touch targets, visible focus, real HTML text and 16px inputs on mobile.",
+      "Do ship every string in EN, 繁中 (書面語) and 简中, with Chinese letter-spacing 0 and no italics.",
+      "Do make AI answers cite retrieved facts or abstain, and show their sources."
     ],
     "donts": [
-      "Don't add a second accent color (a brand hue, a CTA glow, a decorative gradient) — the marker is the only one, by doctrine.",
-      "Don't repurpose add/add-bg/del as generic success/error colors; they mean 'revision diff' and are scoped to Revision History.",
-      "Don't put a shadow on at-rest wiki chrome (infobox, tables, article body) — depth there is a border, not a shadow.",
-      "Don't promote a figure's local face palette (e.g. WalletDeck's Stamplx brand colors) into site-wide tokens.",
-      "Don't set h3 in the serif — the subsection tier is intentionally sans-bold, breaking the serif ladder on purpose.",
-      "Don't invent kickers/eyebrows, icon fonts, or hard offset (neobrutalist) shadows — icons are hand-built inline SVGs and every shadow in the system is a soft ambient pair."
+      "Don't bring back wiki chrome: no citation numbers, infobox, Contents rail, hatnotes, red links or revision cruft on the page.",
+      "Don't invent facts: no user counts, customers, testimonials or public benchmark wins; copy.ts adds nothing beyond content.ts and PRODUCT.md.",
+      "Don't show more than about 20 toolbox tags.",
+      "Don't add decoration beyond the night sky: no gradient text, eyebrow labels, glass cards, emoji icons or typewriter effects.",
+      "Don't mint a third lane hue, glow text other than the hero name and role, or blur anything but the nav and dialog backdrop.",
+      "Don't use mono as UI costume, set subheads in serif, or italicize Chinese.",
+      "Don't let the star map cover the text column or become required to understand the page."
     ]
   }
 }

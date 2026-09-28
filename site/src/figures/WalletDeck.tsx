@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, PointerEvent as ReactPointerEvent } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
+import { useLang, type L, type Lang } from '../i18n/lang'
 import './WalletDeck.css'
 
 /**
@@ -28,7 +29,7 @@ interface Shop {
   zh: string
   goal: number
   start: number
-  reward: string
+  reward: L
   glyph: Glyph
   bg: string
   bg2: string
@@ -42,32 +43,33 @@ interface Shop {
   mark: string
 }
 
-/** Demo cards in the WALLET 靜 palette. Faces keep their own colours in both site themes. */
+/** Demo cards in the WALLET 靜 palette. Faces keep their own colours in both site themes.
+ *  `sub` and `ring` are solid and pass 4.5:1 against bg, bg2, the sheen and the count pill. */
 const SHOPS: Shop[] = [
   {
-    id: 'phoenix', en: 'Golden Phoenix Café', zh: '金鳳茶餐廳', goal: 8, start: 8, reward: 'Free iced milk tea', glyph: 'cup',
-    bg: '#8f1d1d', bg2: '#a3292a', fg: '#fbeee0', sub: 'rgba(251,238,224,.72)', pill: 'rgba(255,255,255,.14)',
-    stampBg: '#f4cf6b', stampInk: '#7a1717', ring: 'rgba(251,238,224,.5)', edge: 'rgba(255,255,255,.16)', mark: 'brightness(0) invert(1)',
+    id: 'phoenix', en: 'Golden Phoenix Café', zh: '金鳳茶餐廳', goal: 8, start: 8, reward: { en: 'Free iced milk tea', 'zh-Hant': '免費凍奶茶', 'zh-Hans': '免费冻奶茶' }, glyph: 'cup',
+    bg: '#841818', bg2: '#931f20', fg: '#fbeee0', sub: '#efd9cc', pill: 'rgba(255,255,255,.14)',
+    stampBg: '#f4cf6b', stampInk: '#7a1717', ring: '#efd9cc', edge: 'rgba(255,255,255,.16)', mark: 'brightness(0) invert(1)',
   },
   {
-    id: 'brew', en: 'Brew Bros', zh: '咖啡兄弟', goal: 8, start: 7, reward: 'Free hand-drip coffee', glyph: 'leaf',
-    bg: '#124324', bg2: '#1f5a36', fg: '#f1efe6', sub: 'rgba(241,239,230,.7)', pill: 'rgba(255,255,255,.13)',
-    stampBg: '#cfe6c9', stampInk: '#124324', ring: 'rgba(241,239,230,.48)', edge: 'rgba(255,255,255,.14)', mark: 'brightness(0) invert(1)',
+    id: 'brew', en: 'Brew Bros', zh: '咖啡兄弟', goal: 8, start: 7, reward: { en: 'Free hand-drip coffee', 'zh-Hant': '免費手沖咖啡', 'zh-Hans': '免费手冲咖啡' }, glyph: 'leaf',
+    bg: '#124324', bg2: '#1b5130', fg: '#f1efe6', sub: '#dbded3', pill: 'rgba(255,255,255,.13)',
+    stampBg: '#cfe6c9', stampInk: '#124324', ring: '#dbded3', edge: 'rgba(255,255,255,.14)', mark: 'brightness(0) invert(1)',
   },
   {
-    id: 'pearl', en: 'Pearl Tea', zh: '珍珠奶茶', goal: 10, start: 3, reward: 'Free brown-sugar pearl milk', glyph: 'boba',
-    bg: '#efe4cf', bg2: '#f6eedf', fg: '#3b2f22', sub: 'rgba(59,47,34,.66)', pill: 'rgba(59,47,34,.08)',
-    stampBg: '#5a4330', stampInk: '#f6eedf', ring: 'rgba(59,47,34,.4)', edge: 'rgba(59,47,34,.10)', mark: 'brightness(0)',
+    id: 'pearl', en: 'Pearl Tea', zh: '珍珠奶茶', goal: 10, start: 3, reward: { en: 'Free brown-sugar pearl milk', 'zh-Hant': '免費黑糖珍珠鮮奶', 'zh-Hans': '免费黑糖珍珠鲜奶' }, glyph: 'boba',
+    bg: '#efe4cf', bg2: '#f6eedf', fg: '#3b2f22', sub: '#6c6051', pill: 'rgba(59,47,34,.08)',
+    stampBg: '#5a4330', stampInk: '#f6eedf', ring: '#6c6051', edge: 'rgba(59,47,34,.10)', mark: 'brightness(0)',
   },
   {
-    id: 'bakery', en: 'Morning Bakery', zh: '麥園麵包', goal: 6, start: 5, reward: 'Free pineapple bun', glyph: 'bread',
-    bg: '#6b4226', bg2: '#7f5233', fg: '#f7ecdf', sub: 'rgba(247,236,223,.72)', pill: 'rgba(255,255,255,.13)',
-    stampBg: '#f0d3a8', stampInk: '#5a361e', ring: 'rgba(247,236,223,.48)', edge: 'rgba(255,255,255,.14)', mark: 'brightness(0) invert(1)',
+    id: 'bakery', en: 'Morning Bakery', zh: '麥園麵包', goal: 6, start: 5, reward: { en: 'Free pineapple bun', 'zh-Hant': '免費菠蘿包', 'zh-Hans': '免费菠萝包' }, glyph: 'bread',
+    bg: '#5c381f', bg2: '#6a4428', fg: '#f7ecdf', sub: '#efe3d5', pill: 'rgba(255,255,255,.13)',
+    stampBg: '#f0d3a8', stampInk: '#5a361e', ring: '#efe3d5', edge: 'rgba(255,255,255,.14)', mark: 'brightness(0) invert(1)',
   },
   {
-    id: 'ramen', en: 'Sunrise Ramen', zh: '日初拉麵', goal: 10, start: 4, reward: 'Free extra chashu', glyph: 'bowl',
-    bg: '#2b3441', bg2: '#374252', fg: '#eef1f5', sub: 'rgba(238,241,245,.68)', pill: 'rgba(255,255,255,.12)',
-    stampBg: '#f2b880', stampInk: '#2b3441', ring: 'rgba(238,241,245,.45)', edge: 'rgba(255,255,255,.12)', mark: 'brightness(0) invert(1)',
+    id: 'ramen', en: 'Sunrise Ramen', zh: '日初拉麵', goal: 10, start: 4, reward: { en: 'Free extra chashu', 'zh-Hant': '免費加叉燒', 'zh-Hans': '免费加叉烧' }, glyph: 'bowl',
+    bg: '#2b3441', bg2: '#374252', fg: '#eef1f5', sub: '#d3d7dc', pill: 'rgba(255,255,255,.12)',
+    stampBg: '#f2b880', stampInk: '#2b3441', ring: '#d3d7dc', edge: 'rgba(255,255,255,.12)', mark: 'brightness(0) invert(1)',
   },
 ]
 const BY_ID = Object.fromEntries(SHOPS.map((s) => [s.id, s])) as Record<string, Shop>
@@ -112,11 +114,110 @@ const IconCheck = () => (
   </svg>
 )
 
+type Str = {
+  gestures: string
+  keys: [string, string][]
+  wallet: string; demo: string
+  ready: string; earned: string; toGo: (n: number) => string
+  stamp: string; openNext: string; reset: string
+  next: [string, string]; full: string
+  spring: [string, string]; springAria: string
+  st: { closed: string; reorder: string; reveal: string; open: string; reduced: string }
+  a: {
+    stamped: (n: string, a: number, g: number, ready: boolean) => string
+    opened: (n: string) => string
+    openedCount: (n: string, c: number, g: number) => string
+    closed: (n: string) => string
+    moved: (n: string, p: number, t: number) => string
+    reset: string
+    card: (en: string, zh: string, c: number, g: number, ready: boolean, reward: string) => string
+  }
+}
+const S: Record<Lang, Str> = {
+  en: {
+    gestures: 'Gestures',
+    keys: [
+      ['Tap a card', 'Lifts it and opens it in place'],
+      ['Tap again, Esc', 'Drops it back into its slot'],
+      ['Hover', `The peek lifts ${LIFT} px`],
+      ['Drag', 'Reorder (long-press on touch; Alt + arrow keys)'],
+      ['Stamp', 'The rows below part by exactly the hidden overlap, the stamp lands, the deck closes'],
+    ],
+    wallet: 'Wallet', demo: 'Demo cards',
+    ready: 'Ready to redeem', earned: 'Earned', toGo: (n) => `${n} to go`,
+    stamp: 'Stamp', openNext: 'Open next card', reset: 'Reset',
+    next: ['Next stamp lands on ', '.'], full: 'Every card is full. Reset to stamp again.',
+    spring: ['spring: stiffness 195 ·', 'damping 22 · ≈290 ms'], springAria: 'spring: stiffness 195, damping 22, about 290 ms',
+    st: { closed: `closed · ${PEEK} px peek`, reorder: 'reorder · ', reveal: `reveal · rows below +${OVERLAP} px`, open: 'open · ', reduced: 'reduced motion · instant' },
+    a: {
+      stamped: (n, a, g, r) => `${n} stamped: ${a} of ${g}.${r ? ' Ready to redeem.' : ''}`,
+      opened: (n) => `${n} opened.`,
+      openedCount: (n, c, g) => `${n} opened: ${c} of ${g} stamps.`,
+      closed: (n) => `${n} closed.`,
+      moved: (n, p, t) => `${n} moved to position ${p} of ${t}.`,
+      reset: 'Deck reset.',
+      card: (en, zh, c, g, r, w) => `${en} ${zh}, ${c} of ${g} stamps${r ? ', ready to redeem' : ''}. Reward: ${w}.`,
+    },
+  },
+  'zh-Hant': {
+    gestures: '手勢',
+    keys: [
+      ['輕觸卡片', '卡片升起並就地展開'],
+      ['再次輕觸或按 Esc', '卡片放回原位'],
+      ['游標懸停', `露出部分升起 ${LIFT} px`],
+      ['拖曳', '重新排序（觸控裝置請長按；亦可用 Alt + 方向鍵）'],
+      ['蓋章', '下方各列恰好讓出被遮住的高度，印章落下，卡組隨即收合'],
+    ],
+    wallet: '錢包', demo: '示範卡片',
+    ready: '可兌換', earned: '已獲得', toGo: (n) => `尚差 ${n} 個`,
+    stamp: '蓋章', openNext: '開啟下一張卡', reset: '重設',
+    next: ['下一個印章將蓋在 ', '。'], full: '所有卡片均已集滿。請重設後再蓋章。',
+    spring: ['彈簧：剛度 195 ·', '阻尼 22 · ≈290 ms'], springAria: '彈簧：剛度 195，阻尼 22，約 290 毫秒',
+    st: { closed: `收合 · 露出 ${PEEK} px`, reorder: '排序 · ', reveal: `展開 · 下方各列 +${OVERLAP} px`, open: '開啟 · ', reduced: '減少動態效果 · 即時' },
+    a: {
+      stamped: (n, a, g, r) => `${n} 已蓋章：${a}/${g}。${r ? '可兌換。' : ''}`,
+      opened: (n) => `已開啟 ${n}。`,
+      openedCount: (n, c, g) => `已開啟 ${n}：${c}/${g} 個印章。`,
+      closed: (n) => `已收合 ${n}。`,
+      moved: (n, p, t) => `${n} 已移至第 ${p} 位（共 ${t} 張）。`,
+      reset: '卡組已重設。',
+      card: (en, zh, c, g, r, w) => `${en} ${zh}，${c}/${g} 個印章${r ? '，可兌換' : ''}。獎勵：${w}。`,
+    },
+  },
+  'zh-Hans': {
+    gestures: '手势',
+    keys: [
+      ['轻点卡片', '卡片升起并原地展开'],
+      ['再点一次或 Esc', '卡片放回原位'],
+      ['鼠标悬停', `露出部分升起 ${LIFT} px`],
+      ['拖动', '重新排序（触屏设备请长按；也可用 Alt + 方向键）'],
+      ['盖章', '下方各行恰好让出被遮挡的高度，印章落下，卡组随即收起'],
+    ],
+    wallet: '钱包', demo: '示例卡片',
+    ready: '可兑换', earned: '已获得', toGo: (n) => `还差 ${n} 个`,
+    stamp: '盖章', openNext: '打开下一张卡', reset: '重置',
+    next: ['下一个印章将盖在 ', '。'], full: '所有卡片都已集满。请重置后再盖章。',
+    spring: ['弹簧：刚度 195 ·', '阻尼 22 · ≈290 ms'], springAria: '弹簧：刚度 195，阻尼 22，约 290 毫秒',
+    st: { closed: `收起 · 露出 ${PEEK} px`, reorder: '排序 · ', reveal: `展开 · 下方各行 +${OVERLAP} px`, open: '打开 · ', reduced: '减少动态效果 · 即时' },
+    a: {
+      stamped: (n, a, g, r) => `${n} 已盖章：${a}/${g}。${r ? '可兑换。' : ''}`,
+      opened: (n) => `已打开 ${n}。`,
+      openedCount: (n, c, g) => `已打开 ${n}：${c}/${g} 个印章。`,
+      closed: (n) => `已收起 ${n}。`,
+      moved: (n, p, t) => `${n} 已移到第 ${p} 位（共 ${t} 张）。`,
+      reset: '卡组已重置。',
+      card: (en, zh, c, g, r, w) => `${en} ${zh}，${c}/${g} 个印章${r ? '，可兑换' : ''}。奖励：${w}。`,
+    },
+  },
+}
+
 type Pressed = { id: string; index: number; key: number } | null
 type Drag = { id: string; y: number } | null
 
 export function WalletDeck() {
   const reduce = useReducedMotion() ?? false
+  const { lang, t } = useLang()
+  const s = S[lang]
   const [order, setOrder] = useState<string[]>(START_ORDER)
   const [counts, setCounts] = useState<Record<string, number>>(START_COUNTS)
   const [openId, setOpenId] = useState<string | null>(null)
@@ -158,7 +259,7 @@ export function WalletDeck() {
     const index = counts[id]
     const after = index + 1
     setCursor((pos + 1) % order.length)
-    const msg = `${shop.en} stamped: ${after} of ${shop.goal}.${after >= shop.goal ? ' Ready to redeem.' : ''}`
+    const msg = s.a.stamped(shop.en, after, shop.goal, after >= shop.goal)
     const apply = () => {
       setCounts((c) => ({ ...c, [id]: c[id] + 1 }))
       setPressed({ id, index, key: Date.now() })
@@ -180,7 +281,7 @@ export function WalletDeck() {
     const k = openId ? order.indexOf(openId) : -1
     const id = order[(k + 1) % order.length]
     setOpenId(id)
-    setAnnounce(`${BY_ID[id].en} opened.`)
+    setAnnounce(s.a.opened(BY_ID[id].en))
   }
 
   const reset = () => {
@@ -195,28 +296,28 @@ export function WalletDeck() {
     setBusy(false)
     setDrag(null)
     setCursor(1)
-    setAnnounce('Deck reset.')
+    setAnnounce(s.a.reset)
   }
 
   const onCardClick = (id: string) => {
     if (suppressClick.current) { suppressClick.current = false; return }
     if (busy) return
-    if (openId === id) { setOpenId(null); setAnnounce(`${BY_ID[id].en} closed.`); return }
+    if (openId === id) { setOpenId(null); setAnnounce(s.a.closed(BY_ID[id].en)); return }
     if (openId) {
       // a tap on the pile below closes the open card, as in Wallet
       setOpenId(null)
-      setAnnounce(`${BY_ID[openId].en} closed.`)
+      setAnnounce(s.a.closed(BY_ID[openId].en))
       return
     }
     setHoverId(null)
     setOpenId(id)
-    setAnnounce(`${BY_ID[id].en} opened: ${counts[id]} of ${BY_ID[id].goal} stamps.`)
+    setAnnounce(s.a.openedCount(BY_ID[id].en, counts[id], BY_ID[id].goal))
   }
 
   const onRootKey = (e: ReactKeyboardEvent) => {
     if (e.key === 'Escape' && openId) {
       e.preventDefault()
-      setAnnounce(`${BY_ID[openId].en} closed.`)
+      setAnnounce(s.a.closed(BY_ID[openId].en))
       setOpenId(null)
     }
   }
@@ -229,7 +330,7 @@ export function WalletDeck() {
     next.splice(from, 1)
     next.splice(to, 0, id)
     setOrder(next)
-    setAnnounce(`${BY_ID[id].en} moved to position ${to + 1} of ${order.length}.`)
+    setAnnounce(s.a.moved(BY_ID[id].en, to + 1, order.length))
   }
 
   const onCardKey = (e: ReactKeyboardEvent, id: string) => {
@@ -295,7 +396,7 @@ export function WalletDeck() {
     if (p.active) {
       suppressClick.current = e.type === 'pointerup'
       const pos = orderRef.current.indexOf(p.id)
-      setAnnounce(`${BY_ID[p.id].en} moved to position ${pos + 1} of ${orderRef.current.length}.`)
+      setAnnounce(s.a.moved(BY_ID[p.id].en, pos + 1, orderRef.current.length))
       setDrag(null)
       setCursor(0)
     }
@@ -325,30 +426,26 @@ export function WalletDeck() {
     return { y: pos * PEEK - (hoverId === id ? LIFT : 0), scale: 1 }
   }
 
-  let stateLine = `closed · ${PEEK} px peek`
-  if (drag) stateLine = `reorder · ${BY_ID[drag.id].en}`
-  else if (revealId) stateLine = `reveal · rows below +${OVERLAP} px`
-  else if (openId) stateLine = `open · ${BY_ID[openId].en}`
+  let stateLine = s.st.closed
+  if (drag) stateLine = s.st.reorder + BY_ID[drag.id].en
+  else if (revealId) stateLine = s.st.reveal
+  else if (openId) stateLine = s.st.open + BY_ID[openId].en
 
   return (
     <div className="deck-wrap" onKeyDown={onRootKey}>
     <div className="deck">
       <div className="deck-legend">
-        <p className="deck-legend__title">Gestures</p>
+        <p className="deck-legend__title">{s.gestures}</p>
         <dl className="deck-keys">
-          <div><dt>Tap a card</dt><dd>Lifts it and opens it in place</dd></div>
-          <div><dt>Tap again, Esc</dt><dd>Drops it back into its slot</dd></div>
-          <div><dt>Hover</dt><dd>The peek lifts {LIFT} px</dd></div>
-          <div><dt>Drag</dt><dd>Reorder (long-press on touch; Alt + arrow keys)</dd></div>
-          <div><dt>Stamp</dt><dd>The rows below part by exactly the hidden overlap, the stamp lands, the deck closes</dd></div>
+          {s.keys.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
         </dl>
       </div>
 
       <div className="deck-stage">
         <div className="deck-stage__bar">
           <img src="img/stamplx-mark.svg" alt="" width={11} height={14} className="deck-stage__mark" />
-          <span className="deck-stage__title">Wallet</span>
-          <span className="deck-stage__demo">Demo cards</span>
+          <span className="deck-stage__title">{s.wallet}</span>
+          <span className="deck-stage__demo">{s.demo}</span>
         </div>
         <div className="deck-deck" ref={deckRef} style={{ height: DECK_H }}>
           {order.map((id, pos) => {
@@ -374,7 +471,7 @@ export function WalletDeck() {
                 animate={{ y, scale }}
                 transition={dragging ? INSTANT : transition}
                 aria-expanded={isOpen}
-                aria-label={`${shop.en} ${shop.zh}, ${count} of ${shop.goal} stamps${ready ? ', ready to redeem' : ''}. Reward: ${shop.reward}.`}
+                aria-label={s.a.card(shop.en, shop.zh, count, shop.goal, ready, t(shop.reward))}
                 inert={displaced}
                 onClick={() => onCardClick(id)}
                 onKeyDown={(e) => onCardKey(e, id)}
@@ -403,7 +500,7 @@ export function WalletDeck() {
                             exit={{ scale: 0.4, opacity: 0 }}
                             transition={transition}
                           >
-                            <IconCheck /> Ready to redeem
+                            <IconCheck /> {s.ready}
                           </motion.span>
                         )}
                       </AnimatePresence>
@@ -458,8 +555,8 @@ export function WalletDeck() {
                   </span>
                   <span className="deck-reward">
                     <span className="deck-reward__text">
-                      <span className="deck-reward__k">{ready ? 'Earned' : `${shop.goal - count} to go`}</span>
-                      {shop.reward}
+                      <span className="deck-reward__k">{ready ? s.earned : s.toGo(shop.goal - count)}</span>
+                      {t(shop.reward)}
                     </span>
                     <img src="img/stamplx-mark.svg" alt="" width={9} height={12} className="deck-card__mark" style={{ filter: shop.mark }} />
                   </span>
@@ -473,23 +570,23 @@ export function WalletDeck() {
       <div className="deck-panel">
         <div className="deck-actions">
           <button type="button" className="deck-btn deck-btn--primary" onClick={stamp} disabled={busy || upcoming === null}>
-            <IconStamp /> Stamp
+            <IconStamp /> {s.stamp}
           </button>
           <button type="button" className="deck-btn" onClick={openNext} disabled={busy}>
-            <IconOpen /> Open next card
+            <IconOpen /> {s.openNext}
           </button>
           <button type="button" className="deck-btn deck-btn--quiet" onClick={reset}>
-            <IconReset /> Reset
+            <IconReset /> {s.reset}
           </button>
         </div>
         <p className="deck-next">
-          {upcoming === null ? 'Every card is full. Reset to stamp again.' : <>Next stamp lands on <b>{BY_ID[order[upcoming]].en}</b>.</>}
+          {upcoming === null ? s.full : <>{s.next[0]}<b>{BY_ID[order[upcoming]].en}</b>{s.next[1]}</>}
         </p>
         <div className="deck-readout">
-          <p aria-label="spring: stiffness 195, damping 22, about 290 ms">
-            <span>spring: stiffness 195 ·</span> <span>damping 22 · ≈290 ms</span>
+          <p aria-label={s.springAria}>
+            <span>{s.spring[0]}</span> <span>{s.spring[1]}</span>
           </p>
-          <p className="deck-readout__state">{reduce ? 'reduced motion · instant' : stateLine}</p>
+          <p className="deck-readout__state">{reduce ? s.st.reduced : stateLine}</p>
         </div>
       </div>
 

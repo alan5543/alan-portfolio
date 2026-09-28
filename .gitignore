@@ -3,3 +3,9 @@ dist
 site/raw
 .DS_Store
 *.log
+backups/
+.impeccable/review/
+.env.local
+**/.env.local
+.wrangler/
+**/.dev.vars

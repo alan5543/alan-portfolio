@@ -34,3 +34,40 @@ The site is Alan Yang's personal site. The whole page is designed as **the Wikip
 - Keep tool output small: don't cat huge files, and don't `find` inside node_modules.
 - Performance: pause rAF loops and simulations when offscreen (IntersectionObserver). No layout thrash in animation loops.
 - Final report (under 200 words): what you built, the files you touched, how you verified it (screenshots taken), and any shared-file change you need from the lead.
+
+---
+# v2 addendum (read this too)
+
+Independent reviews found the site too long, too dense and too self-referential, and found that the "wow" was buried. v2 keeps the wiki concept but stages it better. The site is also now **trilingual**.
+
+## i18n rules (mandatory for every visible string)
+- `src/i18n/lang.tsx` exports:
+  - `useLang()` → `{ lang, setLang, t }`, where `lang` is `'en' | 'zh-Hant' | 'zh-Hans'`.
+  - The type `L = string | { en; 'zh-Hant'?; 'zh-Hans'? }` and `tr(v, lang)`.
+  - `t(v: L)` resolves a localizable value for the current language.
+- Data in `src/data/content.ts` is now typed with `L`: entity name/summary/stat, fact text, work role/blurb, revision title/org/summary, skill group. Always render these through `t(...)`. Never render an `L` directly.
+- Page copy lives in `src/copy/*.tsx` (`useCopy()`). Figures do NOT use it for their own strings. Instead, each figure keeps its own `const S = { en: {...}, 'zh-Hant': {...}, 'zh-Hans': {...} }` inside its own file and picks `S[lang]`. You translate your own strings:
+  - 繁體中文 in **書面語** (formal written Chinese), not Cantonese colloquial. Hong Kong/Taiwan vocabulary is fine.
+  - 简体中文 in standard Mainland usage.
+  - Keep product and proper names in English (Beever Atlas, Stamplx, BeeverBench, Neo4j, React Native, MCP…). Numbers and units are unchanged.
+- Test all three languages. The URL `?lang=zh-Hant` or `?lang=zh-Hans` switches language, as does `localStorage.setItem('atlas-lang', …)`.
+- CJK text runs about 1.8 line-height and wraps differently; check that nothing overflows at 390px in Chinese.
+
+## Tone rules for v2
+- Less wiki chrome: no "cur | diff", "talk | contribs", fake commit hashes or byte counts shown to visitors.
+- The single `--marker` highlight is for key proof points only.
+- Nothing may blur or hide readable content on load.
+- Content must be visible at its final state without interaction (reduced motion, full-page screenshots, and before scroll-in). Animate from a visible default where possible.
+
+---
+# v3 addendum: the Atlas night world
+
+- **Default theme is DARK**: a night star map of memory. Light remains available.
+- **Palette roles:** `--marker` lime = the AI constellation and verified evidence; `--link` blue = the mobile constellation and actions; white/ink = education and other.
+- New tokens:
+  - `--glow-ai`, `--glow-mobile`
+  - `--panel-edge` (inset top highlight)
+  - `--radius-panel: 12px` (specimen panels)
+- Wiki grammar (citations, infobox, contents) stays as functional texture, not costume.
+- **Cross-component event:** whenever Ask Atlas (the hero AskDemo or the ⌘K palette) retrieves, it dispatches `window.dispatchEvent(new CustomEvent('atlas:retrieve', { detail: { query: string, factIds: string[], entityIds: string[], scores: number[], abstained: boolean, source: 'demo' | 'palette' } }))`. The hero StarMap listens and lights the matching stars.
+- **Machine limits:** the owner's 16 GB Mac. Use exactly ONE agent-browser session, at most about 12 screenshots, and ALWAYS close it (`/tmp/ab.sh <s> close`) before finishing.
