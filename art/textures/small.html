@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Special+Gothic:wdth,wght@75..100,400..700&family=Special+Gothic+Expanded+One&family=Permanent+Marker&family=Libre+Barcode+39&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{background:transparent;width:1700px;color:#15171c;font-family:'Special Gothic'}
+.t{position:relative;margin:20px;overflow:hidden}.x{font-family:'Special Gothic Expanded One';font-weight:400;letter-spacing:-.03em}
+/* boarding pass 8.4 x 18.6 cm @ 60 */
+#pass{width:504px;height:1116px;background:#fdfdfb;border-radius:26px}
+#pass .top{background:#2f9ee8;color:#fff;height:214px;padding:30px 34px}#pass .top b{font-size:47px;line-height:1;display:block}#pass .top span{font-size:26px;font-weight:600;display:block;margin-top:14px}
+#pass .r{padding:34px 34px 0;position:relative}#pass .r p{font-size:24px;font-weight:600;color:#5a5f69}#pass .r b{font-size:112px;line-height:.98;display:block}
+#pass .pl{position:absolute;right:34px;top:142px;width:106px}
+#pass .li{margin:26px 34px 0;border-top:4px solid #15171c;padding-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:16px 10px;font-size:30px;font-weight:650}
+#pass .li span{display:flex;align-items:center;gap:12px}#pass .li i{width:26px;height:26px;border-radius:50%;background:#2f9ee8;display:block}
+#pass .tear{position:absolute;left:0;right:0;bottom:200px;border-top:7px dotted #b9bec8}
+#pass .bc{position:absolute;left:34px;right:34px;bottom:24px;height:146px;background:repeating-linear-gradient(90deg,#15171c 0 6px,#fdfdfb 6px 11px,#15171c 11px 14px,#fdfdfb 14px 24px,#15171c 24px 34px,#fdfdfb 34px 38px)}
+/* receipt 7.6 x 19.4 @60 */
+#rec{width:456px;height:1164px;padding:44px 34px;font-size:30px;font-weight:550;background:#fdfdfb;-webkit-mask:linear-gradient(#000 0 0) 0 0/100% calc(100% - 20px) no-repeat,conic-gradient(from -45deg at 50% 100%,#0000 0 0) 0 0,linear-gradient(135deg,#000 50%,#0000 0) 0 100%/24px 21px repeat-x}
+#rec .h{font-size:50px;text-align:center;line-height:1}#rec .d{text-align:center;font-size:25px;color:#5a5f69;margin:14px 0 26px}
+#rec div.l{display:flex;justify-content:space-between;padding:13px 0;align-items:center}#rec .l i{font-style:normal;color:#fff;font-size:20px;font-weight:700;border-radius:50%;width:34px;height:34px;line-height:34px;text-align:center;margin-left:-8px;border:2px solid #fdfdfb;box-sizing:content-box}
+#rec .l em{font-style:normal;margin-left:auto;margin-right:16px;display:flex}
+#rec .a{background:#e0401f}#rec .b{background:#1b55e2}#rec .c{background:#146234}
+#rec .tot{border-top:4px dashed #15171c;margin-top:20px;padding-top:22px!important;font-size:42px;font-weight:700}
+#rec .sp{background:#15171c;color:#fdfdfb;border-radius:12px;padding:20px 22px!important;margin-top:18px;font-size:33px;font-weight:650}
+#rec .ty{text-align:center;margin-top:34px;font-size:26px;color:#5a5f69}
+/* slate 17 x 11 @70 */
+#slate{width:1190px;height:770px;background:#1c1f25;color:#fbfaf6;padding:34px 44px;border-radius:14px}
+#slate .g{display:grid;grid-template-columns:repeat(3,1fr);border:5px solid #fbfaf6;height:100%}
+#slate .g>div{border:3px solid #fbfaf6;padding:16px 22px;position:relative}#slate .g small{font-size:30px;font-weight:600;display:block}#slate .g b{font-family:'Permanent Marker';font-weight:400;font-size:96px;line-height:1.05;letter-spacing:0;display:block}
+#slate .w{grid-column:span 3}#slate .w b{font-size:112px}
+#ptag{width:300px;height:170px;background:#fff3c9;border-radius:16px;font-size:84px;text-align:center;line-height:170px}
+.pen{width:900px;height:44px;font:700 38px/44px 'Special Gothic';letter-spacing:.04em;color:#fff;text-align:left}
+</style>
+<div class="t" id="pass"><div class="top x"><b>Telegram Travel Agent</b></div><div class="r"><p>From</p><b class="x">HKG</b><p style="margin-top:22px">To</p><b class="x">YYZ</b><svg class="pl" viewBox="0 0 24 24"><path fill="#2f9ee8" d="M21 16v-2l-8-5V3.500a1.500 1.500 0 0 0-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z" transform="rotate(180 12 12)"/></svg></div><div class="li"><span><i></i>Flight</span><span><i></i>Stay</span><span><i></i>Sights</span><span><i></i>Money</span></div><div class="tear"></div><div class="bc"></div></div>
+<div class="t" id="rec"><p class="h x">Grocery<br>Share</p><p class="d">Photo in, record out</p>
+<div class="l"><span>Eggs</span><em><i class="a">A</i></em>5.20</div><div class="l"><span>Rice</span><em><i class="a">A</i><i class="b">B</i><i class="c">C</i></em>14.50</div><div class="l"><span>Tofu</span><em><i class="b">B</i></em>2.80</div><div class="l"><span>Milk</span><em><i class="a">A</i><i class="c">C</i></em>4.60</div><div class="l"><span>Bok choy</span><em><i class="b">B</i><i class="c">C</i></em>3.40</div><div class="l"><span>Soy sauce</span><em><i class="a">A</i><i class="b">B</i><i class="c">C</i></em>5.50</div>
+<div class="l tot"><span>Total</span>36.00</div><div class="l sp"><span>Paid by</span>A</div><div class="l" style="margin-top:16px;font-weight:650"><span>B owes A</span>11.17</div><div class="l" style="font-weight:650"><span>C owes A</span>10.67</div></div>
+<div class="t" id="slate"><div class="g"><div class="w"><small>PROD.</small><b>ContentFarm</b></div><div><small>AGENTS</small><b>6</b></div><div><small>TAKE</small><b>3</b></div><div><small>FINAL CUT</small><b>YOU</b></div></div></div>
+<div class="t x" id="ptag">2.7B</div>
+<div class="t pen" id="pena">McGill UAsk &nbsp;Professor</div><div class="t pen" id="penb">McGill UAsk &nbsp;TA</div><div class="t pen" id="penc" style="color:#15171c">McGill UAsk &nbsp;Student</div>
