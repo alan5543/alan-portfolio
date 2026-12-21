@@ -1,6 +1,6 @@
 {
   "source": "site/src/data/content.ts",
-  "exportedAt": "2026-09-28T04:58:42.538Z",
+  "exportedAt": "2026-12-21T22:27:08.955Z",
   "facts": [
     {
       "id": "f01",
@@ -27,9 +27,9 @@
     {
       "id": "f02",
       "text": {
-        "en": "He is the lead engineer and top contributor of Beever Atlas, with 573 of 677 commits on the open-source repository.",
-        "zh-Hant": "他是 Beever Atlas 的工程負責人及最大貢獻者：開源代碼庫的 677 次提交中，573 次出自他手。",
-        "zh-Hans": "他是 Beever Atlas 的工程负责人和头号贡献者：开源代码仓库的 677 次提交中，573 次出自他手。"
+        "en": "He is the lead engineer and top contributor of Beever Atlas, with 573 of 678 commits on the open-source repository.",
+        "zh-Hant": "他是 Beever Atlas 的工程負責人及最大貢獻者：開源代碼庫的 678 次提交中，573 次出自他手。",
+        "zh-Hans": "他是 Beever Atlas 的工程负责人和头号贡献者：开源代码仓库的 678 次提交中，573 次出自他手。"
       },
       "refs": [
         1
@@ -44,9 +44,9 @@
     {
       "id": "f03",
       "text": {
-        "en": "Beever Atlas has 448 GitHub stars and was announced by PR Newswire and syndicated to Yahoo Finance in May 2026.",
-        "zh-Hant": "Beever Atlas 已獲 448 個 GitHub 星標；2026 年 5 月經 PR Newswire 正式發布，並由 Yahoo Finance 轉載。",
-        "zh-Hans": "Beever Atlas 已获得 448 个 GitHub 星标，并于 2026 年 5 月通过 PR Newswire 发布，由 Yahoo Finance 转载。"
+        "en": "Beever Atlas has 455 GitHub stars and was announced by PR Newswire and syndicated to Yahoo Finance in May 2026.",
+        "zh-Hant": "Beever Atlas 已獲 455 個 GitHub 星標；2026 年 5 月經 PR Newswire 正式發布，並由 Yahoo Finance 轉載。",
+        "zh-Hans": "Beever Atlas 已获得 455 个 GitHub 星标，并于 2026 年 5 月通过 PR Newswire 发布，由 Yahoo Finance 转载。"
       },
       "refs": [
         1,
@@ -152,9 +152,9 @@
     {
       "id": "f08",
       "text": {
-        "en": "Alan co-founded Stamplx in January 2026 and is its CTO and sole engineer. Stamplx has launched; its App Store release is coming soon.",
-        "zh-Hant": "Alan 於 2026 年 1 月聯合創辦 Stamplx，擔任技術總監兼唯一工程師。Stamplx 已正式推出，App Store 版即將上架。",
-        "zh-Hans": "Alan 于 2026 年 1 月联合创立 Stamplx，担任 CTO 兼唯一工程师。Stamplx 已正式上线，App Store 版即将上架。"
+        "en": "Alan co-founded Stamplx in January 2026 and is its CTO and sole engineer. Stamplx is a stamp card for small shops that opens in the browser: customers scan a code at the counter and have nothing to install.",
+        "zh-Hant": "Alan 於 2026 年 1 月聯合創辦 Stamplx，擔任技術總監兼唯一工程師。Stamplx 是給小店用的印花卡，在瀏覽器就能打開：顧客在櫃台掃碼，不用安裝任何東西。",
+        "zh-Hans": "Alan 于 2026 年 1 月联合创立 Stamplx，担任 CTO 兼唯一工程师。Stamplx 是给小店用的集章卡，在浏览器就能打开：顾客在柜台扫码，不用安装任何东西。"
       },
       "refs": [
         8
@@ -169,9 +169,9 @@
     {
       "id": "f09",
       "text": {
-        "en": "Stamplx’s customer and merchant apps run on iOS, Android, iPad and web from one React Native (New Architecture) + Expo codebase with 86 screens.",
-        "zh-Hant": "Stamplx 的顧客端與商戶端應用共用一套 React Native（New Architecture）+ Expo 代碼庫，共 86 個畫面，覆蓋 iOS、Android、iPad 及網頁。",
-        "zh-Hans": "Stamplx 的顾客端与商户端应用基于一套 React Native（New Architecture）+ Expo 代码库，共 86 个页面，覆盖 iOS、Android、iPad 和 Web。"
+        "en": "The first version of Stamplx was one React Native (New Architecture) + Expo codebase with 86 screens, for customers and merchants on iOS, Android, iPad and web. Alan then rebuilt it as a web app.",
+        "zh-Hant": "Stamplx 第一版是一套 React Native（New Architecture）+ Expo 代碼庫，共 86 個畫面，顧客和商戶可在 iOS、Android、iPad 及網頁使用。其後 Alan 把它重寫成網頁應用。",
+        "zh-Hans": "Stamplx 第一版是一套 React Native（New Architecture）+ Expo 代码库，共 86 个页面，顾客和商户可在 iOS、Android、iPad 和 Web 上使用。之后 Alan 把它重写成网页应用。"
       },
       "refs": [
         8
@@ -190,9 +190,9 @@
     {
       "id": "f10",
       "text": {
-        "en": "Frame-level profiling of the Stamplx wallet deck cut gesture stalls from 550ms to 43ms and card-open latency from 729ms to 419ms.",
-        "zh-Hant": "逐幀剖析 Stamplx 錢包卡組後，手勢卡頓由 550 ms 降至 43 ms，開卡延遲由 729 ms 縮短至 419 ms。",
-        "zh-Hans": "逐帧分析 Stamplx 钱包卡组后，手势卡顿从 550 ms 降至 43 ms，开卡延迟从 729 ms 缩短至 419 ms。"
+        "en": "On the React Native version of Stamplx, frame-level profiling of the wallet deck cut gesture stalls from 550ms to 43ms and card-open latency from 729ms to 419ms.",
+        "zh-Hant": "在 Stamplx 的 React Native 版本，Alan 逐幀剖析錢包卡組，把手勢卡頓由 550 ms 降至 43 ms，開卡延遲由 729 ms 縮短至 419 ms。",
+        "zh-Hans": "在 Stamplx 的 React Native 版本，Alan 逐帧分析钱包卡组，把手势卡顿从 550 ms 降至 43 ms，开卡延迟从 729 ms 缩短至 419 ms。"
       },
       "refs": [
         9
@@ -228,9 +228,9 @@
     {
       "id": "f12",
       "text": {
-        "en": "Stamplx is gated by about 3,400 automated tests, built with parallel Claude Code agents under human review.",
-        "zh-Hant": "Stamplx 由約 3,400 項自動化測試把關；開發由多個 Claude Code 智能體並行完成，並經人工審查。",
-        "zh-Hans": "Stamplx 由约 3,400 项自动化测试把关；开发由多个 Claude Code 智能体并行完成，并经人工审查。"
+        "en": "The React Native version of Stamplx was gated by about 3,400 automated tests, built with parallel Claude Code agents under human review.",
+        "zh-Hant": "Stamplx 的 React Native 版本由約 3,400 項自動化測試把關；開發由多個 Claude Code 智能體並行完成，並經人工審查。",
+        "zh-Hans": "Stamplx 的 React Native 版本由约 3,400 项自动化测试把关；开发由多个 Claude Code 智能体并行完成，并经人工审查。"
       },
       "refs": [
         9
@@ -444,9 +444,9 @@
     {
       "id": "f24",
       "text": {
-        "en": "His React Native work is Stamplx (2026): customer and merchant apps from one React Native + Expo codebase. Earlier mobile work was native: the Lalamove Android Driver app in Kotlin and Java (2022–23), and the Solos AirGo app in Swift and Kotlin (2021–22).",
-        "zh-Hant": "他以 React Native 開發的產品是 Stamplx（2026 年）：顧客端與商戶端應用共用一套 React Native + Expo 代碼。更早的手機應用則是原生開發：以 Kotlin 及 Java 開發 Lalamove 的 Android 司機應用（2022–23 年），以 Swift 及 Kotlin 開發 Solos AirGo 應用（2021–22 年）。",
-        "zh-Hans": "他用 React Native 开发的产品是 Stamplx（2026 年）：顾客端与商户端应用共用一套 React Native + Expo 代码。更早的移动应用则是原生开发：用 Kotlin 和 Java 开发 Lalamove 的 Android 司机端应用（2022–23 年），用 Swift 和 Kotlin 开发 Solos AirGo 应用（2021–22 年）。"
+        "en": "His React Native work is the first version of Stamplx (2026): customer and merchant apps from one React Native + Expo codebase, since rebuilt for the web. Earlier mobile work was native: the Lalamove Android Driver app in Kotlin and Java (2022–23), and the Solos AirGo app in Swift and Kotlin (2021–22).",
+        "zh-Hant": "他以 React Native 開發的是 Stamplx 第一版（2026 年）：顧客端與商戶端應用共用一套 React Native + Expo 代碼，其後重寫成網頁版。更早的手機應用則是原生開發：以 Kotlin 及 Java 開發 Lalamove 的 Android 司機應用（2022–23 年），以 Swift 及 Kotlin 開發 Solos AirGo 應用（2021–22 年）。",
+        "zh-Hans": "他用 React Native 开发的是 Stamplx 第一版（2026 年）：顾客端与商户端应用共用一套 React Native + Expo 代码，之后重写成网页版。更早的移动应用则是原生开发：用 Kotlin 和 Java 开发 Lalamove 的 Android 司机端应用（2022–23 年），用 Swift 和 Kotlin 开发 Solos AirGo 应用（2021–22 年）。"
       },
       "refs": [
         8,
@@ -516,9 +516,9 @@
     {
       "id": "f27",
       "text": {
-        "en": "Why hire Alan: he builds AI products end to end. He leads engineering on Beever Atlas (573 of 677 commits; 72% vs 37% for a reranked-RAG baseline on BeeverBench), and as Stamplx’s CTO and sole engineer he built and launched customer and merchant apps for four platforms from one React Native codebase.",
-        "zh-Hant": "為什麼要聘請 Alan：他能從構思到上線，一手打造 AI 產品。他主導 Beever Atlas 的工程開發（677 次提交中 573 次出自他手；BeeverBench 準確率 72%，重排序 RAG 基線僅 37%）；身為 Stamplx 技術總監兼唯一工程師，他以一套 React Native 代碼打造並推出顧客端與商戶端應用，覆蓋四個平台。",
-        "zh-Hans": "为什么要聘请 Alan：他能从构思到上线，一手打造 AI 产品。他主导 Beever Atlas 的工程研发（677 次提交中 573 次出自他手；BeeverBench 准确率 72%，重排序 RAG 基线仅 37%）；作为 Stamplx 的 CTO 兼唯一工程师，他用一套 React Native 代码打造并上线了顾客端与商户端应用，覆盖四个平台。"
+        "en": "Alan builds AI products end to end. He leads engineering on Beever Atlas (573 of 678 commits; 72% vs 37% for a reranked-RAG baseline on BeeverBench), and as Stamplx’s CTO and sole engineer he built its customer and merchant apps twice: first in React Native for four platforms, then as a web app.",
+        "zh-Hant": "Alan 能從構思到上線，一手打造 AI 產品。他主導 Beever Atlas 的工程開發（678 次提交中 573 次出自他手；BeeverBench 準確率 72%，重排序 RAG 基線僅 37%）；身為 Stamplx 技術總監兼唯一工程師，他先以 React Native 為四個平台打造顧客端與商戶端應用，其後再重寫成網頁版。",
+        "zh-Hans": "Alan 能从构思到上线，一手打造 AI 产品。他主导 Beever Atlas 的工程研发（678 次提交中 573 次出自他手；BeeverBench 准确率 72%，重排序 RAG 基线仅 37%）；作为 Stamplx 的 CTO 兼唯一工程师，他先用 React Native 为四个平台打造顾客端与商户端应用，之后再重写成网页版。"
       },
       "refs": [
         1,
@@ -578,9 +578,9 @@
     {
       "id": "f30",
       "text": {
-        "en": "Alan’s biggest impact so far is Beever Atlas: an open-source agent memory platform with 448 GitHub stars, listed on the Official MCP Registry, open-sourced through PR Newswire and Yahoo Finance, and showcased at Toronto Tech Week 2026.",
-        "zh-Hant": "Alan 至今影響力最大的作品是 Beever Atlas：這個開源智能體記憶平台獲得 448 個 GitHub 星標，已在官方 MCP Registry 上架，經 PR Newswire 及 Yahoo Finance 宣布開源，並在 2026 年多倫多科技週展示。",
-        "zh-Hans": "Alan 至今影响力最大的作品是 Beever Atlas：这个开源智能体记忆平台获得 448 个 GitHub 星标，已在官方 MCP Registry 上架，经 PR Newswire 及 Yahoo Finance 宣布开源，并在 2026 年多伦多科技周展示。"
+        "en": "Alan’s biggest impact so far is Beever Atlas: an open-source agent memory platform with 455 GitHub stars, listed on the Official MCP Registry, open-sourced through PR Newswire and Yahoo Finance, and showcased at Toronto Tech Week 2026.",
+        "zh-Hant": "Alan 至今影響力最大的作品是 Beever Atlas：這個開源智能體記憶平台獲得 455 個 GitHub 星標，已在官方 MCP Registry 上架，經 PR Newswire 及 Yahoo Finance 宣布開源，並在 2026 年多倫多科技週展示。",
+        "zh-Hans": "Alan 至今影响力最大的作品是 Beever Atlas：这个开源智能体记忆平台获得 455 个 GitHub 星标，已在官方 MCP Registry 上架，经 PR Newswire 及 Yahoo Finance 宣布开源，并在 2026 年多伦多科技周展示。"
       },
       "refs": [
         1,
@@ -598,9 +598,9 @@
     {
       "id": "f31",
       "text": {
-        "en": "How Alan works: he builds with AI agents under human review. Stamplx is gated by about 3,400 automated tests written with parallel Claude Code agents, and he reviews every change himself.",
-        "zh-Hant": "Alan 的工作方式：與 AI 智能體協作開發，由人把關。Stamplx 約 3,400 項自動化測試由多個 Claude Code 智能體並行編寫，每項改動都由他親自審查。",
-        "zh-Hans": "Alan 的工作方式：与 AI 智能体协作开发，由人把关。Stamplx 约 3,400 项自动化测试由多个 Claude Code 智能体并行编写，每项改动都由他亲自审查。"
+        "en": "How Alan works: he builds with AI agents under human review. The React Native version of Stamplx was gated by about 3,400 automated tests written with parallel Claude Code agents, and he reviews every change himself.",
+        "zh-Hant": "Alan 的工作方式：與 AI 智能體協作開發，由人把關。Stamplx 的 React Native 版本約有 3,400 項自動化測試，由多個 Claude Code 智能體並行編寫，每項改動都由他親自審查。",
+        "zh-Hans": "Alan 的工作方式：与 AI 智能体协作开发，由人把关。Stamplx 的 React Native 版本约有 3,400 项自动化测试，由多个 Claude Code 智能体并行编写，每项改动都由他亲自审查。"
       },
       "refs": [
         8
@@ -615,9 +615,9 @@
     {
       "id": "f32",
       "text": {
-        "en": "Mobile apps Alan has shipped to users: the Lalamove Driver app on Google Play (20+ markets), the Solos AirGo app, and Stamplx, which has launched with its App Store release coming soon.",
-        "zh-Hant": "Alan 已交到用戶手上的手機應用：Google Play 上的 Lalamove 司機應用（覆蓋 20 多個市場）、Solos AirGo 應用，以及已正式推出、App Store 版即將上架的 Stamplx。",
-        "zh-Hans": "Alan 已交付用户的移动应用：Google Play 上的 Lalamove 司机端应用（覆盖 20 多个市场）、Solos AirGo 应用，以及已正式上线、App Store 版即将上架的 Stamplx。"
+        "en": "Mobile apps Alan has shipped to users: the Lalamove Driver app on Google Play (20+ markets) and the Solos AirGo app. He also built the first version of Stamplx in React Native for iOS, Android and iPad.",
+        "zh-Hant": "Alan 已交到用戶手上的手機應用：Google Play 上的 Lalamove 司機應用（覆蓋 20 多個市場），以及 Solos AirGo 應用。他亦以 React Native 為 iOS、Android 及 iPad 開發了 Stamplx 第一版。",
+        "zh-Hans": "Alan 已交付用户的移动应用：Google Play 上的 Lalamove 司机端应用（覆盖 20 多个市场），以及 Solos AirGo 应用。他也用 React Native 为 iOS、Android 和 iPad 开发了 Stamplx 第一版。"
       },
       "refs": [
         12,
@@ -668,6 +668,23 @@
         {
           "id": "lalamove",
           "name": "Lalamove"
+        }
+      ]
+    },
+    {
+      "id": "f35",
+      "text": {
+        "en": "Alan speaks Cantonese and Mandarin natively, and is fluent in English.",
+        "zh-Hant": "Alan 的母語是廣東話和普通話，英語流利。",
+        "zh-Hans": "Alan 的母语是粤语和普通话，英语流利。"
+      },
+      "refs": [
+        20
+      ],
+      "entities": [
+        {
+          "id": "alan",
+          "name": "Alan Yang"
         }
       ]
     },

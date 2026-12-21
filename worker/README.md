@@ -1,6 +1,6 @@
-# Ask Atlas Worker
+# Ask worker
 
-A Cloudflare Worker that gives the site's Ask Atlas an optional **AI answer**. It uses Workers AI and is grounded **only** in the Worker's own copy of the site's 26 facts (`src/facts.json`). The client never sends facts, and the Worker would ignore them if it did.
+A Cloudflare Worker that gives the site's Ask section an optional **AI answer**. It uses Workers AI and is grounded **only** in the Worker's own copy of the site's 35 facts (`src/facts.json`). The client never sends facts, and the Worker would ignore them if it did.
 
 - `POST /ask` takes `{ "question": string, "lang": "en" | "zh-Hant" | "zh-Hans" }` and returns `{ answer, factIds, abstained, model, facts }`.
 - `GET /health` returns `{ ok, facts, model }`.
@@ -38,7 +38,7 @@ If `VITE_ATLAS_API_URL` is unset, the AI option is hidden and the site behaves e
 - **Sensitive topics:** questions about visa or work authorization, salary or compensation, and notice period or availability never reach the model. They route deterministically to "ask Alan directly" (fact `f23`).
 - **Limits:** 10 requests/min per IP through the Rate Limiting binding (429 + `Retry-After`), a 12 s model timeout (504), and a 4 KB body cap.
 
-The site then shows the instant retrieval trace first and replaces the answer with the AI answer when it arrives. The AI answer is labelled "AI answer · Workers AI · grounded in 26 facts", and its citations are mapped from fact ids to the article's `[n]` refs. On a 429, a timeout or any other error, the site keeps the retrieval answer and shows a quiet note.
+While the Worker is answering, the site shows a waiting slip. The answer then appears with the sources of the facts it cites. On a 429, a timeout or any other error, the site shows the answer it finds itself in the same facts, so the section never goes dead.
 
 ## Free tier (per Cloudflare docs, checked September 2026)
 
