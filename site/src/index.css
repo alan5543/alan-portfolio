@@ -1,46 +1,62 @@
-@import '@fontsource/libertinus-serif/400.css';
-@import '@fontsource/libertinus-serif/400-italic.css';
-@import '@fontsource/libertinus-serif/600.css';
-@import '@fontsource/libertinus-serif/700.css';
-@import '@fontsource-variable/jetbrains-mono';
-@import './styles/tokens.css';
+@import '@fontsource-variable/special-gothic/wght.css';
+@import '@fontsource/special-gothic-expanded-one/400.css';
+
+/* the Chinese half of the display face, cut to the characters in use (npm run cjk-font) */
+@font-face { font-family: 'Alan Hei HK'; src: url('/v5/fonts/display-zh-Hant.woff2') format('woff2'); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: 'Alan Hei SC'; src: url('/v5/fonts/display-zh-Hans.woff2') format('woff2'); font-weight: 400 900; font-display: swap; }
+
+/* Colour is by place: the table is blue, and every project owns one flat colour. */
+:root {
+  --ink: #14161b;
+  --paper: #fdfdfb;
+  --table: #2f5bff;
+  --lemon: #ffc21f;
+  --atlas: #ffb52b;
+  --stamplx: #124324;
+  --edumate: #c9baff;
+  --botornot: #8ed8ff;
+  --lalamove: #ff6a1f;
+  --solos: #e8ecf2;
+
+  --cjk: 'PingFang HK', 'PingFang TC', 'Noto Sans HK', 'Noto Sans TC', 'Microsoft JhengHei';
+  --hei: 'Alan Hei HK';
+  --display: 'Special Gothic Expanded One', var(--hei), var(--cjk), 'Arial Black', sans-serif;
+  --text: 'Special Gothic Variable', var(--cjk), 'Helvetica Neue', Arial, sans-serif;
+
+  /* one centimetre on the table */
+  --u: min(max(100vw / 46, 100svh / 29), 100svh / 21);
+  --cw: calc(20.4 * var(--u));
+  --ch: calc(13.2 * var(--u));
+  --card-r: calc(0.42 * var(--u));
+  --pad: clamp(20px, 5vw, 88px);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+:root[data-lang='zh-Hans'] { --cjk: 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei'; --hei: 'Alan Hei SC'; }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-html.lenis, html.lenis body { height: auto; }
-.lenis.lenis-smooth { scroll-behavior: auto !important; }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font: 400 16px/1.65 var(--sans);
-  font-kerning: normal;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-}
-img, svg, canvas { display: block; max-width: 100%; }
-button { font: inherit; color: inherit; }
-
-/* Browser surfaces carry the world too */
-::selection { background: var(--marker); color: var(--marker-ink); }
-:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
-* { scrollbar-width: thin; scrollbar-color: var(--rule-soft) transparent; }
-::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-thumb { background: var(--rule-soft); border-radius: 10px; border: 3px solid var(--paper); }
-input, textarea { caret-color: var(--link); }
-
-a { color: var(--link); text-decoration: none; text-underline-offset: .18em; text-decoration-thickness: 1px; }
-a:hover { color: var(--link-hover); text-decoration: underline; }
-a.redlink { color: var(--redlink); }
-.tnum { font-variant-numeric: tabular-nums; }
-.mono { font-family: var(--mono); font-size: .84em; letter-spacing: -.01em; }
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-
-h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); text-wrap: balance; }
-h2 { font-size: clamp(1.8rem, 1.3rem + 1.3vw, 2.4rem); line-height: 1.2; margin: 2.4em 0 .5em; padding-bottom: .15em; border-bottom: 1px solid var(--rule); }
-h3 { font-family: var(--sans); font-weight: 700; font-size: 1.12rem; margin: 1.8em 0 .4em; }
-p { margin: 0 0 1em; max-width: var(--measure); text-wrap: pretty; }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+* { margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--table); scroll-behavior: smooth; }
+body { font: 400 clamp(17px, 0.55vw + 11px, 20px) / 1.5 var(--text); color: var(--ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: clip; }
+:root:not([data-lang='en']) body { line-height: 1.7; }
+ul, ol { list-style: none; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+a { color: inherit; }
+input { font: inherit; color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; letter-spacing: -0.03em; line-height: 0.96; text-wrap: balance; }
+:where(:root:not([data-lang='en'])) :is(h1, h2, h3) { letter-spacing: -0.01em; line-height: 1.16; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+::selection { background: var(--lemon); color: var(--ink); }
+.nb { white-space: nowrap; }
+.zh { word-break: keep-all; overflow-wrap: anywhere; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* the built page holds English. For another language the table and the name are there at once, and the words wait for theirs */
+:root:not([data-lang='en']) #root[data-en] :is(main > :not(.table), .langs, .front__say, .front__act, .face--back) { visibility: hidden; }
+.skip { position: fixed; left: 16px; top: -80px; z-index: 100; background: var(--ink); color: var(--paper); padding: 12px 18px; border-radius: 8px; }
+.skip:focus { top: 16px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
+/* on a tall screen the card stands up */
+@media (max-aspect-ratio: 4/5) {
+  :root { --u: max(100vw / 19.4, 100svh / 42); --cw: calc(16.6 * var(--u)); --ch: calc(24.6 * var(--u)); --card-r: calc(0.7 * var(--u)); }
 }

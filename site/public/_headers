@@ -1,0 +1,5 @@
+# Cloudflare Pages. Files in /assets have a hash in their name and never change; the rest may be redrawn.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/v5/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

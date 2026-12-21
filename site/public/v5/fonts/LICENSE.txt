@@ -1,0 +1,2 @@
+display-zh-Hant.woff2 is a subset of Chiron Hei HK, display-zh-Hans.woff2 a subset of Noto Sans SC.
+Both fonts are under the SIL Open Font License 1.1: https://openfontlicense.org

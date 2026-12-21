@@ -1,34 +1,50 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Alan Yang · AI Engineer</title>
-    <meta name="description" content="Alan Yang is a Toronto-based AI engineer who builds AI products end to end: lead engineer of Beever Atlas (open-source agent memory) and co-founder & CTO of Stamplx." />
-    <meta property="og:title" content="Alan Yang · AI Engineer" />
-    <meta property="og:description" content="I build AI products end to end: agent memory, LLM systems, and mobile apps that feel instant." />
+    <title>Alan Yang, AI engineer</title>
+    <meta name="description" content="I build AI agents that remember, and the apps people use them in. Lead engineer of Beever Atlas, co-founder and CTO of Stamplx. Based in Toronto." />
+    <meta name="theme-color" content="#2f5bff" />
+    <link rel="canonical" href="https://alanyang.pages.dev/" />
     <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://alanyang.pages.dev/" />
+    <meta property="og:title" content="Alan Yang, AI engineer" />
+    <meta property="og:description" content="I build AI agents that remember, and the apps people use them in. Have a look at what’s on my table." />
     <meta property="og:image" content="https://alanyang.pages.dev/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A blue table seen from above. Alan Yang’s business card lies in the middle, with a toy robot, a book, a parcel, a phone and a pair of glasses around it." />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="canonical" href="https://alanyang.pages.dev/" />
-    <meta name="theme-color" content="#0a0e14" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <link rel="preload" as="image" href="img/alan-240.webp" />
+    <link rel="preload" as="image" href="v5/alan.webp" fetchpriority="high" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alan Yang",
+        "url": "https://alanyang.pages.dev/",
+        "image": "https://alanyang.pages.dev/og.png",
+        "jobTitle": "AI Research Engineer",
+        "worksFor": [{ "@type": "Organization", "name": "Beever AI" }, { "@type": "Organization", "name": "Stamplx", "url": "https://www.stamplx.com" }],
+        "alumniOf": [{ "@type": "CollegeOrUniversity", "name": "McGill University" }, { "@type": "CollegeOrUniversity", "name": "City University of Hong Kong" }],
+        "address": { "@type": "PostalAddress", "addressLocality": "Toronto", "addressRegion": "ON", "addressCountry": "CA" },
+        "knowsLanguage": ["en", "yue", "zh"],
+        "sameAs": ["https://linkedin.com/in/alanyang514", "https://github.com/alan5543"]
+      }
+    </script>
+    <!-- The language is settled before the first paint: ?lang=, then the last choice, then the browser. -->
     <script>
-      var t = 'dark'; try { t = localStorage.getItem('atlas-theme') || 'dark' } catch (e) {} document.documentElement.dataset.theme = t
+      !(function (d) {
+        var ok = ['en', 'zh-Hant', 'zh-Hans'], l
+        try { l = new URLSearchParams(location.search).get('lang'); if (ok.indexOf(l) < 0) l = localStorage.getItem('atlas-lang') } catch (e) {}
+        if (ok.indexOf(l) < 0) { var n = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').toLowerCase(); l = n.indexOf('zh') ? 'en' : /tw|hk|mo|hant/.test(n) ? 'zh-Hant' : 'zh-Hans' }
+        d.lang = d.dataset.lang = l
+      })(document.documentElement)
     </script>
   </head>
   <body>
-    <!--
-    THESIS (v4): A simple, stylish one-scroll portfolio. The visitor knows in ten seconds who Alan is (AI Engineer), sees four products he built end to end with one or two outcomes each, and can go deeper only if they choose (case-study dialogs).
-    OWN-WORLD: Atlas's night sky: night paper #0a0e14, a WebGL memory star map in the hero, Libertinus Serif display type over a system sans, lime = AI, blue = mobile and actions. Light theme one click away.
-    STORY: Hero → Selected work (bento of four, featured Beever Atlas) → More projects → Experience, education, toolbox → Ask my AI (grounded answers with sources) → Let's talk.
-    RULES: No wiki chrome, no citation numbers on the page, one idea per section, details live in case studies, everything trilingual (EN / 繁中 書面語 / 简中).
-    -->
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
