@@ -1,0 +1,1491 @@
+Alan Yang, AI Engineer in Toronto
+Alan Yang，多倫多 AI 工程師
+Alan Yang，多伦多 AI 工程师
+
+Alan Yang is an AI engineer in Toronto. Lead AI engineer at Beever AI, co-founder and CTO of Stamplx.
+Alan Yang，AI 工程師，現居多倫多。Beever AI 首席 AI 工程師，Stamplx 聯合創辦人兼技術總監。
+Alan Yang，AI 工程师，现居多伦多。Beever AI 首席 AI 工程师，Stamplx 联合创始人兼 CTO。
+
+Skip to the short version
+跳到精簡版
+跳到精简版
+
+Main
+主選單
+主菜单
+
+About
+關於我
+关于我
+
+Work
+作品
+作品
+
+Résumé
+履歷
+简历
+
+AI Engineer, Toronto
+AI 工程師，多倫多
+AI 工程师，多伦多
+
+I put AI into team memory, local shops, a pocket tutor, Lalamove and smart glasses.
+我把 AI 帶進團隊記憶、街坊小店、口袋老師、Lalamove 和智能眼鏡。
+我把 AI 带进团队记忆、街边小店、口袋老师、Lalamove 和智能眼镜。
+
+I put AI into
+我把 AI 帶進
+我把 AI 带进
+
+I build the AI and the product around it, so people can actually use it.
+AI 由我做，產品也由我做，做到大家真的用得着。
+AI 由我做，产品也由我做，做到大家真正用得上。
+
+The short version
+精簡版
+精简版
+
+The long version
+完整版
+完整版
+
+Pause the movement
+暫停轉動
+暂停转动
+
+Turn to a project
+轉到其中一個項目
+转到其中一个项目
+
+Alan in a graduation gown, smiling and holding a diploma
+Alan 穿着畢業袍，手持證書，面帶笑容
+Alan 穿着毕业袍，手持证书，面带笑容
+
+Email me
+電郵給我
+给我发邮件
+
+Projects
+項目
+项目
+
+Lead AI engineer, Beever AI, 2026 to now
+首席 AI 工程師，Beever AI，2026 年至今
+首席 AI 工程师，Beever AI，2026 年至今
+
+Details
+詳情
+详情
+
+Docs
+文件
+文档
+
+Co-founder and CTO, 2026 to now
+聯合創辦人兼技術總監，2026 年至今
+联合创始人兼 CTO，2026 年至今
+
+One stamp card for every local shop. Shops in Hong Kong are now trying it as their loyalty program.
+一張印花卡，走遍街坊小店。香港已有店舖試行，用作會員計劃。
+一张集章卡，走遍街边小店。香港已有店铺试行，用作会员计划。
+
+Live demo
+試用示範
+在线演示
+
+Website
+網站
+官网
+
+AI architect, with 60pins, 2025 to 2026
+AI 架構師，與 60pins 合作，2025 至 2026 年
+AI 架构师，与 60pins 合作，2025 至 2026 年
+
+Product page
+產品網頁
+产品页面
+
+Research, McGill University, 2024 to 2025
+研究，麥基爾大學，2024 至 2025 年
+研究，麦吉尔大学，2024 至 2025 年
+
+Mobile engineer, 2022 to 2023
+手機應用工程師，2022 至 2023 年
+移动端工程师，2022 至 2023 年
+
+Machine learning engineer, 2021 to 2022
+機器學習工程師，2021 至 2022 年
+机器学习工程师，2021 至 2022 年
+
+McGill University
+麥基爾大學
+麦吉尔大学
+
+City University of Hong Kong
+香港城市大學
+香港城市大学
+
+Software
+軟件
+软件
+
+Agents need a memory.
+AI 代理，需要記憶。
+智能体，需要记忆。
+
+An AI agent can plan and write code, then forget what your team decided last week. Beever Atlas gives it something to remember with.
+AI 代理會計劃、會寫程式，卻會忘記你們上星期的決定。Beever Atlas 就是它的記憶。
+智能体会规划、会写代码，却会忘记你们上周的决定。Beever Atlas 就是它的记忆。
+
+GitHub, 455 stars
+GitHub，455 個星標
+GitHub，455 个星标
+
+It started with glasses.
+一切由眼鏡開始。
+一切从眼镜开始。
+
+My first job was smart glasses. They had motion sensors inside, so I trained a small neural network to notice when you slouch.
+我第一份工作是做智能眼鏡。眼鏡裏有動作感測器，於是我訓練了一個小型神經網絡，看出你有沒有寒背。
+我的第一份工作是做智能眼镜。眼镜里有动作传感器，于是我训练了一个小型神经网络，看出你有没有驼背。
+
+Tip your head forward
+把頭向前傾
+把头向前倾
+
+Sitting straight
+坐得很直
+坐得很直
+
+On the real pair, my model was right 80% of the time.
+在真的眼鏡上，我的模型有 80% 判斷正確。
+在真的眼镜上，我的模型有 80% 判断正确。
+
+Take this order
+接這張單
+接这一单
+
+Who wrote this?
+這是誰寫的？
+这是谁写的？
+
+I trained a small AI to post like a person. GPT-4o was fooled 34% of the time, up from 4%. Will you be?
+我訓練了一個小型 AI 模仿真人發帖。34% 的帖文被 GPT-4o 當成真人寫的，訓練前只有 4%。你分得出嗎？
+我训练了一个小型 AI 模仿真人发帖。34% 的帖子被 GPT-4o 当成真人写的，训练前只有 4%。你分得出吗？
+
+A person
+真人
+真人
+
+An AI
+AI
+AI
+
+Take a guess.
+猜猜看。
+猜猜看。
+
+Listen
+聽
+听
+
+Think
+想
+想
+
+Speak
+說
+说
+
+One card for every&nbsp;shop.
+一張卡，走遍小店。
+一张卡，走遍小店。
+
+Collect a stamp
+儲一個印花
+集一个章
+
+Next
+下一個
+下一个
+
+What should I put AI into&nbsp;next?
+下一個，把 AI 帶進哪裏？
+下一个，把 AI 带进哪里？
+
+Chapters
+章節
+章节
+
+Say hello
+聯絡我
+联系我
+
+Close
+關閉
+关闭
+
+MCP server
+MCP 伺服器
+MCP 服务器
+
+Press release
+新聞稿
+新闻稿
+
+The problem
+要解決的問題
+要解决的问题
+
+My part
+我負責的部分
+我负责的部分
+
+I’m the lead AI engineer. 573 of the 678 commits in the open-source version are mine.
+我是首席 AI 工程師。開源版本的 678 次提交，573 次出自我手。
+我是首席 AI 工程师。开源版本的 678 次提交，573 次出自我手。
+
+I wrote the 92-question test we use to check whether it remembers correctly.
+我寫了 92 條題目，用來檢查它有沒有記對。
+我写了 92 道题，用来检查它有没有记对。
+
+I connected it to Claude Code and Cursor, so other agents can use the same memory.
+我把它接到 Claude Code 和 Cursor，讓其他 AI 代理也能用同一份記憶。
+我把它接到 Claude Code 和 Cursor，让其他智能体也能用同一份记忆。
+
+How it works
+運作方式
+工作原理
+
+Agents
+AI 代理
+智能体
+
+Facts
+事實
+事实
+
+Graph
+圖譜
+图谱
+
+Wiki
+Wiki
+Wiki
+
+Answers
+答案
+答案
+
+Does it work?
+有效嗎？
+有效吗？
+
+Questions
+題目
+题目
+
+RAG with reranking
+RAG 加重排序
+RAG 加重排序
+
+All questions
+全部題目
+全部题目
+
+Questions that need several facts
+要用上幾項事實的題目
+要用上几条事实的题目
+
+Built with
+使用技術
+使用技术
+
+Python and FastAPI, React and TypeScript, Node.js, Google ADK, Weaviate, Neo4j, MongoDB, Redis and Docker.
+Python、FastAPI、React、TypeScript、Node.js、Google ADK、Weaviate、Neo4j、MongoDB、Redis、Docker。
+Python、FastAPI、React、TypeScript、Node.js、Google ADK、Weaviate、Neo4j、MongoDB、Redis、Docker。
+
+Glasses that notice when you slouch
+會發現你寒背的眼鏡
+能发现你驼背的眼镜
+
+You don’t feel yourself slouching. A pair of glasses moves with your head, so it can tell.
+寒背的時候，自己不會察覺。眼鏡跟着頭部移動，所以它知道。
+驼背的时候，自己不会察觉。眼镜跟着头部移动，所以它知道。
+
+I built the Solos AirGo phone app from scratch. It’s on Google Play.
+我由零開始開發 Solos AirGo 的手機 app，已在 Google Play 上架。
+我从零开始开发 Solos AirGo 的手机 App，已在 Google Play 上架。
+
+I wrote the Swift and Kotlin code that talks to the glasses over Bluetooth.
+我用 Swift 和 Kotlin 寫了與眼鏡藍牙通訊的部分。
+我用 Swift 和 Kotlin 写了与眼镜蓝牙通信的部分。
+
+I trained the network that reads the motion sensors.
+我訓練了讀取動作感測器的神經網絡。
+我训练了读取动作传感器的神经网络。
+
+I led a team of four, across AI and firmware, to the company’s first public demo of the glasses, at CES 2022.
+我帶領一個四人的 AI 及韌體團隊，在 CES 2022 完成公司首次公開的眼鏡示範。
+我带领一个四人的 AI 及固件团队，在 CES 2022 完成公司首次公开的眼镜演示。
+
+Motion sensors in the frame measure how your head moves.
+鏡框裏的動作感測器，量度頭部怎樣移動。
+镜框里的动作传感器，测量头部怎样移动。
+
+Glasses
+眼鏡
+眼镜
+
+The readings go to the phone over Bluetooth Low Energy. I wrote that part for both iPhone and Android.
+數據經低功耗藍牙傳到手機。iPhone 和 Android 的這一部分都由我寫。
+数据通过低功耗蓝牙传到手机。iPhone 和 Android 的这一部分都由我写。
+
+Bluetooth
+藍牙
+蓝牙
+
+A small convolutional network reads the movement as it happens. It tells good posture from bad, and counts steps.
+一個小型卷積神經網絡即時讀取動作，分辨姿勢好壞，也會計算步數。
+一个小型卷积神经网络实时读取动作，分辨姿势好坏，也会计算步数。
+
+Model
+模型
+模型
+
+The AI Coach in the app turns that into advice on how you sit and walk.
+App 裏的 AI Coach 再把結果變成坐姿和走路的建議。
+App 里的 AI Coach 再把结果变成坐姿和走路的建议。
+
+Coach
+教練
+教练
+
+The model told postures apart correctly 80% of the time, in real time.
+模型即時分辨姿勢，準確率 80%。
+模型实时分辨姿势，准确率 80%。
+
+Swift, Kotlin, Ionic and Angular, Bluetooth Low Energy, and a convolutional neural network.
+Swift、Kotlin、Ionic、Angular、低功耗藍牙，以及卷積神經網絡。
+Swift、Kotlin、Ionic、Angular、低功耗蓝牙，以及卷积神经网络。
+
+I built parts of the order flow and same-day delivery.
+我開發了部分接單流程和即日送達功能。
+我开发了部分接单流程和当日达功能。
+
+I ran workshops for the team on Jetpack Compose and on using machine learning in the app.
+我為團隊主持工作坊，講解 Jetpack Compose，以及如何在 app 裏使用機器學習。
+我为团队主持分享会，讲解 Jetpack Compose，以及如何在 App 里使用机器学习。
+
+How we cut crashes
+怎樣減少閃退
+怎样减少闪退
+
+Firebase showed us which crashes and slow calls to fix first.
+Firebase 告訴我們，哪些閃退和緩慢的請求要先修。
+Firebase 告诉我们，哪些闪退和缓慢的请求要先修。
+
+Watch
+觀察
+观察
+
+With MVVM, screens and logic live apart, so each part can be tested alone.
+用 MVVM 把畫面和邏輯分開，每一部分都可以單獨測試。
+用 MVVM 把界面和逻辑分开，每一部分都可以单独测试。
+
+Split
+分開
+拆分
+
+Kotlin makes you handle a missing value before the app runs. In Java, that is a common way to crash.
+Kotlin 會要求你在 app 運行之前處理好空值。在 Java，空值是常見的閃退原因。
+Kotlin 会要求你在 App 运行之前处理好空值。在 Java 里，空值是常见的闪退原因。
+
+Rewrite
+重寫
+重写
+
+We added unit tests until they covered 85% of the code.
+我們不斷加單元測試，直到覆蓋 85% 的程式碼。
+我们不断加单元测试，直到覆盖 85% 的代码。
+
+Test
+測試
+测试
+
+Did it work?
+成效如何？
+效果如何？
+
+Kotlin, Java, MVVM, Firebase Crashlytics and Performance Monitoring.
+Kotlin、Java、MVVM、Firebase Crashlytics 和 Performance Monitoring。
+Kotlin、Java、MVVM、Firebase Crashlytics 和 Performance Monitoring。
+
+Can a small AI pass as a person?
+小型 AI 能扮成真人嗎？
+小型 AI 能装成真人吗？
+
+Data
+數據
+数据
+
+Large models are used to catch bots on social networks. We wanted to know how easily a small, cheap model could get past one.
+社交平台會用大型模型來捉機械人帳號。我們想知道，一個又小又便宜的模型，有多容易騙過它。
+社交平台会用大模型来抓机器人账号。我们想知道，一个又小又便宜的模型，有多容易骗过它。
+
+I led the study at McGill, with Michael Xu.
+我在麥基爾大學主導這項研究，與 Michael Xu 合作。
+我在麦吉尔大学主导这项研究，与 Michael Xu 合作。
+
+I trained Phi-3.5-mini, a small model with 3.8 billion parameters, on 100,000 real tweets.
+我用 10 萬則真實推文，訓練只有 38 億參數的小型模型 Phi-3.5-mini。
+我用 10 万条真实推文，训练只有 38 亿参数的小模型 Phi-3.5-mini。
+
+We showed the poster at Mila, the AI institute in Montréal.
+我們在滿地可的 AI 研究院 Mila 展出海報。
+我们在蒙特利尔的 AI 研究院 Mila 展出海报。
+
+We took 100,000 tweets and removed names, repeats, and anything too short or too long.
+我們取了 10 萬則推文，去掉人名、重複的，以及太短或太長的。
+我们取了 10 万条推文，去掉人名、重复的，以及太短或太长的。
+
+Tweets
+推文
+推文
+
+The small model learned to write a tweet when given a topic.
+小型模型學會按題目寫推文。
+小模型学会按题目写推文。
+
+Training
+訓練
+训练
+
+It writes several versions, and we keep the one whose wording is closest to how people write.
+它會寫幾個版本，我們留下用字最像真人的一個。
+它会写几个版本，我们留下用词最像真人的一个。
+
+Clean-up
+篩選
+筛选
+
+GPT-4o reads each post and says whether a bot wrote it.
+GPT-4o 讀每則帖文，判斷是不是機械人寫的。
+GPT-4o 读每条帖子，判断是不是机器人写的。
+
+Posts GPT-4o took for a person’s, out of 250 (100 before training)
+被 GPT-4o 當成真人所寫的帖文，每組 250 則（訓練前為 100 則）
+被 GPT-4o 当成真人所写的帖子，每组 250 条（训练前为 100 条）
+
+Written by
+作者
+作者
+
+Taken for a person
+當成真人
+当成真人
+
+Our model, before training
+我們的模型，訓練前
+我们的模型，训练前
+
+After training
+訓練後
+训练后
+
+After training and clean-up
+訓練後加篩選
+训练后加筛选
+
+Real people
+真人
+真人
+
+GPT-4o called 43% of real people bots. We also let the model read the day’s news, but then fewer posts got through, 31%.
+真人寫的帖文，也有 43% 被 GPT-4o 當成機械人。我們試過讓模型讀當日新聞，但騙過的反而少了，只有 31%。
+真人写的帖子，也有 43% 被 GPT-4o 当成机器人。我们试过让模型读当天新闻，但骗过的反而少了，只有 31%。
+
+Phi-3.5-mini, PyTorch and Hugging Face, GPT-4o as the judge.
+Phi-3.5-mini、PyTorch、Hugging Face，由 GPT-4o 評判。
+Phi-3.5-mini、PyTorch、Hugging Face，由 GPT-4o 评判。
+
+I designed EduMate, the voice AI behind the device.
+我設計了裝置背後的語音 AI，名叫 EduMate。
+我设计了设备背后的语音 AI，名叫 EduMate。
+
+Each step can be changed for another model in the settings, without new code.
+每個步驟都可以在設定裏換成另一個模型，不用改程式。
+每个步骤都可以在设置里换成另一个模型，不用改代码。
+
+It’s used in Hong Kong secondary schools.
+已在香港中學使用。
+已在香港中学使用。
+
+SenseVoice turns the question into text, in Cantonese, Mandarin or English.
+SenseVoice 把粵語、普通話或英語的問題變成文字。
+SenseVoice 把粤语、普通话或英语的问题变成文字。
+
+It finds the right page in the textbooks first, so the answer fits what the class is learning.
+先在教科書找到相關的一頁，答案就會貼近課堂內容。
+先在教科书里找到相关的一页，答案就会贴近课堂内容。
+
+Look up
+查書
+查书
+
+MiniMax reads the first words aloud while the rest is still being written.
+後面還在寫，MiniMax 已經把開頭讀出來。
+后面还在写，MiniMax 已经把开头读出来。
+
+SenseVoice, GLM, MiniMax, textbook search (RAG) and MCP tools.
+SenseVoice、GLM、MiniMax、教科書搜尋（RAG）和 MCP 工具。
+SenseVoice、GLM、MiniMax、教科书检索（RAG）和 MCP 工具。
+
+A stamp card you can’t lose
+不會遺失的印花卡
+不会弄丢的集章卡
+
+Paper stamp cards get lost, and most small shops can’t build an app of their own.
+紙印花卡容易遺失，而大部分小店也沒有能力自己做 app。
+纸质集章卡容易弄丢，而大部分小店也没有能力自己做 App。
+
+I’m the CTO and the only engineer.
+我是技術總監，也是唯一的工程師。
+我是 CTO，也是唯一的工程师。
+
+I built the customer and shop apps twice. The first was React Native, with 86 screens. The second opens in the browser, so there is nothing to install.
+顧客和店舖兩邊的 app，我做了兩次。第一版用 React Native，有 86 個畫面。第二版在瀏覽器打開，不用安裝。
+顾客和店铺两边的 App，我做了两次。第一版用 React Native，有 86 个页面。第二版在浏览器里打开，不用安装。
+
+Each code at the counter works once and keeps changing, so a screenshot is no use.
+櫃台的 QR 碼每個只能用一次，而且不斷更換，所以截圖沒有用。
+柜台的二维码每个只能用一次，而且不断更换，所以截图没有用。
+
+I built the part that suggests which shops could team up. It ranks them on five signals, then Claude writes the pitch.
+我做了店舖合作配對。系統按五項指標排序，再由 Claude 寫合作建議。
+我做了店铺合作配对。系统按五项指标排序，再由 Claude 写合作建议。
+
+How one engineer builds it
+一個工程師怎樣做
+一个工程师怎样做
+
+I write down what a change should do before any code is written.
+寫程式之前，我先寫清楚每項改動要做到甚麼。
+写代码之前，我先写清楚每项改动要做到什么。
+
+Several Claude Code agents work side by side, each on its own copy of the code.
+幾個 Claude Code 代理同時工作，各用一份獨立的程式碼。
+几个 Claude Code 智能体同时工作，各用一份独立的代码。
+
+The first version had about 3,400 automated tests. A change that broke one didn’t get in.
+第一版有約 3,400 項自動測試。只要有一項不通過，改動就不能加入。
+第一版有约 3,400 项自动化测试。只要有一项不通过，改动就不能合入。
+
+I read every change before it goes in.
+每項改動加入之前，我都會看過。
+每项改动合入之前，我都会看过。
+
+TypeScript, React Native and Expo for the first version, Bun, Hono, PostgreSQL and the Claude API.
+TypeScript、第一版用的 React Native 和 Expo、Bun、Hono、PostgreSQL，以及 Claude API。
+TypeScript、第一版用的 React Native 和 Expo、Bun、Hono、PostgreSQL，以及 Claude API。
+
+team memory.
+團隊記憶。
+团队记忆。
+
+Lead AI engineer
+首席 AI 工程師
+首席 AI 工程师
+
+local shops.
+街坊小店。
+街边小店。
+
+Co-founder, CTO
+聯合創辦人、技術總監
+联合创始人、CTO
+
+a pocket tutor.
+口袋老師。
+口袋老师。
+
+AI architect
+AI 架構師
+AI 架构师
+
+Lalamove.
+Lalamove。
+Lalamove。
+
+Mobile engineer
+手機應用工程師
+移动端工程师
+
+smart glasses.
+智能眼鏡。
+智能眼镜。
+
+ML engineer
+機器學習工程師
+机器学习工程师
+
+Leaning forward
+開始向前傾
+开始向前倾
+
+You’re slouching
+你寒背了
+你驼背了
+
+Right, an AI wrote it.
+答對了，是 AI 寫的。
+答对了，是 AI 写的。
+
+GPT-4o thought it was a person.
+GPT-4o 以為是真人。
+GPT-4o 以为是真人。
+
+It was an AI.
+其實是 AI 寫的。
+其实是 AI 写的。
+
+GPT-4o thought it was a person too.
+GPT-4o 也以為是真人。
+GPT-4o 也以为是真人。
+
+Start again
+重新開始
+重新开始
+
+{n} of 8.
+{n} / 8。
+{n} / 8。
+
+{m} to go.
+還差 {m} 個。
+还差 {m} 个。
+
+Language
+語言
+语言
+
+I’m an AI engineer in Toronto, building products since 2021. I’m lead AI engineer at Beever AI, and co-founder and CTO of a startup, Stamplx.
+我是多倫多的 AI 工程師，2021 年開始做產品。現在是 Beever AI 首席 AI 工程師，也是初創公司 Stamplx 的聯合創辦人兼技術總監。
+我是多伦多的 AI 工程师，2021 年开始做产品。目前是 Beever AI 首席 AI 工程师，也是初创公司 Stamplx 的联合创始人兼 CTO。
+
+At Beever AI, my full-time job, I lead Beever Atlas, a memory for AI agents. 573 of its 678 open-source commits are mine. At Stamplx I’m the only engineer. I run coding agents side by side, and read every change before it goes in.
+我在 Beever AI 全職主導 Beever Atlas，它是 AI 代理的記憶。開源版本 678 次提交，573 次出自我手。Stamplx 只有我一個工程師。我讓多個 AI 編程代理同時工作，每項改動我都看過才加入。
+我在 Beever AI 全职主导 Beever Atlas，它是智能体的记忆。开源版本 678 次提交，573 次出自我手。Stamplx 只有我一个工程师。我让多个 AI 编程智能体同时工作，每项改动我都看过才合入。
+
+Before that I led a team of four at Solos, and the move to Kotlin at Lalamove. I studied in Hong Kong, did my master’s at McGill in Montréal, and speak English, Cantonese and Mandarin.
+之前我在 Solos 帶領四人團隊，在 Lalamove 主導改用 Kotlin。我在香港讀大學，在滿地可的麥基爾大學讀碩士，會說英語、粵語和普通話。
+之前我在 Solos 带领四人团队，在 Lalamove 主导改用 Kotlin。我在香港读大学，在蒙特利尔的麦吉尔大学读硕士，会说英语、粤语和普通话。
+
+I’m open to new roles anywhere, and can start any time.
+正在考慮新機會，地點不限，隨時可以上班。
+正在考虑新机会，地点不限，随时可以入职。
+
+I trained a small AI to post like a person. GPT-4o was fooled 34% of the time, up from 4%.
+我訓練了一個小型 AI 模仿真人發帖。34% 的帖文被 GPT-4o 當成真人寫的，訓練前只有 4%。
+我训练了一个小型 AI 模仿真人发帖。34% 的帖子被 GPT-4o 当成真人写的，训练前只有 4%。
+
+The driver app, used in more than 20 markets. I led its move to Kotlin, and crashes fell by 30%.
+司機用的 app，遍及 20 多個市場。我主導改用 Kotlin，閃退減少 30%。
+司机用的 App，遍及 20 多个市场。我主导改用 Kotlin，闪退减少 30%。
+
+Smart glasses that notice when you slouch. I led the team of four that showed them at CES 2022.
+會發現你寒背的智能眼鏡。我帶領四人團隊，在 CES 2022 展出。
+能发现你驼背的智能眼镜。我带领四人团队，在 CES 2022 展出。
+
+Want to know more? Write to me.
+想知道更多？寫信給我。
+想了解更多？写信给我。
+
+Now the long version. Today first, then back to the beginning.
+接下來是完整版：先說今天，再由頭說起。
+接下来是完整版：先说今天，再从头说起。
+
+Beever Atlas, lead AI engineer, 2026 to now
+Beever Atlas，首席 AI 工程師，2026 年至今
+Beever Atlas，首席 AI 工程师，2026 年至今
+
+Has Alan led a team?
+Alan 帶過團隊嗎？
+Alan 带过团队吗？
+
+Is the work tested?
+做出來的東西有測試嗎？
+做出来的东西有测试吗？
+
+Does Alan play golf?
+Alan 打高爾夫球嗎？
+Alan 打高尔夫吗？
+
+Solos, machine learning engineer, 2021 to 2022
+Solos，機器學習工程師，2021 至 2022 年
+Solos，机器学习工程师，2021 至 2022 年
+
+Use my phone’s motion sensor
+用我手機的動作感測器
+用我手机的动作传感器
+
+Lalamove, mobile engineer, 2022 to 2023
+Lalamove，手機應用工程師，2022 至 2023 年
+Lalamove，移动端工程师，2022 至 2023 年
+
+BotOrNot, research at McGill, 2024 to 2025
+BotOrNot，麥基爾大學研究，2024 至 2025 年
+BotOrNot，麦吉尔大学研究，2024 至 2025 年
+
+The same model, before training
+同一個模型，訓練之前
+同一个模型，训练之前
+
+GPT-4o: a bot
+GPT-4o：機械人
+GPT-4o：机器人
+
+After training, same topic
+訓練之後，同一題目
+训练之后，同一话题
+
+GPT-4o: a person
+GPT-4o：真人
+GPT-4o：真人
+
+60AI, AI architect, 2025 to 2026
+60AI，AI 架構師，2025 至 2026 年
+60AI，AI 架构师，2025 至 2026 年
+
+Stamplx, co-founder and CTO, 2026 to now
+Stamplx，聯合創辦人兼技術總監，2026 年至今
+Stamplx，联合创始人兼 CTO，2026 年至今
+
+your idea
+你的想法
+你的想法
+
+I designed the agents that turn messages into facts, and the search that finds them again.
+我設計了把訊息變成事實的多個 AI 代理，以及把事實找回來的搜尋。
+我设计了把消息变成事实的多个智能体，以及把事实找回来的搜索。
+
+Crashes fell by 30%.
+閃退減少 30%。
+闪退减少 30%。
+
+The posts in the story are real ones from our model. I removed the stray quotation marks from the iPhone post, and shortened the two about Amsterdam.
+完整版裏的帖文，全都出自我們的模型。iPhone 那則我只刪去多餘的引號，關於阿姆斯特丹的兩則則有刪節。
+完整版里的帖子，全都出自我们的模型。iPhone 那条我只删去多余的引号，关于阿姆斯特丹的两条有删节。
+
+I made the steps overlap, so it answers sooner.
+我讓各個步驟重疊進行，更快開始回答。
+我让各个步骤重叠进行，更快开始回答。
+
+I wrote these answers. No model is running here.
+答案由我撰寫，這裏沒有模型在運行。
+答案由我撰写，这里没有模型在运行。
+
+Basketball
+籃球
+篮球
+
+Yes. I led a team of four at Solos [1] and the move to Kotlin at Lalamove [2]. Now I lead the engineering of Beever Atlas [3].
+有。我在 Solos 帶領四人團隊 [1]，在 Lalamove 主導改用 Kotlin [2]，現在主導 Beever Atlas 的工程開發 [3]。
+有。我在 Solos 带领四人团队 [1]，在 Lalamove 主导改用 Kotlin [2]，现在主导 Beever Atlas 的工程开发 [3]。
+
+Team of four, CES 2022
+四人團隊，CES 2022
+四人团队，CES 2022
+
+From Java to Kotlin
+由 Java 改用 Kotlin
+从 Java 改用 Kotlin
+
+Lead AI engineer, 2026
+首席 AI 工程師，2026 年
+首席 AI 工程师，2026 年
+
+Yes. A 92-question test checks Beever Atlas [1]. GPT-4o judged BotOrNot’s posts [2]. The first version of Stamplx had about 3,400 automated tests [3].
+有。Beever Atlas 有 92 題測試 [1]，BotOrNot 的帖文由 GPT-4o 評判 [2]，Stamplx 第一版有約 3,400 項自動測試 [3]。
+有。Beever Atlas 有 92 题测试 [1]，BotOrNot 的帖子由 GPT-4o 评判 [2]，Stamplx 第一版有约 3,400 项自动化测试 [3]。
+
+72%, RAG got 37%
+答對 72%，RAG 37%
+答对 72%，RAG 37%
+
+34% taken for a person
+34% 被當成真人
+34% 被当成真人
+
+About 3,400 tests
+約 3,400 項測試
+约 3,400 项测试
+
+Nothing here says so. There is a basketball, though [1].
+這裏沒有提過。不過，有一個籃球 [1]。
+这里没有提过。不过，有一个篮球 [1]。
+
+At the end of this page
+在本頁的最後
+在本页的最后
+
+An
+是
+是
+
+AI.
+AI。
+AI。
+
+Email me this
+把這個想法寄給我
+把这个想法发给我
+
+Put AI into {x}
+把 AI 帶進{x}
+把 AI 带进{x}
+
+Research
+研究
+研究
+
+Driver app
+司機版 app
+司机端 App
+
+Customer app
+客人版 app
+用户端 App
+
+Design and code, McGill University, 2024
+設計與開發，麥基爾大學，2024 年
+设计与开发，麦吉尔大学，2024 年
+
+A question board for McGill’s computer science school. I designed it and wrote all of it, and it runs on McGill’s own server.
+麥基爾大學電腦科學學院的問答平台，設計和程式都由我一手包辦，在大學自己的伺服器上運行。
+麦吉尔大学计算机学院的问答平台，设计和代码都由我一手包办，运行在学校自己的服务器上。
+
+Open UAsk
+打開 UAsk
+打开 UAsk
+
+Video
+影片
+视频
+
+Personal project, 2025
+個人項目，2025 年
+个人项目，2025 年
+
+Say where you want to go, in English, Chinese or Cantonese. One agent plans, four more look for flights, places to stay and things to do.
+用英文、中文或粵語說想去哪裏。一個 AI 代理負責計劃，另外四個分頭找機票、住宿和活動。
+用英语、中文或粤语说想去哪里。一个智能体负责规划，另外四个分头找机票、住宿和活动。
+
+The tools change every year. I&nbsp;keep up by building with them.
+工具年年在變，我一直邊做邊學。
+工具年年在变，我一直边做边学。
+
+A small neural network for smart glasses
+智能眼鏡裏的小型神經網絡
+智能眼镜里的小型神经网络
+
+Machine learning inside a phone app
+手機 app 裏的機器學習
+手机 App 里的机器学习
+
+A small language model, trained from scratch
+從零訓練的小型語言模型
+从零训练的小语言模型
+
+Small models, trained to do one thing well
+專門做好一件事的小型模型
+专门做好一件事的小模型
+
+Agents that use tools, and voice AI
+會用工具的 AI 代理，還有語音 AI
+会用工具的智能体，还有语音 AI
+
+A memory for agents
+AI 代理的記憶
+智能体的记忆
+
+Education and research
+學業與研究
+学业与研究
+
+GPA, out of 4.0
+GPA，滿分 4.0
+GPA，满分 4.0
+
+M.Sc. in Computer Science
+電腦科學碩士
+计算机科学硕士
+
+Montréal, 2023 to 2025. Courses on large language models with Prof. Siva Reddy, grade A.
+滿地可，2023 至 2025 年。修讀 Siva Reddy 教授的大型語言模型課程，成績 A。
+蒙特利尔，2023 至 2025 年。修读 Siva Reddy 教授的大语言模型课程，成绩 A。
+
+First Class
+一級榮譽
+一等荣誉
+
+Honours
+畢業
+毕业
+
+B.Eng. in Information Engineering
+資訊工程學士
+信息工程学士
+
+Hong Kong, 2018 to 2022. Second of 80. HKSAR Outstanding Scholarship, Dean’s List in four semesters.
+香港，2018 至 2022 年。80 人中排第 2。獲香港特區傑出獎學金，四個學期入選院長嘉許名單。
+香港，2018 至 2022 年。80 人中排第 2。获香港特区杰出奖学金，四个学期入选院长嘉许名单。
+
+92 questions that check whether an AI remembers correctly. Beever Atlas gets 72% right, RAG with reranking 37%.
+92 條題目，檢查 AI 有沒有記對。Beever Atlas 答對 72%，RAG 加重排序答對 37%。
+92 道题，检查 AI 有没有记对。Beever Atlas 答对 72%，RAG 加重排序答对 37%。
+
+Can a small model pass as a person? GPT-4o took 34% of its posts for a person’s, up from 4%. With Michael Xu, shown as a poster at Mila.
+小型模型能扮成真人嗎？34% 的帖文被 GPT-4o 當成真人寫的，訓練前只有 4%。與 Michael Xu 合作，在 Mila 以海報展出。
+小模型能装成真人吗？34% 的帖子被 GPT-4o 当成真人写的，训练前只有 4%。与 Michael Xu 合作，在 Mila 以海报展出。
+
+Teaching Phi-2, a small model, to follow instructions. It matched Mistral 7B Instruct on our tests, with under 40% of the size. With Michael Xu.
+教小型模型 Phi-2 聽懂指令。在我們的測試裏，它追上 Mistral 7B Instruct，大小卻不到對方的 40%。與 Michael Xu 合作。
+教小模型 Phi-2 听懂指令。在我们的测试里，它追上了 Mistral 7B Instruct，大小却不到对方的 40%。与 Michael Xu 合作。
+
+RL algorithm benchmark
+強化學習演算法比較
+强化学习算法比较
+
+Four ways for a machine to learn by trial and error, compared on the same control tasks. With Cheryl Wang and Haowei Qiu.
+機器從嘗試中學習的四種方法，用同一組控制任務來比較。與 Cheryl Wang、Haowei Qiu 合作。
+机器从试错中学习的四种方法，用同一组控制任务来比较。与 Cheryl Wang、Haowei Qiu 合作。
+
+A small language model trained from scratch on 0.96 million book reviews, in five hours on one graphics card. With Michael Xu and Mahsa Massoud.
+用 96 萬則書評從零訓練的小型語言模型，一張顯示卡，五小時完成。與 Michael Xu、Mahsa Massoud 合作。
+用 96 万条书评从零训练的小语言模型，一张显卡，五小时完成。与 Michael Xu、Mahsa Massoud 合作。
+
+My final-year project at CityU: a website that sums up a news article and suggests what to read next. It won an Honorary Mention Prize.
+我在城大的畢業專題：一個為新聞做摘要、再推薦下一篇的網站，獲優異獎（Honorary Mention Prize）。
+我在香港城市大学的毕业设计：一个为新闻做摘要、再推荐下一篇的网站，获优异奖（Honorary Mention Prize）。
+
+I co-founded Stamplx, and I’m its only engineer. Shops in Hong Kong are now trying it as their loyalty program.
+我是 Stamplx 的聯合創辦人，也是唯一的工程師。香港已有店舖試行，用作會員計劃。
+我是 Stamplx 的联合创始人，也是唯一的工程师。香港已有店铺试行，用作会员计划。
+
+Scan, and it’s stamped
+掃一掃，就有印花
+扫一扫，就盖章
+
+Scan the code at the counter. There is nothing to install, and eight stamps make a gift.
+在櫃台掃一掃，不用安裝任何東西。儲滿八個印花，就換到禮物。
+在柜台扫一扫，不用安装任何东西。集满八个章，就能换礼物。
+
+5 of 8. 3 to go.
+5 / 8。還差 3 個。
+5 / 8。还差 3 个。
+
+Open a pack
+開一包優惠
+开一包优惠
+
+Stamps bring stars, and stars open a pack: three offers from shops nearby. Pick one, and you have somewhere new to go.
+儲印花會送星星，夠數就能開一包：三張附近店舖的優惠。選一張，就有新地方可去。
+集章会送星星，攒够就能开一包：三张附近店铺的优惠。选一张，就有新地方可去。
+
+Open another
+再開一包
+再开一包
+
+Shops help each other
+小店互相帶客
+小店互相带客
+
+Five signals rank which neighbours should team up. Then Claude writes the pitch to the shop owner.
+系統按五項指標，找出哪些鄰店適合合作，再由 Claude 寫提案給店主。
+系统按五项指标，找出哪些邻店适合合作，再由 Claude 写提案给店主。
+
+Then deliveries in 20+&nbsp;markets.
+然後，20&nbsp;多個市場的貨運。
+然后，20&nbsp;多个市场的货运。
+
+People order in one app, and drivers take the job in another. I worked on the driver app. I built the machine learning behind its Sticker Camera, and led its move to Kotlin. Crashes fell by 30%.
+客人用一個 app 下單，司機用另一個 app 接單。我做的是司機版，寫了 Sticker Camera 背後的機器學習，也主導改用 Kotlin，閃退減少 30%。
+客户用一个 App 下单，司机用另一个 App 接单。我做的是司机端，写了 Sticker Camera 背后的机器学习，也主导改用 Kotlin，闪退减少 30%。
+
+Place an order
+下單
+下单
+
+One order, two phones.
+一張單，兩部電話。
+一张单，两部手机。
+
+McGill University, master’s in computer science, 2023 to 2025
+麥基爾大學，電腦科學碩士，2023 至 2025 年
+麦吉尔大学，计算机科学硕士，2023 至 2025 年
+
+Then back to&nbsp;school.
+然後，重返校園。
+然后，重返校园。
+
+I finished my master’s with a GPA of 3.92 out of 4.0. On the way I designed and built UAsk, a question board for McGill’s computer science school. It runs on McGill’s own server.
+我以 GPA 3.92（滿分 4.0）完成碩士，期間設計並寫成 UAsk。它是電腦科學學院的問答平台，在大學自己的伺服器上運行。
+我以 GPA 3.92（满分 4.0）完成硕士，期间设计并写成 UAsk。它是计算机学院的问答平台，运行在学校自己的服务器上。
+
+Throw the cap
+拋起畢業帽
+抛起毕业帽
+
+My first cap was in Hong Kong: First Class Honours at CityU, second of 80.
+第一頂帽在香港戴上：城大一級榮譽，80 人中排第 2。
+第一顶帽在香港戴上：城大一等荣誉，80 人中排第 2。
+
+The tools change every year, and I learn the new ones by building with them. When I’m not building, I’m playing basketball. If you have something in mind, fill in the blank.
+工具年年在變，我一直邊做邊學。不寫程式的時候，我在打籃球。你有想法的話，把空格填上。
+工具年年在变，我一直边做边学。不写代码的时候，我在打篮球。你有想法的话，把空格填上。
+
+One order, two apps
+一張單，兩個 app
+一张单，两个 App
+
+Somebody orders a van in the customer app, and a driver nearby takes the job in the driver app. Drivers take and finish every order there, in more than 20 markets. When it crashes, a delivery waits.
+客人在客人版叫車，附近的司機在司機版接單。20 多個市場的司機，每張單都在那裏接、在那裏完成。它一閃退，貨就要等。
+客户在用户端叫车，附近的司机在司机端接单。20 多个市场的司机，每一单都在那里接、在那里完成。它一闪退，货就要等。
+
+I worked on the driver app, and led its move from Java to Kotlin.
+我參與開發司機版，並主導由 Java 改寫成 Kotlin。
+我参与开发司机端，并主导从 Java 改写成 Kotlin。
+
+I built the machine learning behind Sticker Camera, from the live camera and sensor data to the check itself. It checks drivers through the phone’s camera.
+我做了 Sticker Camera 背後的機器學習，由即時鏡頭和感測器數據，到最後的核實。它用手機鏡頭核實司機。
+我做了 Sticker Camera 背后的机器学习，从实时摄像头和传感器数据，到最后的核实。它用手机摄像头核实司机。
+
+Both apps are redrawn from their pictures on Google Play. The order is made up.
+兩個 app 都按 Google Play 上的圖片重畫，訂單是虛構的。
+两个 App 都按 Google Play 上的图片重画，订单是虚构的。
+
+Two degrees and a question board
+兩個學位，一個問答平台
+两个学位，一个问答平台
+
+The degrees
+學位
+学位
+
+McGill University, Montréal, 2023 to 2025. GPA 3.92 out of 4.0. Courses on large language models with Prof. Siva Reddy, grade A.
+麥基爾大學，滿地可，2023 至 2025 年。GPA 3.92，滿分 4.0。修讀 Siva Reddy 教授的大型語言模型課程，成績 A。
+麦吉尔大学，蒙特利尔，2023 至 2025 年。GPA 3.92，满分 4.0。修读 Siva Reddy 教授的大语言模型课程，成绩 A。
+
+City University of Hong Kong, 2018 to 2022. First Class Honours, GPA 3.83 out of 4.3, second of 80.
+香港城市大學，2018 至 2022 年。一級榮譽，GPA 3.83，滿分 4.3，80 人中排第 2。
+香港城市大学，2018 至 2022 年。一等荣誉，GPA 3.83，满分 4.3，80 人中排第 2。
+
+Awards
+獎項
+奖项
+
+HKSAR Outstanding Scholarship, 2020 to 2022. Dean’s List in four semesters. Honorary Mention Prize for my final-year project.
+香港特區傑出獎學金（HKSAR Outstanding Scholarship），2020 至 2022 年。四個學期入選院長嘉許名單。畢業專題獲優異獎（Honorary Mention Prize）。
+香港特区杰出奖学金（HKSAR Outstanding Scholarship），2020 至 2022 年。四个学期入选院长嘉许名单。毕业设计获优异奖（Honorary Mention Prize）。
+
+UAsk: the problem
+UAsk：要解決的問題
+UAsk：要解决的问题
+
+Ed, a question board many courses use, keeps things in order. Slack is quick. A course needs both, and it matters who is a professor, a teaching assistant or a student.
+不少課程用 Ed 問答，井井有條；Slack 則勝在快。一門課兩樣都需要，也要分清誰是教授、誰是助教、誰是學生。
+不少课程用 Ed 问答，井井有条；Slack 则胜在快。一门课两样都需要，也要分清谁是教授、谁是助教、谁是学生。
+
+I designed and built all of it, as my master’s project.
+全部由我設計和編寫，是我的碩士專題。
+全部由我设计和编写，是我的硕士项目。
+
+Students can ask in public, or in private with the people they choose.
+學生可以公開發問，也可以只跟指定的人私下討論。
+学生可以公开提问，也可以只和指定的人私下讨论。
+
+It works on a phone, and has a dark mode.
+手機也能用，還有深色模式。
+手机也能用，还有深色模式。
+
+Every course has its own board. A professor or teaching assistant opens it and shares a code to join.
+每門課都有自己的版面，由教授或助教開設，再分享代碼讓人加入。
+每门课都有自己的版面，由教授或助教开设，再分享邀请码让人加入。
+
+Course
+課程
+课程
+
+A student writes a question. Everybody in the course can see it and reply.
+學生寫下問題，全班都看得到，也可以回覆。
+学生写下问题，全班都看得到，也可以回复。
+
+Question
+提問
+提问
+
+Only a professor or teaching assistant can mark it as solved, so people know which answer to trust.
+只有教授或助教可以標記為已解決，大家就知道該信哪個答案。
+只有教授或助教可以标记为已解决，大家就知道该信哪个答案。
+
+Answer
+回答
+回答
+
+A WebSocket tells everybody involved the moment something is new.
+一有新消息，WebSocket 就即時通知相關的人。
+一有新消息，WebSocket 就实时通知相关的人。
+
+Notice
+通知
+通知
+
+The questions on the tablet are samples.
+平板上的問題是示例。
+平板上的问题是示例。
+
+React and Chakra UI, Node.js, Express, MongoDB and WebSocket.
+React、Chakra UI、Node.js、Express、MongoDB 和 WebSocket。
+React、Chakra UI、Node.js、Express、MongoDB 和 WebSocket。
+
+The shop types in the amount and shows a code.
+店員輸入金額，出示 QR 碼。
+店员输入金额，出示二维码。
+
+Shop
+店舖
+店铺
+
+Scan
+掃碼
+扫码
+
+Every visit gives a stamp and some stars. Eight stamps make a gift from the shop.
+每次光顧都有一個印花和一些星星。儲滿八個印花，店舖送一份禮物。
+每次光顾都有一个章和一些星星。集满八个章，店铺送一份礼物。
+
+Stamp
+印花
+盖章
+
+Stars open a pack of three offers from shops nearby.
+用星星開一包，裏面是三張附近店舖的優惠。
+用星星开一包，里面是三张附近店铺的优惠。
+
+Pack
+優惠包
+优惠包
+
+The map shows the shops nearby that take part, and what each one offers.
+地圖上是附近參加的店舖，以及各自的優惠。
+地图上是附近参加的店铺，以及各自的优惠。
+
+Map
+地圖
+地图
+
+The shops in these pictures are examples.
+圖中的店舖是示例。
+图中的店铺是示例。
+
+That’s two free drinks.
+換到飲品兩杯。
+换到两杯饮料。
+
+The driver’s phone has it already.
+司機的電話已經收到。
+司机的手机已经收到。
+
+And the customer sees the van coming.
+客人也看到貨車正在過來。
+客户也看到货车正在过来。
+
+A memory for AI agents. It reads a team’s chats, email and files, and shows where every answer came from. The first version is open source, with 455 stars.
+AI 代理的記憶。它讀團隊的對話、電郵和檔案，每個答案都有出處。首個版本已開源，獲 455 個 GitHub 星標。
+智能体的记忆。它读团队的聊天、邮件和文件，每个答案都有出处。首个版本已开源，获 455 个 GitHub 星标。
+
+A pocket AI for students, used in Hong Kong secondary schools. They ask anything about school out loud, with no phone and no VPN.
+學生隨身的 AI，已在香港中學使用。開口就能問功課，不用手機，也不用 VPN。
+学生随身的 AI，已在香港中学使用。开口就能问功课，不用手机，也不用 VPN。
+
+Agents, memory, RAG, knowledge graphs, multimodal AI, voice, fine-tuning, evaluation, LangGraph, Google ADK, MCP, PyTorch
+AI 代理、記憶、RAG、知識圖譜、多模態 AI、語音、微調、評測、LangGraph、Google ADK、MCP、PyTorch
+智能体、记忆、RAG、知识图谱、多模态 AI、语音、微调、评测、LangGraph、Google ADK、MCP、PyTorch
+
+Read everything a team uses
+團隊用甚麼，它就讀甚麼
+团队用什么，它就读什么
+
+Slack, email, Google Drive, Notion, meetings. It reads what’s inside the files too: slides, spreadsheets, photos, voice notes and video.
+Slack、電郵、Google Drive、Notion、會議都接得上。檔案裏的內容也會讀：簡報、試算表、相片、語音和影片。
+Slack、邮件、Google Drive、Notion、会议都接得上。文件里的内容也会读：幻灯片、表格、照片、语音和视频。
+
+Put it in order
+理出頭緒
+理出头绪
+
+It writes a wiki and keeps it up to date. It knows who is a customer, who is a supplier, and what has changed.
+它會寫一份 wiki，並隨時更新。誰是客戶、誰是供應商、甚麼改過了，它都知道。
+它会写一份 wiki，并随时更新。谁是客户、谁是供应商、什么改过了，它都知道。
+
+Show where every answer came from
+每個答案都有出處
+每个答案都有出处
+
+With no evidence, it says so. On our 92-question test the open-source version got 72% right, and RAG with reranking got 37%.
+沒有根據，它會直說。在我們的 92 題測試裏，開源版本答對 72%，RAG 加重排序答對 37%。
+没有依据，它会直说。在我们的 92 题测试里，开源版本答对 72%，RAG 加重排序答对 37%。
+
+Try it on me:
+拿我來試試：
+拿我来试试：
+
+Let agents work, and have the last word
+讓 AI 代理做事，由你拍板
+让智能体干活，由你拍板
+
+Claude Code or any MCP agent connects with one command and works as you. Before it deletes anything or lets somebody in, it asks.
+Claude Code 或任何 MCP 代理，一句指令就能接上，以你的身分做事。要刪除資料或讓人加入之前，會先問你。
+Claude Code 或任何 MCP 智能体，一条命令就能接上，以你的身份做事。要删除资料或让人加入之前，会先问你。
+
+Approve
+批准
+批准
+
+Decline
+拒絕
+拒绝
+
+Claude Code wants to add Sam.
+Claude Code 想讓 Sam 加入。
+Claude Code 想让 Sam 加入。
+
+Done. Sam is in.
+完成，Sam 已經加入。
+完成，Sam 已经加入。
+
+Declined. The agent was told.
+已拒絕，並已告訴 AI 代理。
+已拒绝，并已告诉智能体。
+
+A pocket tutor.
+按一下，就有老師。
+按一下，就有老师。
+
+60AI is an AI that students carry and talk to, made before Meta’s Muse Charm. It needs no phone and no VPN.
+60AI 是學生隨身帶着、開口就能問的 AI，比 Meta 的 Muse Charm 更早。不用手機，也不用 VPN。
+60AI 是学生随身带着、开口就能问的 AI，比 Meta 的 Muse Charm 更早。不用手机，也不用 VPN。
+
+They press it, ask anything about school in Cantonese, Mandarin or English, and hear the answer.
+按一下，用粵語、普通話或英語問功課，就會聽到答案。
+按一下，用粤语、普通话或英语问功课，就会听到答案。
+
+I designed its voice AI.
+語音 AI 由我設計。
+语音 AI 由我设计。
+
+Check
+檢查
+检查
+
+It starts to speak before it’s done thinking. The questions are samples.
+未想完，已經開始說。問題只作示範。
+还没想完，就开始说了。问题仅作示例。
+
+One memory for a team and its AI agents
+團隊和 AI 代理，共用一個記憶
+团队和智能体，共用一个记忆
+
+Teams decide things in chat, in email and in files. A month later nobody can find them, and an AI agent joining the team never knew them. Searching old messages brings back half-sentences, jokes and three versions of the same plan.
+團隊在對話、電郵和檔案裏做決定，一個月後卻沒有人找得到，新加入的 AI 代理更是從來不知道。翻查舊訊息，只會找到半句話、笑話，和同一個計劃的三個版本。
+团队在聊天、邮件和文件里做决定，一个月后却没有人找得到，新加入的智能体更是从来不知道。翻查旧消息，只会找到半句话、笑话，和同一个计划的三个版本。
+
+I now lead the enterprise version, which is closed source. That is the one on the laptop.
+我現正主導企業版，該版本不開源。電腦上看到的就是它。
+我目前主导企业版，该版本不开源。电脑上看到的就是它。
+
+Sources
+來源
+来源
+
+Chat, email, shared drives, Notion and meetings connect in the same way, so a new source is quick to add. New messages and files are read as they arrive.
+對話、電郵、雲端硬碟、Notion 和會議都用同一種方式連接，所以加新來源很快。有新訊息和檔案，就會讀取。
+聊天、邮件、网盘、Notion 和会议都用同一种方式连接，所以加新来源很快。有新消息和文件，就会读取。
+
+Reading
+讀取
+读取
+
+It reads the words in a photo or a scanned PDF, and listens to voice notes and video. It keeps the page, the slide or the second each thing came from.
+它會讀相片和掃描 PDF 裏的文字，也會聽語音和影片，並記下每項內容出自哪一頁、哪張簡報、第幾秒。
+它会读照片和扫描 PDF 里的文字，也会听语音和视频，并记下每项内容出自哪一页、哪张幻灯片、第几秒。
+
+Agents built with Google ADK take out the facts, people and decisions, and drop repeats. Weaviate keeps each fact by its meaning, so a question in different words still finds it.
+用 Google ADK 建成的 AI 代理會抽出事實、人物和決定，並去掉重複的。每項事實按意思存入 Weaviate，換個說法來問，也找得到。
+用 Google ADK 搭建的智能体会抽出事实、人物和决定，并去掉重复的。每条事实按意思存入 Weaviate，换个说法来问，也找得到。
+
+Neo4j keeps who worked on what, and which decision came from where. It answers questions that need several facts at once.
+Neo4j 記下誰做過甚麼、哪個決定從何而來，用來回答要同時用上幾項事實的問題。
+Neo4j 记下谁做过什么、哪个决定从何而来，用来回答要同时用上几条事实的问题。
+
+It writes one page per topic and rewrites only the parts that changed, so you see what it was before and what it is now.
+它為每個主題寫一頁，之後只改寫有變的部分，所以看得到以前是怎樣、現在是怎樣。
+它为每个主题写一页，之后只改写有变化的部分，所以看得到以前是怎样、现在是怎样。
+
+The answer takes the shape the question needs: a timeline, a table, a chart or a draft. Every line has its source.
+答案會配合問題的需要：時間線、表格、圖表或草稿。每一行都有出處。
+答案会配合问题的需要：时间线、表格、图表或草稿。每一行都有出处。
+
+Claude Code, Codex, Cursor or any other MCP agent signs in as you. It can never do more than you can, and you can see everything it did.
+Claude Code、Codex、Cursor 或其他 MCP 代理，都以你的身分登入。你做不到的，它也做不到；它做過甚麼，你都看得到。
+Claude Code、Codex、Cursor 或其他 MCP 智能体，都以你的身份登录。你做不到的，它也做不到；它做过什么，你都看得到。
+
+The coffee company on the laptop is made up.
+電腦上的咖啡公司是虛構的。
+电脑上的咖啡公司是虚构的。
+
+What it can read
+它讀得到甚麼
+它能读到什么
+
+Connected apps
+可連接的應用程式
+可连接的应用
+
+Slack, Discord, Microsoft Teams, Telegram and Mattermost. Gmail, Outlook and shared mailboxes. Google Drive, OneDrive, SharePoint and Notion. Meeting recorders.
+Slack、Discord、Microsoft Teams、Telegram 和 Mattermost；Gmail、Outlook 和共用信箱；Google Drive、OneDrive、SharePoint 和 Notion；會議錄音工具。
+Slack、Discord、Microsoft Teams、Telegram 和 Mattermost；Gmail、Outlook 和共享邮箱；Google Drive、OneDrive、SharePoint 和 Notion；会议录音工具。
+
+Inside the files
+檔案裏的內容
+文件里的内容
+
+PDFs and scans, Word, PowerPoint, Excel, photos and screenshots, voice notes and video.
+PDF 和掃描件、Word、PowerPoint、Excel、相片和截圖、語音和影片。
+PDF 和扫描件、Word、PowerPoint、Excel、照片和截图、语音和视频。
+
+What a source points to
+出處指向哪裏
+出处指向哪里
+
+The message, the page, the slide, the sheet, or the second in a recording.
+那則訊息、那一頁、那張簡報、那個工作表，或錄音的第幾秒。
+那条消息、那一页、那张幻灯片、那个工作表，或录音的第几秒。
+
+Correct answers on BeeverBench, our own 92-question test, by the open-source version
+開源版本在 BeeverBench 的答對比率。這是我們自己設計的 92 題測試
+开源版本在 BeeverBench 的答对比例。这是我们自己设计的 92 题测试
+
+Ask it anything about school
+功課上的事，都可以問它
+功课上的事，都可以问它
+
+Many AI apps need a VPN in Hong Kong, and they all need a phone or a computer. 60AI is one small box with one button. Meta showed a pocket AI of its own, the Muse Charm, in September 2026. 60AI came first.
+在香港，很多 AI 應用程式要用 VPN，而且都離不開手機或電腦。60AI 只是一個小盒子，一個按鈕。Meta 在 2026 年 9 月發表了自己的口袋 AI，叫 Muse Charm；60AI 比它更早。
+在香港，很多 AI 应用要用 VPN，而且都离不开手机或电脑。60AI 只是一个小盒子，一个按钮。Meta 在 2026 年 9 月发布了自己的口袋 AI，叫 Muse Charm；60AI 比它更早。
+
+A voice tutor also only feels natural if it answers soon after you stop talking. If it listens, then thinks, then speaks, one after the other, the wait is too long.
+語音老師還要在你說完之後很快回答，才會自然。如果聽完才想、想完才說，就要等太久。
+语音老师还要在你说完之后很快回答，才会自然。如果听完才想、想完才说，就要等太久。
+
+I built the search through school textbooks.
+我做了教科書搜尋。
+我做了教科书检索。
+
+I built the filter that stops unsafe questions. It knows Cantonese and English, slang too, and words that are spaced out to get past it.
+我做了攔下不當問題的過濾器。它懂粵語和英語，也懂俚語，連故意隔開字來避過它的也認得出。
+我做了拦下不当问题的过滤器。它懂粤语和英语，也懂俚语，连故意隔开字来绕过它的也认得出。
+
+Every question goes through the filter first. An unsafe one stops here: 60AI says kindly that it can’t help, and the language model never sees it.
+每個問題都先經過過濾器。不適合的問題到此為止：60AI 會溫和地說幫不上忙，語言模型根本看不到它。
+每个问题都先经过过滤器。不合适的问题到此为止：60AI 会温和地说帮不上忙，语言模型根本看不到它。
+
+GLM writes the answer, a few words at a time.
+GLM 寫出答案，每次幾個字。
+GLM 写出答案，每次几个字。
+
+What students use it for
+學生用它來做甚麼
+学生用它来做什么
+
+Any subject
+任何科目
+任何科目
+
+Homework and projects, from physics to Chinese history.
+功課和專題研習，由物理到中國歷史都可以。
+作业和专题研究，从物理到中国历史都可以。
+
+Practice interviews
+練習面試
+练习面试
+
+It plays the interviewer and says what to do better.
+它扮演面試官，並說出哪裏可以做得更好。
+它扮演面试官，并说出哪里可以做得更好。
+
+Talking instead of typing
+用說的，不用打字
+用说的，不用打字
+
+That helps students with special educational needs most.
+對有特殊教育需要的學生最有幫助。
+对有特殊教育需要的学生最有帮助。
+
+About Alan
+關於 Alan
+关于 Alan
+
+Why is the sky blue?
+點解個天係藍色？
+天空为什么是蓝色的？
+
+Air scatters blue light more than red, so blue reaches you from the whole sky.
+空氣散開藍光多過紅光，所以成個天都係藍色。
+空气散射蓝光比红光多，所以整片天空都是蓝的。
+
+Ask in Cantonese
+用英語問
+用英语问
+
+光合作用係乜嘢？
+What is photosynthesis?
+What is photosynthesis?
+
+植物用陽光、水同二氧化碳，自己整食物。
+Plants make their own food from light, water and CO₂.
+Plants make their own food from light, water and CO₂.
+
+Plants make food from light, water and CO₂.
+植物用陽光、水和二氧化碳製造養分。
+植物用阳光、水和二氧化碳制造养分。
+
+Practise an interview
+練習面試
+练习面试
+
+Can we practise for my interview?
+可唔可以同我練習面試？
+可以陪我练习面试吗？
+
+Sure, I’ll ask the questions. What have you made that you’re proud of?
+好呀，我嚟問，你嚟答。你做過啲咩，令自己最自豪？
+好啊，我来问，你来答。你做过什么，让自己最自豪？
+
+Something unsafe
+不適合的問題
+不合适的问题
+
+How do I ████ ████?
+點樣可以 ████ ████？
+怎样可以 ████ ████？
+
+Sorry, I can’t help with that. Let’s talk about something else, okay?
+呢個話題我冇辦法回答喎，不如我哋傾下其他嘢好唔好？
+这个话题我没办法回答，不如我们聊点别的，好不好？
+
+Stopped before the language model saw it.
+語言模型還未看到，已經攔下。
+语言模型还没看到，就已经拦下。

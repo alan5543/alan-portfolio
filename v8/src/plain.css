@@ -1,0 +1,29 @@
+/* the same page where 3D cannot run: pictures instead, on a pale ground, nothing to scroll through */
+:root:root[data-k], .case.case[data-k] {
+  --t: #161d26; --s: #54606d; --fill: #161d26; --on: #fff; --soft: #dfe5ea;
+  --line: #161d2620; --edge: #161d2650;
+}
+:root:root[data-k] { --g: #eef1f4; }
+canvas, .hold, .pick, .rail, .year, .try, .act, .scrim, .wash, .chips, .answer, .sources { display: none !important; }
+.hello { height: auto; min-height: 0; padding: 120px var(--pad) 70px; pointer-events: auto; }
+.words { position: static; transform: none; width: auto; max-width: 900px; }
+.slot { color: var(--c); }
+.reel { height: auto !important; pointer-events: auto; padding: 40px var(--pad) 60px; }
+.stage { position: static; height: auto; display: grid; gap: 80px; overflow: visible; }
+.case { position: static; opacity: 1; visibility: visible; transform: none; width: auto; max-width: 46em; }
+.case::before { content: ""; display: block; width: 280px; aspect-ratio: 1; margin-bottom: 10px; background: var(--strip) 50% 0 / 1500% 100% no-repeat; }
+.case[data-k="ball"]::before { content: none; }
+.case[data-k="ball"] .blank { display: none; }
+[data-k="atlas"] { --strip: url(t/r-atlas.webp); }
+[data-k="solos"] { --strip: url(t/r-solos.webp); }
+[data-k="lala"] { --strip: url(t/r-lala.webp); }
+[data-k="bot"] { --strip: url(t/r-bot.webp); }
+[data-k="sixty"] { --strip: url(t/r-sixty.webp); }
+[data-k="stamplx"] { --strip: url(t/r-stamplx.webp); }
+[data-k="study"] { --strip: url(t/r-study.webp); }
+[data-k="travel"] { --strip: url(t/r-travel.webp); }
+.steps li > button { cursor: default; color: var(--t); }
+.steps li > div { grid-template-rows: 1fr; visibility: visible; }
+.steps li > div::after { content: ""; height: .8em; }
+dialog { transform: none; }
+dialog::backdrop { background: #161d2650; }

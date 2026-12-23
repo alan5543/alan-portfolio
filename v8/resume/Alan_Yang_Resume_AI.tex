@@ -1,0 +1,333 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot,
+    top=1.0cm, % seperation between body and page edge from the top
+    bottom=1.0cm, % seperation between body and page edge from the bottom
+    left=1.5cm, % seperation between body and page edge from the left
+    right=1.5cm, % seperation between body and page edge from the right
+    footskip=0.3cm, % seperation between body and footer
+    % showframe % for debugging 
+]{geometry} % for adjusting page geometry
+
+\usepackage{titlesec} % for customizing section titles
+\usepackage{tabularx} % for making tables with fixed width columns
+\usepackage{array} % tabularx requires this
+\usepackage[dvipsnames]{xcolor} % for coloring text
+\definecolor{primaryColor}{RGB}{16, 52, 96} % deep navy accent
+\definecolor{mutedColor}{RGB}{85, 85, 85} % grey for dates/locations
+\usepackage{enumitem} % for customizing lists
+\usepackage{fontawesome5} % for using icons
+\usepackage{amsmath} % for math
+\usepackage[
+    pdftitle={Alan Yang - Resume},
+    pdfauthor={Alan Yang},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=black
+]{hyperref} % for links, metadata and bookmarks
+\usepackage[pscoord]{eso-pic} % for floating text on the page
+\usepackage{calc} % for calculating lengths
+\usepackage{bookmark} % for bookmarks
+\usepackage{lastpage} % for getting the total number of pages
+\usepackage{changepage} % for one column entries (adjustwidth environment)
+\usepackage{paracol} % for two and three column entries
+\usepackage{ifthen} % for conditional statements
+\usepackage{needspace} % for avoiding page brake right after the section title
+\usepackage{iftex} % check if engine is pdflatex, xetex or luatex
+
+\usepackage{contour}
+
+% Define contour thickness globally (optional, can be adjusted per text as well)
+\contourlength{0.5pt}
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+    \usepackage{charter}
+\else
+    % XeTeX/LuaTeX (local preview): same Charter look via XCharter OpenType
+    \usepackage{fontspec}
+    \setmainfont{XCharter}[Extension=.otf, UprightFont=*-Roman, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic]
+\fi
+
+% Some settings:
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt} % remove space before adjustwidth environment
+\pagestyle{empty} % no header or footer
+\setcounter{secnumdepth}{0} % no section numbering
+\setlength{\parindent}{0pt} % no indentation
+\setlength{\topskip}{0pt} % no top skip
+\setlength{\columnsep}{0.15cm} % set column seperation
+\pagenumbering{gobble} % no page numbering
+
+\titleformat{\section}{\needspace{4\baselineskip}\color{primaryColor}\bfseries\large\scshape}{}{0pt}{}[\vspace{1pt}{\color{primaryColor}\titlerule[0.8pt]}]
+
+\titlespacing{\section}{
+    % left space:
+    -1pt
+}{
+    % top space:
+    0.2 cm
+}{
+    % bottom space:
+    0.2 cm
+} % section title spacing
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$} % custom bullet points
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 15pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights
+
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights for bullet entries
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{
+        0 cm + 0.00001 cm
+    }{
+        0 cm + 0.00001 cm
+    }
+}{
+    \end{adjustwidth}
+} % new environment for one column entries
+
+\newenvironment{twocolentry}[2][]{
+    \needspace{4\baselineskip}\par\addvspace{4pt}
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.3 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft {\color{mutedColor}\secondColumn}
+    \end{paracol}
+    \endonecolentry
+} % new environment for two column entries
+
+\newenvironment{threecolentry}[3][]{
+    \onecolentry
+    \def\thirdColumn{#3}
+    \setcolumnwidth{, \fill, 4.5 cm}
+    \begin{paracol}{3}
+    {\raggedright #2} \switchcolumn
+}{
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for three column entries
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.2}
+}{
+    \par\kern\topsep
+} % new environment for the header
+
+
+% save the original href command in a new command:
+\let\hrefWithoutArrow\href
+
+% new command for external links:
+
+
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+\begin{header}
+    \fontsize{25pt}{25pt}\selectfont \textbf{\color{primaryColor}Alan Yang}
+
+    \vspace{2pt}
+
+    \normalsize Lead AI Engineer \,·\, LLM \& Agentic Systems \,·\, Toronto, ON
+
+    \vspace{2pt}
+
+    \small
+    \hrefWithoutArrow{mailto:kai.y.yang@mail.mcgill.ca}{kai.y.yang@mail.mcgill.ca} \,|\,
+    \hrefWithoutArrow{https://github.com/alan5543}{github.com/alan5543} \,|\,
+    \hrefWithoutArrow{https://linkedin.com/in/alanyang514}{linkedin.com/in/alanyang514} \,|\,
+    \hrefWithoutArrow{https://alanyang.pages.dev}{alanyang.pages.dev}
+\end{header}
+
+    \vspace{3pt}
+
+    % ===================== Summary =====================
+    \section{Summary}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Lead AI Engineer who turns LLM research into products people use: \textbf{Beever Atlas}, an open-source agent memory platform (455 GitHub stars); \textbf{60AI}, a Cantonese voice tutor deployed in Hong Kong secondary schools; and \textbf{Stamplx}, a loyalty platform on live trial in Hong Kong stores
+            \item Specializes in \textbf{agentic memory, RAG, and LLM evaluation}; \textbf{M.Sc.\ Computer Science, McGill (3.92 GPA)}, with LLM fine-tuning research presented at Mila
+        \end{highlights}
+    \end{onecolentry}
+
+    % ===================== Work Experience =====================
+    \section{Work Experience}
+    \begin{twocolentry}{Feb 2026 – Present}
+        \textbf{\href{https://github.com/Beever-AI/beever-atlas}{\color{primaryColor}Beever AI}} \textit{(AI Research Lab of Votee AI)}
+    \end{twocolentry}
+    \begin{onecolentry}
+    \textit{Lead AI Engineer \hfill {\color{mutedColor}Toronto, ON}}
+        \begin{highlights}
+            \item Lead \textbf{Beever Atlas}, an agentic memory layer and knowledge base that distills team chats and documents into a cited, self-updating wiki; authored \textbf{573 of 678 commits} in the open-source release (\textbf{455 GitHub stars}, announced on PR Newswire and Yahoo Finance, showcased at Toronto Tech Week 2026); now leading its enterprise version
+            \item Designed \textbf{BeeverBench}, an in-house 92-question eval suite, on which Atlas nearly doubled a reranked-RAG baseline (\textbf{72\% vs.\ 37\%}) and pulled further ahead on multi-hop questions (\textbf{67\% vs.\ 10\%})
+            \item Designed a \textbf{multi-agent ingestion pipeline (Google ADK)} that extracts facts, entities, and relationships from 15+ sources (Slack, Teams, Gmail, Google Drive, Notion) into vector (Weaviate), graph (Neo4j), and wiki memory
+            \item Built \textbf{hybrid retrieval} (wiki navigation, vector + keyword search, GraphRAG, reranking) that answers with citations and abstains when evidence is missing
+            \item Built \textbf{permission-aware memory} with per-fact ACLs mirroring each source's sharing rules; no leaks in adversarial tests
+            \item Published an \textbf{MCP server} that gives Claude Code, Cursor, and other agents access to the same memory
+        \end{highlights}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Jan 2026 – Present}
+        \textbf{\href{https://www.stamplx.com/en}{\color{primaryColor}Stamplx}}
+    \end{twocolentry}
+    \begin{onecolentry}
+    \textit{Co-Founder \& CTO \hfill {\color{mutedColor}Hong Kong (Remote)}}
+        \begin{highlights}
+            \item As sole engineer, took a paperless loyalty platform for small businesses from zero to a \textbf{live trial in Hong Kong stores}, with apps for iOS, Android, iPad, and web (React Native, Expo, TypeScript); App Store release coming soon
+            \item Built \textbf{AI partner matching} for cross-merchant collaborations: a deterministic 5-signal ranker plus LLM-written pitches (\mbox{Claude API}), schema-validated with graceful fallback
+            \item Built an \textbf{agentic workflow} that let one engineer own four platforms: parallel Claude Code agents in isolated git worktrees, with \textbf{$\sim$3,400 automated tests} as merge gates
+        \end{highlights}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Aug 2024 – Jan 2025}
+        \textbf{\href{https://www.mcgill.ca/}{\color{primaryColor}McGill University}}
+    \end{twocolentry}
+    \begin{onecolentry}
+    \textit{Research Assistant (LLM Research) \hfill {\color{mutedColor}Montreal, QC}}
+        \begin{highlights}
+            \item Led \textbf{\href{https://github.com/alan5543/BotOrNot}{BotOrNot}}, a red-teaming study of GPT-4o as a bot detector: fine-tuned Phi-3.5-mini (3.8B) on 100k tweets and added linguistic post-processing, raising evasion from \textbf{4\% to 34\%}
+            \item Showed how often a cheap small model can slip past a state-of-the-art detector, tested the effect of RAG over live news, and presented the poster at \textbf{Mila}
+        \end{highlights}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Jun 2022 – Jul 2023}
+        \textbf{\href{https://play.google.com/store/apps/details?id=com.lalamove.global.driver.sea}{\color{primaryColor}Lalamove}}
+    \end{twocolentry}
+    \begin{onecolentry}
+    \textit{Mobile Software Engineer \hfill {\color{mutedColor}Hong Kong}}
+        \begin{highlights}
+            \item Built the \textbf{end-to-end ML pipeline} behind ``Sticker Camera'' driver validation, from real-time camera and sensor data to the check itself, in an Android Driver app used across \textbf{20+ markets}
+            \item \textbf{Cut crash rates by 30\%} and raised unit test coverage to \textbf{85\%} by leading the app's Java-to-Kotlin refactor with MVVM
+        \end{highlights}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Sep 2021 – May 2022}
+        \textbf{\href{https://play.google.com/store/apps/details?id=hk.com.solos.airgo}{\color{primaryColor}Solos Technology Limited}}
+    \end{twocolentry}
+    \begin{onecolentry}
+    \textit{Machine Learning Engineer \hfill {\color{mutedColor}Hong Kong}}
+        \begin{highlights}
+            \item Led a 4-person AI and firmware team to deliver the company's first public smart glasses demo at \textbf{CES 2022}
+            \item Built the \textbf{Solos AirGo smart glasses app} from scratch, with Swift and Kotlin Bluetooth plugins; live on Google Play
+            \item Trained a \textbf{CNN on IMU sensor data} for the smart glasses ``AI Coach'', reaching 80\% accuracy in real-time posture classification and step counting
+            \item Evaluated quantized on-device ASR and neural MT models to scope the \textbf{real-time translation} roadmap
+        \end{highlights}
+    \end{onecolentry}
+
+    % ===================== Key Projects =====================
+    \section{Key Projects}
+    \begin{twocolentry}{2025 – 2026}
+        \textbf{\color{primaryColor}EduMate} \textit{-- AI Architect, with 60pins HK}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Architected the voice AI behind \textbf{60AI}, a pocket-sized learning device \textbf{deployed in Hong Kong secondary schools}: students press to talk and hear answers in Cantonese, Mandarin, or English, on a pluggable ASR $\rightarrow$ LLM $\rightarrow$ TTS pipeline (SenseVoice, GLM, MiniMax)
+            \item Cut \textbf{voice latency} with streamed LLM-to-TTS output, an overlapping parallel pipeline, fast models, and server tuning; built \textbf{textbook RAG} and an \textbf{MCP tool layer} with student-safety filtering
+        \end{highlights}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Feb 2026 – Mar 2026}
+        \textbf{\color{primaryColor}ContentFarm} \textit{-- Multi-Agent Video Studio}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Built a \textbf{LangGraph} system of 6 specialized agents (research, story, script, storyboard, generation, assembly) that turns an idea into a publish-ready video, with 3 human-in-the-loop checkpoints
+        \end{highlights}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Jun 2025 – Nov 2025}
+        \textbf{\href{https://github.com/alan5543/TelegramTravelAgent}{\color{primaryColor}Telegram Travel Agent}} \textit{-- Multi-Agent System}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Built a travel planner where a Gemini orchestrator routes to \textbf{4 sub-agents backed by 7 MCP servers} (flights, Airbnb, attractions, currency), re-running only affected agents on follow-ups
+        \end{highlights}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Apr 2024 – Jun 2024}
+        \textbf{\href{https://github.com/alan5543/phi-2-tuning}{\color{primaryColor}FLAN-Phi-2}} \textit{-- LLM Instruction Tuning}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Applied symbol and instruction tuning to Phi-2 (2.7B) with \textbf{QLoRA}, reaching Mistral-7B-Instruct-level results on in-context learning, flipped-label, and algorithmic benchmarks with under 40\% of the parameters
+        \end{highlights}
+    \end{onecolentry}
+
+    % ===================== Education =====================
+    \section{Education}
+    \begin{twocolentry}{Aug 2023 – Feb 2025}
+        \textbf{\href{https://www.mcgill.ca/}{\color{primaryColor}McGill University}} -- \textit{M.Sc.\ in Computer Science, GPA 3.92/4.0}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Graduate LLM coursework (COMP 545, LING 782) under Prof.\ Siva Reddy, Grade A
+        \end{highlights}
+    \end{onecolentry}
+    \begin{twocolentry}{Sep 2018 – Jun 2022}
+        \textbf{\href{https://www.cityu.edu.hk/}{\color{primaryColor}City University of Hong Kong}} -- \textit{B.Eng.\ (Hons) Information Engineering, GPA 3.83/4.30}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item First Class Honours, ranked 2/80; HKSAR Outstanding Scholarship (2020–2022); Dean's List in four semesters; Honorary Mention Prize for the Final Year Project
+        \end{highlights}
+    \end{onecolentry}
+
+    % ===================== Skills =====================
+    \section{Skills}
+    \begin{onecolentry}
+        \textbf{LLM \& Agents:} Google ADK, LangGraph, MCP, RAG/GraphRAG, embeddings, rerankers, SFT/QLoRA, LLM evals
+    \end{onecolentry}
+    \vspace{0.12 cm}
+    \begin{onecolentry}
+        \textbf{Models \& ML:} Claude, Gemini, OpenAI, Phi, voice AI (VAD, ASR, TTS), PyTorch, Hugging Face, scikit-learn, NLTK
+    \end{onecolentry}
+    \vspace{0.12 cm}
+    \begin{onecolentry}
+        \textbf{Data:} Weaviate, Neo4j, MongoDB, PostgreSQL, Redis, ChromaDB
+    \end{onecolentry}
+    \vspace{0.12 cm}
+    \begin{onecolentry}
+        \textbf{Engineering:} Python, TypeScript, FastAPI, React, React Native, Node.js, Docker, AWS, GitHub Actions, Claude Code
+    \end{onecolentry}
+    \vspace{0.12 cm}
+    \begin{onecolentry}
+        \textbf{Languages:} English (fluent), Cantonese (native), Mandarin (native)
+    \end{onecolentry}
+\end{document}

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en" data-k="atlas">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alan Yang, AI Engineer in Toronto</title>
+<meta name="description" content="Alan Yang is an AI engineer in Toronto. Lead AI engineer at Beever AI, co-founder and CTO of Stamplx.">
+<meta property="og:type" content="website"><meta property="og:title" content="Alan Yang, AI Engineer in Toronto"><meta property="og:description" content="I build the AI and the product around it, so people can actually use it."><!--address--><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1557c0">
+<link rel="icon" type="image/svg+xml" href="t/icon.svg"><link rel="icon" type="image/png" sizes="96x96" href="t/icon.png"><link rel="apple-touch-icon" href="t/touch.png">
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>early = fetch(new URL("m/laptop.glb", document.querySelector("link[rel=stylesheet]").href)).then((r) => (r.ok ? r.arrayBuffer() : null)).catch(() => null)</script>
+<!--alternates-->
+<link rel="modulepreload" href="film.js"><link rel="preload" as="image" crossorigin href="t/laptop.webp" media="(min-width: 700px)"><link rel="preload" as="image" crossorigin href="t/laptop-s.webp" media="(max-width: 699px)">
+<noscript><link rel="stylesheet" href="plain.css"><style>dialog { display: block; position: static; width: auto; max-width: 60em; height: auto; } .shut, .how, .tell { display: none; }</style></noscript>
+<script>/* when 3D cannot start, the same page without it */
+function plain() { const r = document.documentElement, $ = (q, e = document) => [...e.querySelectorAll(q)]; if (r.classList.contains("no3d")) return; r.classList.add("no3d"); const l = document.createElement("link"); l.rel = "stylesheet"; l.href = $("link[rel=stylesheet]")[0].href.replace("style.css", "plain.css"); document.head.append(l); $("[data-open]").forEach((a) => (a.onclick = (e) => { e.preventDefault(); $(a.getAttribute("href"))[0].showModal() })); $("dialog").forEach((d) => { $(".shut", d)[0].onclick = () => d.close(); $(".how button", d).forEach((b, i, all) => { b.onclick = () => { all.forEach((o) => o.setAttribute("aria-pressed", o === b)); $(".tell", d)[0].textContent = b.dataset.t }; if (!i) b.onclick() }) }) }
+</script>
+<body>
+<a class="skip" href="#about">Skip to the short version</a>
+<div class="wash" data-k="atlas" aria-hidden="true"></div><div class="wash" data-k="atlas" aria-hidden="true"></div>
+<div class="scrim" aria-hidden="true"></div>
+<canvas aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="me" href="#hello">Alan Yang</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#research">Research</a><a href="https://github.com/alan5543" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/alanyang514" target="_blank" rel="noopener">LinkedIn</a><a class="cta" href="resume/Alan_Yang_Resume_AI.pdf" target="_blank" rel="noopener">Résumé</a><!--language--></nav>
+</header>
+
+<button class="hold" type="button" aria-pressed="false" aria-label="Pause the movement"><i></i></button>
+
+<main>
+  <section class="hello" id="hello" aria-labelledby="h-hello">
+    <div class="words">
+      <p class="who"><span class="bust"><img fetchpriority="high" src="t/alan-s.webp" alt="" width="440" height="530"></span><span><b>Alan Yang</b><br>AI Engineer, Toronto</span></p>
+      <h1 id="h-hello"><span class="sr">I put AI into team memory, local shops, a pocket tutor, Lalamove and smart glasses.</span><span class="big" aria-hidden="true">I put AI into <span class="slot"><i>team memory.</i></span></span></h1>
+      <p class="say">I build the AI and the product around it, so people can actually use it.</p>
+      <p class="go"><a class="btn" href="#about">The short version</a><a class="btn line" href="#atlas">The long version</a></p>
+    </div>
+    <div class="pick" role="group" aria-label="Turn to a project"></div>
+  </section>
+
+  <section class="brief" id="about" aria-labelledby="h-about">
+    <div class="intro">
+      <figure class="pic"><img loading="lazy" src="t/alan.webp" width="1100" height="1326" alt="Alan in a graduation gown, smiling and holding a diploma"></figure>
+      <div>
+        <h2 id="h-about" tabindex="-1">The short version</h2>
+        <p class="lead">I’m an AI engineer in Toronto, building products since 2021. I’m lead AI engineer at Beever AI, and co-founder and CTO of a startup, Stamplx.</p>
+        <p>At Beever AI, my full-time job, I lead Beever Atlas, a memory for AI agents. 573 of its 678 open-source commits are mine. At Stamplx I’m the only engineer. I run coding agents side by side, and read every change before it goes in.</p>
+        <p>Before that I led a team of four at Solos, and the move to Kotlin at Lalamove. I studied in Hong Kong, did my master’s at McGill in Montréal, and speak English, Cantonese and Mandarin.</p>
+        <p class="free">I’m open to new roles anywhere, and can start any time.</p>
+        <p class="go"><a class="btn" href="resume/Alan_Yang_Resume_AI.pdf" target="_blank" rel="noopener">Résumé</a><a class="btn line" href="mailto:kai.y.yang@mail.mcgill.ca">Email me</a></p>
+      </div>
+    </div>
+
+    <ul class="list" id="work" aria-label="Projects">
+      <li data-k="atlas" class="main"><div class="pane"></div><div><h3>Beever Atlas</h3><p class="role">Lead AI engineer, Beever AI, 2026 to now</p><p>A memory for AI agents. It reads a team’s chats, email and files, and shows where every answer came from. The first version is open source, with 455 stars.</p><p class="to"><a href="#atlas-details" data-open>Details</a><a href="https://github.com/Beever-AI/beever-atlas" target="_blank" rel="noopener">GitHub</a><a href="https://docs.beever.ai/atlas" target="_blank" rel="noopener">Docs</a></p></div></li>
+      <li data-k="stamplx" class="main"><div class="pane"></div><div><h3>Stamplx</h3><p class="role">Co-founder and CTO, 2026 to now</p><p>One stamp card for every local shop. Shops in Hong Kong are now trying it as their loyalty program.</p><p class="to"><a href="#stamplx-details" data-open>Details</a><a href="https://www.stamplx.com/en/" target="_blank" rel="noopener">Website</a><a href="https://demo.stamplx.com" target="_blank" rel="noopener">Live demo</a></p></div></li>
+      <li data-k="sixty"><div class="pane"></div><div><h3>60AI</h3><p class="role">AI architect, with 60pins, 2025 to 2026</p><p>A pocket AI for students, used in Hong Kong secondary schools. They ask anything about school out loud, with no phone and no VPN.</p><p class="to"><a href="#sixty-details" data-open>Details</a><a href="https://60pins.com/en/product/60gpt-%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd/" target="_blank" rel="noopener">Product page</a></p></div></li>
+      <li data-k="lala"><div class="pane"></div><div><h3>Lalamove</h3><p class="role">Mobile engineer, 2022 to 2023</p><p>The driver app, used in more than 20 markets. I led its move to Kotlin, and crashes fell by 30%.</p><p class="to"><a href="#lala-details" data-open>Details</a><a href="https://play.google.com/store/apps/details?id=com.lalamove.global.driver.sea" target="_blank" rel="noopener">Driver app</a><a href="https://play.google.com/store/apps/details?id=hk.easyvan.app.client" target="_blank" rel="noopener">Customer app</a></p></div></li>
+      <li data-k="solos"><div class="pane"></div><div><h3>Solos</h3><p class="role">Machine learning engineer, 2021 to 2022</p><p>Smart glasses that notice when you slouch. I led the team of four that showed them at CES 2022.</p><p class="to"><a href="#solos-details" data-open>Details</a><a href="https://play.google.com/store/apps/details?id=hk.com.solos.airgo" target="_blank" rel="noopener">Google Play</a></p></div></li>
+      <li data-k="bot"><div class="pane"></div><div><h3>BotOrNot</h3><p class="marks"><img loading="lazy" src="t/mcgill.svg" alt="McGill University" width="102" height="24"><img loading="lazy" src="t/mila.svg" alt="Mila" width="82" height="24"></p><p class="role">Research, McGill University, 2024 to 2025</p><p>I trained a small AI to post like a person. GPT-4o was fooled 34% of the time, up from 4%.</p><p class="to"><a href="#bot-details" data-open>Details</a><a href="https://github.com/alan5543/BotOrNot" target="_blank" rel="noopener">GitHub</a></p></div></li>
+      <li data-k="study"><div class="pane"></div><div><h3>McGill UAsk</h3><p class="role">Design and code, McGill University, 2024</p><p>A question board for McGill’s computer science school. I designed it and wrote all of it, and it runs on McGill’s own server.</p><p class="to"><a href="#study-details" data-open>Details</a><a href="https://mcgill-uask.cs.mcgill.ca/" target="_blank" rel="noopener">Open UAsk</a><a href="https://youtu.be/bel31lMmFdE" target="_blank" rel="noopener">Video</a></p></div></li>
+      <li data-k="travel"><div class="pane"></div><div><h3>Telegram Travel Agent</h3><p class="role">Personal project, 2025</p><p>Say where you want to go, in English, Chinese or Cantonese. One agent plans, four more look for flights, places to stay and things to do.</p><p class="to"><a href="https://github.com/alan5543/TelegramTravelAgent" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/watch?v=trWZnNzofPs" target="_blank" rel="noopener">Video</a></p></div></li>
+    </ul>
+
+    <h3 class="part">The tools change every year. I&nbsp;keep up by building with them.</h3>
+    <ol class="years">
+      <li data-k="solos"><a href="#solos"><b>2021</b><span>A small neural network for smart glasses</span></a></li>
+      <li data-k="lala"><a href="#lala"><b>2022</b><span>Machine learning inside a phone app</span></a></li>
+      <li data-k="study"><a href="#research"><b>2023</b><span>A small language model, trained from scratch</span></a></li>
+      <li data-k="bot"><a href="#bot"><b>2024</b><span>Small models, trained to do one thing well</span></a></li>
+      <li data-k="sixty"><a href="#sixty"><b>2025</b><span>Agents that use tools, and voice AI</span></a></li>
+      <li data-k="atlas"><a href="#atlas"><b>2026</b><span>A memory for agents</span></a></li>
+    </ol>
+
+    <h3 class="part" id="research">Education and research</h3>
+    <div class="degrees">
+      <article class="mc"><img loading="lazy" src="t/mcgill-w.svg" alt="McGill University" width="205" height="48"><p class="top-mark"><b>3.92</b> GPA, out of 4.0</p><h4>M.Sc. in Computer Science</h4><p>Montréal, 2023 to 2025. Courses on large language models with Prof. Siva Reddy, grade A.</p></article>
+      <article class="cu"><img loading="lazy" src="t/cityu.svg" alt="City University of Hong Kong" width="117" height="66"><p class="top-mark"><b>First Class</b> Honours</p><h4>B.Eng. in Information Engineering</h4><p>Hong Kong, 2018 to 2022. Second of 80. HKSAR Outstanding Scholarship, Dean’s List in four semesters.</p></article>
+    </div>
+    <ol class="papers">
+      <li><span>2026</span><div><h4>BeeverBench</h4><p>92 questions that check whether an AI remembers correctly. Beever Atlas gets 72% right, RAG with reranking 37%.</p></div><p class="to"><a href="#atlas-details" data-open>Details</a></p></li>
+      <li><span>2024</span><div><h4>BotOrNot</h4><p>Can a small model pass as a person? GPT-4o took 34% of its posts for a person’s, up from 4%. With Michael Xu, shown as a poster at Mila.</p></div><p class="to"><a href="#bot-details" data-open>Details</a><a href="https://github.com/alan5543/BotOrNot" target="_blank" rel="noopener">GitHub</a><a href="https://huggingface.co/AlanYky/phi-3.5_tweets_instruct" target="_blank" rel="noopener">Model</a></p></li>
+      <li><span>2024</span><div><h4>FLAN-Phi-2</h4><p>Teaching Phi-2, a small model, to follow instructions. It matched Mistral 7B Instruct on our tests, with under 40% of the size. With Michael Xu.</p></div><p class="to"><a href="https://github.com/alan5543/phi-2-tuning" target="_blank" rel="noopener">GitHub</a></p></li>
+      <li><span>2024</span><div><h4>RL algorithm benchmark</h4><p>Four ways for a machine to learn by trial and error, compared on the same control tasks. With Cheryl Wang and Haowei Qiu.</p></div><p class="to"><a href="https://github.com/alan5543/RL-algorithm-benchmark" target="_blank" rel="noopener">GitHub</a></p></li>
+      <li><span>2023</span><div><h4>TinyReview</h4><p>A small language model trained from scratch on 0.96 million book reviews, in five hours on one graphics card. With Michael Xu and Mahsa Massoud.</p></div><p class="to"><a href="https://github.com/alan5543/tinyReview" target="_blank" rel="noopener">GitHub</a></p></li>
+      <li><span>2022</span><div><h4>NewsPoint</h4><p>My final-year project at CityU: a website that sums up a news article and suggests what to read next. It won an Honorary Mention Prize.</p></div><p class="to"><a href="https://github.com/alan5543/FYP-Project" target="_blank" rel="noopener">GitHub</a><a href="https://youtu.be/wFBS9rF1FWI" target="_blank" rel="noopener">Video</a></p></li>
+    </ol>
+
+    <dl class="more">
+      <div><dt>AI</dt><dd>Agents, memory, RAG, knowledge graphs, multimodal AI, voice, fine-tuning, evaluation, LangGraph, Google ADK, MCP, PyTorch</dd></div>
+      <div><dt>Software</dt><dd>Python, TypeScript, React, React Native, Swift, Kotlin, FastAPI, Node.js, PostgreSQL, Neo4j, Docker, AWS</dd></div>
+    </dl>
+    <!--write-->
+    <p class="turnover">Now the long version. Today first, then back to the beginning.</p>
+  </section>
+
+  <section class="reel" id="atlas" aria-label="The long version">
+    <div class="stage">
+      <nav class="rail" aria-label="Chapters"><a href="#atlas"><b>Beever Atlas</b><span>2026</span></a><a href="#stamplx"><b>Stamplx</b><span>2026</span></a><a href="#solos"><b>Solos</b><span>2021</span></a><a href="#lala"><b>Lalamove</b><span>2022</span></a><a href="#study"><b>McGill</b><span>2023</span></a><a href="#bot"><b>BotOrNot</b><span>2024</span></a><a href="#sixty"><b>60AI</b><span>2025</span></a><a href="#ball"><b>Next</b><span>Say hello</span></a></nav>
+      <article class="case" data-k="atlas" aria-labelledby="h-atlas">
+        <p class="when">Beever Atlas, lead AI engineer, 2026 to now</p>
+        <h2 id="h-atlas">Agents need a memory.</h2>
+        <p class="say">An AI agent can plan and write code, then forget what your team decided last week. Beever Atlas gives it something to remember with.</p>
+        <ol class="steps">
+          <li><button type="button" aria-expanded="false"><b>Read everything a team uses</b></button><div><p>Slack, email, Google Drive, Notion, meetings. It reads what’s inside the files too: slides, spreadsheets, photos, voice notes and video.</p></div></li>
+          <li><button type="button" aria-expanded="false"><b>Put it in order</b></button><div><p>It writes a wiki and keeps it up to date. It knows who is a customer, who is a supplier, and what has changed.</p></div></li>
+          <li><button type="button" aria-expanded="false"><b>Show where every answer came from</b></button><div><div><p>With no evidence, it says so. On our 92-question test the open-source version got 72% right, and RAG with reranking got 37%.</p>
+            <p class="chips"><span>Try it on me:</span><button type="button" aria-pressed="false">Has Alan led a team?</button><button type="button" aria-pressed="false">Is the work tested?</button><button type="button" aria-pressed="false">Does Alan play golf?</button></p>
+            <p class="answer" aria-live="polite"></p><p class="sources"></p></div></div></li>
+          <li><button type="button" aria-expanded="false"><b>Let agents work, and have the last word</b></button><div><div><p>Claude Code or any MCP agent connects with one command and works as you. Before it deletes anything or lets somebody in, it asks.</p>
+            <p class="act"><button type="button" class="btn tint" aria-pressed="false">Approve</button><button type="button" class="btn line" aria-pressed="false">Decline</button><span class="said" aria-live="polite">Claude Code wants to add Sam.</span></p></div></div></li>
+        </ol>
+        <p class="go"><a class="btn" href="#atlas-details" data-open>Details</a><a class="btn line" href="https://github.com/Beever-AI/beever-atlas" target="_blank" rel="noopener">GitHub, 455 stars</a></p>
+      </article>
+      <p class="year" aria-hidden="true"></p>
+      <article class="case" data-k="stamplx" aria-labelledby="h-stamplx">
+        <p class="when">Stamplx, co-founder and CTO, 2026 to now</p>
+        <h2 id="h-stamplx">One card for every&nbsp;shop.</h2>
+        <p class="say">I co-founded Stamplx, and I’m its only engineer. Shops in Hong Kong are now trying it as their loyalty program.</p>
+        <ol class="steps">
+          <li><button type="button" aria-expanded="false"><b>Scan, and it’s stamped</b></button><div><div><p>Scan the code at the counter. There is nothing to install, and eight stamps make a gift.</p><p class="act"><button type="button" class="btn tint">Collect a stamp</button><span class="said" aria-live="polite">5 of 8. 3 to go.</span></p></div></div></li>
+          <li><button type="button" aria-expanded="false"><b>Open a pack</b></button><div><div><p>Stamps bring stars, and stars open a pack: three offers from shops nearby. Pick one, and you have somewhere new to go.</p><p class="act"><button type="button" class="btn tint">Open another</button></p></div></div></li>
+          <li><button type="button" aria-expanded="false"><b>Shops help each other</b></button><div><p>Five signals rank which neighbours should team up. Then Claude writes the pitch to the shop owner.</p></div></li>
+        </ol>
+        <p class="go"><a class="btn" href="#stamplx-details" data-open>Details</a><a class="btn line" href="https://www.stamplx.com/en/" target="_blank" rel="noopener">Website</a></p>
+      </article>
+      <article class="case" data-k="solos" aria-labelledby="h-solos">
+        <p class="when">Solos, machine learning engineer, 2021 to 2022</p>
+        <h2 id="h-solos">It started with glasses.</h2>
+        <p class="say">My first job was smart glasses. They had motion sensors inside, so I trained a small neural network to notice when you slouch.</p>
+        <div class="try"><label for="tilt">Tip your head forward</label><input id="tilt" type="range" min="0" max="100" value="0"><p class="said" aria-live="polite">Sitting straight</p><button type="button" class="btn line sensor" aria-pressed="false" hidden>Use my phone’s motion sensor</button><p class="note">On the real pair, my model was right 80% of the time.</p></div>
+        <p class="go"><a class="btn" href="#solos-details" data-open>Details</a><a class="btn line" href="https://play.google.com/store/apps/details?id=hk.com.solos.airgo" target="_blank" rel="noopener">Google Play</a></p>
+      </article>
+      <article class="case" data-k="lala" aria-labelledby="h-lala">
+        <p class="when">Lalamove, mobile engineer, 2022 to 2023</p>
+        <h2 id="h-lala">Then deliveries in 20+&nbsp;markets.</h2>
+        <p class="say">People order in one app, and drivers take the job in another. I worked on the driver app. I built the machine learning behind its Sticker Camera, and led its move to Kotlin. Crashes fell by 30%.</p>
+        <div class="try row"><button type="button" class="btn tint">Place an order</button><p class="said" aria-live="polite">One order, two phones.</p></div>
+        <p class="go"><a class="btn" href="#lala-details" data-open>Details</a><a class="btn line" href="https://play.google.com/store/apps/details?id=com.lalamove.global.driver.sea" target="_blank" rel="noopener">Driver app</a><a class="btn line" href="https://play.google.com/store/apps/details?id=hk.easyvan.app.client" target="_blank" rel="noopener">Customer app</a></p>
+      </article>
+      <article class="case" data-k="study" aria-labelledby="h-study">
+        <p class="when">McGill University, master’s in computer science, 2023 to 2025</p>
+        <h2 id="h-study">Then back to&nbsp;school.</h2>
+        <p class="say">I finished my master’s with a GPA of 3.92 out of 4.0. On the way I designed and built UAsk, a question board for McGill’s computer science school. It runs on McGill’s own server.</p>
+        <div class="try row"><button type="button" class="btn tint">Throw the cap</button><p class="note">My first cap was in Hong Kong: First Class Honours at CityU, second of 80.</p></div>
+        <p class="go"><a class="btn" href="#study-details" data-open>Details</a><a class="btn line" href="https://mcgill-uask.cs.mcgill.ca/" target="_blank" rel="noopener">Open UAsk</a></p>
+      </article>
+      <article class="case" data-k="bot" aria-labelledby="h-bot">
+        <p class="marks"><img loading="lazy" src="t/mcgill.svg" alt="McGill University" width="102" height="24"><img loading="lazy" src="t/mila.svg" alt="Mila" width="82" height="24"></p>
+        <p class="when">BotOrNot, research at McGill, 2024 to 2025</p>
+        <h2 id="h-bot">Who wrote this?</h2>
+        <p class="say">I trained a small AI to post like a person. GPT-4o was fooled 34% of the time, up from 4%. Will you be?</p>
+        <div class="try quiz"><blockquote lang="en">I have an iPhone XR which is pretty good except that there isn’t any way (that i know) how to put my phone on silent mode without having to go through every app/setting one by one.. Any idea? Thanks! :)</blockquote><p class="two"><button type="button" class="btn tint" data-a="person">A person</button><button type="button" class="btn tint" data-a="ai">An AI</button></p><p class="said" tabindex="-1" aria-live="polite">Take a guess.</p>
+          <dl class="pair"><div><dt>The same model, before training</dt><dd><q lang="en">Explore Amsterdam’s charming canals, historic architecture, and vibrant culture…</q></dd><dd class="by">GPT-4o: a bot</dd></div><div><dt>After training, same topic</dt><dd><q lang="en">I’ve been in Amsterdam for almost 8 hours. I still don’t have a hotel. This is not good…</q></dd><dd class="by">GPT-4o: a person</dd></div></dl></div>
+        <p class="go"><a class="btn" href="#bot-details" data-open>Details</a><a class="btn line" href="https://github.com/alan5543/BotOrNot" target="_blank" rel="noopener">GitHub</a></p>
+      </article>
+      <article class="case" data-k="sixty" aria-labelledby="h-sixty">
+        <p class="when">60AI, AI architect, 2025 to 2026</p>
+        <h2 id="h-sixty">A pocket tutor.</h2>
+        <p class="say">60AI is an AI that students carry and talk to, made before Meta’s Muse Charm. It needs no phone and no VPN. <span class="more-room">They press it, ask anything about school in Cantonese, Mandarin or English, and hear the answer.</span> I designed its voice AI.</p>
+        <div class="try talk"><p class="chips"></p><div class="heard" aria-hidden="true"></div><p class="said sr" aria-live="polite"></p><ol class="bars"><li><span>Listen</span><i></i></li><li><span>Check</span><i></i></li><li><span>Think</span><i></i></li><li><span>Speak</span><i></i></li></ol><p class="note">It starts to speak before it’s done thinking. The questions are samples.</p></div>
+        <p class="go"><a class="btn" href="#sixty-details" data-open>Details</a><a class="btn line" href="https://60pins.com/en/product/60gpt-%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd/" target="_blank" rel="noopener">Product page</a></p>
+      </article>
+      <article class="case" data-k="ball" aria-labelledby="h-ball">
+        <p class="when">Next</p>
+        <h2 id="h-ball">What should I put AI into&nbsp;next?</h2>
+        <p class="say">The tools change every year, and I learn the new ones by building with them. When I’m not building, I’m playing basketball. If you have something in mind, fill in the blank.</p>
+        <form class="blank"><label for="blank">I put AI into</label><input id="blank" type="text" maxlength="60" autocomplete="off" spellcheck="false" enterkeyhint="send" placeholder="your idea"><a class="btn" href="mailto:kai.y.yang@mail.mcgill.ca">Email me</a></form>
+        <p class="to"><a href="mailto:kai.y.yang@mail.mcgill.ca">kai.y.yang@mail.mcgill.ca</a><a href="https://linkedin.com/in/alanyang514" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/alan5543" target="_blank" rel="noopener">GitHub</a><a href="resume/Alan_Yang_Resume_AI.pdf" target="_blank" rel="noopener">Résumé</a></p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<dialog id="atlas-details" data-k="atlas" aria-labelledby="d-atlas">
+  <div class="bar"><p>Beever Atlas</p><button type="button" class="shut">Close</button></div>
+  <div class="page">
+    <h2 id="d-atlas" tabindex="-1">One memory for a team and its AI agents</h2>
+    <p class="to"><a href="https://github.com/Beever-AI/beever-atlas" target="_blank" rel="noopener">GitHub</a><a href="https://docs.beever.ai/atlas" target="_blank" rel="noopener">Docs</a><a href="https://glama.ai/mcp/servers/Beever-AI/beever-atlas" target="_blank" rel="noopener">MCP server</a><a href="https://www.prnewswire.com/news-releases/hong-kongs-votee-ai-and-torontos-beever-ai-open-source-beever-atlas--turns-your-telegram-discord-mattermost-microsoft-teams-and-slack-chats-into-a-living-wiki-302766908.html" target="_blank" rel="noopener">Press release</a></p>
+
+    <h3>The problem</h3>
+    <p>Teams decide things in chat, in email and in files. A month later nobody can find them, and an AI agent joining the team never knew them. Searching old messages brings back half-sentences, jokes and three versions of the same plan.</p>
+
+    <h3>My part</h3>
+    <ul class="did">
+      <li>I’m the lead AI engineer. 573 of the 678 commits in the open-source version are mine.</li>
+      <li>I designed the agents that turn messages into facts, and the search that finds them again.</li>
+      <li>I wrote the 92-question test we use to check whether it remembers correctly.</li>
+      <li>I connected it to Claude Code and Cursor, so other agents can use the same memory.</li>
+    </ul>
+    <p>I now lead the enterprise version, which is closed source. That is the one on the laptop.</p>
+
+    <h3 id="how-atlas">How it works</h3>
+    <div class="how" role="group" aria-labelledby="how-atlas">
+      <button type="button" data-s="picker" data-t="Chat, email, shared drives, Notion and meetings connect in the same way, so a new source is quick to add. New messages and files are read as they arrive.">Sources</button>
+      <i></i>
+      <button type="button" data-s="photo" data-t="It reads the words in a photo or a scanned PDF, and listens to voice notes and video. It keeps the page, the slide or the second each thing came from.">Reading</button>
+      <i></i>
+      <span class="two"><button type="button" data-s="memory" data-t="Agents built with Google ADK take out the facts, people and decisions, and drop repeats. Weaviate keeps each fact by its meaning, so a question in different words still finds it.">Facts</button><button type="button" data-s="graph" data-t="Neo4j keeps who worked on what, and which decision came from where. It answers questions that need several facts at once.">Graph</button></span>
+      <i></i>
+      <button type="button" data-s="wiki" data-t="It writes one page per topic and rewrites only the parts that changed, so you see what it was before and what it is now.">Wiki</button>
+      <i></i>
+      <button type="button" data-s="chart" data-t="The answer takes the shape the question needs: a timeline, a table, a chart or a draft. Every line has its source.">Answers</button>
+      <i></i>
+      <button type="button" data-s="consent" data-t="Claude Code, Codex, Cursor or any other MCP agent signs in as you. It can never do more than you can, and you can see everything it did.">Agents</button><p class="tell" aria-live="polite"></p></div>
+    <p class="note">The coffee company on the laptop is made up.</p>
+
+    <h3>What it can read</h3>
+    <dl class="facts">
+      <div><dt>Connected apps</dt><dd>Slack, Discord, Microsoft Teams, Telegram and Mattermost. Gmail, Outlook and shared mailboxes. Google Drive, OneDrive, SharePoint and Notion. Meeting recorders.</dd></div>
+      <div><dt>Inside the files</dt><dd>PDFs and scans, Word, PowerPoint, Excel, photos and screenshots, voice notes and video.</dd></div>
+      <div><dt>What a source points to</dt><dd>The message, the page, the slide, the sheet, or the second in a recording.</dd></div>
+    </dl>
+
+    <h3>Does it work?</h3>
+    <figure class="bench">
+      <figcaption>Correct answers on BeeverBench, our own 92-question test, by the open-source version</figcaption>
+      <table>
+        <thead><tr><th scope="col" class="sr">Questions</th><th scope="col"><i class="a"></i>Beever Atlas</th><th scope="col"><i></i>RAG with reranking</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">All questions</th><td style="--v:72" class="a">72%</td><td style="--v:37">37%</td></tr>
+          <tr><th scope="row">Questions that need several facts</th><td style="--v:67" class="a">67%</td><td style="--v:10">10%</td></tr>
+        </tbody>
+      </table>
+    </figure>
+
+    <h3>Built with</h3>
+    <p>Python and FastAPI, React and TypeScript, Node.js, Google ADK, Weaviate, Neo4j, MongoDB, Redis and Docker.</p>
+    <!--write-->
+  </div>
+</dialog>
+<dialog id="solos-details" data-k="solos" aria-labelledby="d-solos">
+  <div class="bar"><p>Solos</p><button type="button" class="shut">Close</button></div>
+  <div class="page">
+    <h2 id="d-solos" tabindex="-1">Glasses that notice when you slouch</h2>
+    <p class="to"><a href="https://play.google.com/store/apps/details?id=hk.com.solos.airgo" target="_blank" rel="noopener">Google Play</a></p>
+    <h3>The problem</h3>
+    <p>You don’t feel yourself slouching. A pair of glasses moves with your head, so it can tell.</p>
+    <h3>My part</h3>
+    <ul class="did"><li>I built the Solos AirGo phone app from scratch. It’s on Google Play.</li><li>I wrote the Swift and Kotlin code that talks to the glasses over Bluetooth.</li><li>I trained the network that reads the motion sensors.</li><li>I led a team of four, across AI and firmware, to the company’s first public demo of the glasses, at CES 2022.</li></ul>
+    <h3 id="how-solos">How it works</h3>
+    <div class="how" role="group" aria-labelledby="how-solos"><button type="button" data-s="" data-t="Motion sensors in the frame measure how your head moves.">Glasses</button><i></i><button type="button" data-s="" data-t="The readings go to the phone over Bluetooth Low Energy. I wrote that part for both iPhone and Android.">Bluetooth</button><i></i><button type="button" data-s="" data-t="A small convolutional network reads the movement as it happens. It tells good posture from bad, and counts steps.">Model</button><i></i><button type="button" data-s="" data-t="The AI Coach in the app turns that into advice on how you sit and walk.">Coach</button><p class="tell" aria-live="polite"></p></div>
+    <h3>Does it work?</h3>
+    <p>The model told postures apart correctly 80% of the time, in real time.</p>
+    <h3>Built with</h3>
+    <p>Swift, Kotlin, Ionic and Angular, Bluetooth Low Energy, and a convolutional neural network.</p>
+    <!--write-->
+  </div>
+</dialog>
+
+<dialog id="lala-details" data-k="lala" aria-labelledby="d-lala">
+  <div class="bar"><p>Lalamove</p><button type="button" class="shut">Close</button></div>
+  <div class="page">
+    <h2 id="d-lala" tabindex="-1">One order, two apps</h2>
+    <p class="to"><a href="https://play.google.com/store/apps/details?id=com.lalamove.global.driver.sea" target="_blank" rel="noopener">Driver app</a><a href="https://play.google.com/store/apps/details?id=hk.easyvan.app.client" target="_blank" rel="noopener">Customer app</a></p>
+    <h3>The problem</h3>
+    <p>Somebody orders a van in the customer app, and a driver nearby takes the job in the driver app. Drivers take and finish every order there, in more than 20 markets. When it crashes, a delivery waits.</p>
+    <h3>My part</h3>
+    <ul class="did"><li>I worked on the driver app, and led its move from Java to Kotlin.</li><li>I built parts of the order flow and same-day delivery.</li><li>I built the machine learning behind Sticker Camera, from the live camera and sensor data to the check itself. It checks drivers through the phone’s camera.</li><li>I ran workshops for the team on Jetpack Compose and on using machine learning in the app.</li></ul>
+    <h3 id="how-lala">How we cut crashes</h3>
+    <div class="how" role="group" aria-labelledby="how-lala"><button type="button" data-s="0" data-t="Firebase showed us which crashes and slow calls to fix first.">Watch</button><i></i><button type="button" data-s="1" data-t="With MVVM, screens and logic live apart, so each part can be tested alone.">Split</button><i></i><button type="button" data-s="2" data-t="Kotlin makes you handle a missing value before the app runs. In Java, that is a common way to crash.">Rewrite</button><i></i><button type="button" data-s="2" data-t="We added unit tests until they covered 85% of the code.">Test</button><p class="tell" aria-live="polite"></p></div>
+    <p class="note">Both apps are redrawn from their pictures on Google Play. The order is made up.</p>
+    <h3>Did it work?</h3>
+    <p>Crashes fell by 30%.</p>
+    <h3>Built with</h3>
+    <p>Kotlin, Java, MVVM, Firebase Crashlytics and Performance Monitoring.</p>
+    <!--write-->
+  </div>
+</dialog>
+
+<dialog id="study-details" data-k="study" aria-labelledby="d-study">
+  <div class="bar"><p>McGill</p><button type="button" class="shut">Close</button></div>
+  <div class="page">
+    <h2 id="d-study" tabindex="-1">Two degrees and a question board</h2>
+    <p class="to"><a href="https://mcgill-uask.cs.mcgill.ca/" target="_blank" rel="noopener">Open UAsk</a><a href="https://youtu.be/bel31lMmFdE" target="_blank" rel="noopener">Video</a><a href="#research">Research</a></p>
+    <h3>The degrees</h3>
+    <dl class="facts">
+      <div><dt>M.Sc. in Computer Science</dt><dd>McGill University, Montréal, 2023 to 2025. GPA 3.92 out of 4.0. Courses on large language models with Prof. Siva Reddy, grade A.</dd></div>
+      <div><dt>B.Eng. in Information Engineering</dt><dd>City University of Hong Kong, 2018 to 2022. First Class Honours, GPA 3.83 out of 4.3, second of 80.</dd></div>
+      <div><dt>Awards</dt><dd>HKSAR Outstanding Scholarship, 2020 to 2022. Dean’s List in four semesters. Honorary Mention Prize for my final-year project.</dd></div>
+    </dl>
+    <h3>UAsk: the problem</h3>
+    <p>Ed, a question board many courses use, keeps things in order. Slack is quick. A course needs both, and it matters who is a professor, a teaching assistant or a student.</p>
+    <h3>My part</h3>
+    <ul class="did"><li>I designed and built all of it, as my master’s project.</li><li>Students can ask in public, or in private with the people they choose.</li><li>It works on a phone, and has a dark mode.</li></ul>
+    <h3 id="how-study">How it works</h3>
+    <div class="how" role="group" aria-labelledby="how-study"><button type="button" data-s="board" data-t="Every course has its own board. A professor or teaching assistant opens it and shares a code to join.">Course</button><i></i><button type="button" data-s="ask" data-t="A student writes a question. Everybody in the course can see it and reply.">Question</button><i></i><button type="button" data-s="answer" data-t="Only a professor or teaching assistant can mark it as solved, so people know which answer to trust.">Answer</button><i></i><button type="button" data-s="answer" data-t="A WebSocket tells everybody involved the moment something is new.">Notice</button><p class="tell" aria-live="polite"></p></div>
+    <p class="note">The questions on the tablet are samples.</p>
+    <h3>Built with</h3>
+    <p>React and Chakra UI, Node.js, Express, MongoDB and WebSocket.</p>
+    <!--write-->
+  </div>
+</dialog>
+
+<dialog id="bot-details" data-k="bot" aria-labelledby="d-bot">
+  <div class="bar"><p>BotOrNot</p><button type="button" class="shut">Close</button></div>
+  <div class="page">
+    <h2 id="d-bot" tabindex="-1">Can a small AI pass as a person?</h2>
+    <p class="marks"><img loading="lazy" src="t/mcgill.svg" alt="McGill University" width="102" height="24"><img loading="lazy" src="t/mila.svg" alt="Mila" width="82" height="24"></p>
+    <p class="to"><a href="https://github.com/alan5543/BotOrNot" target="_blank" rel="noopener">GitHub</a><a href="https://huggingface.co/AlanYky/phi-3.5_tweets_instruct" target="_blank" rel="noopener">Model</a><a href="https://huggingface.co/datasets/AlanYky/tweets_instruct_100k_1" target="_blank" rel="noopener">Data</a></p>
+    <h3>The problem</h3>
+    <p>Large models are used to catch bots on social networks. We wanted to know how easily a small, cheap model could get past one.</p>
+    <h3>My part</h3>
+    <ul class="did"><li>I led the study at McGill, with Michael Xu.</li><li>I trained Phi-3.5-mini, a small model with 3.8 billion parameters, on 100,000 real tweets.</li><li>We showed the poster at Mila, the AI institute in Montréal.</li></ul>
+    <p>The posts in the story are real ones from our model. I removed the stray quotation marks from the iPhone post, and shortened the two about Amsterdam.</p>
+    <h3 id="how-bot">How it works</h3>
+    <div class="how" role="group" aria-labelledby="how-bot"><button type="button" data-s="" data-t="We took 100,000 tweets and removed names, repeats, and anything too short or too long.">Tweets</button><i></i><button type="button" data-s="" data-t="The small model learned to write a tweet when given a topic.">Training</button><i></i><button type="button" data-s="" data-t="It writes several versions, and we keep the one whose wording is closest to how people write.">Clean-up</button><i></i><button type="button" data-s="" data-t="GPT-4o reads each post and says whether a bot wrote it.">GPT-4o</button><p class="tell" aria-live="polite"></p></div>
+    <h3>Did it work?</h3>
+    <figure class="bench">
+      <figcaption>Posts GPT-4o took for a person’s, out of 250 (100 before training)</figcaption>
+      <table class="one"><thead class="sr"><tr><th scope="col">Written by</th><th scope="col">Taken for a person</th></tr></thead><tbody>
+        <tr><th scope="row">Our model, before training</th><td style="--v:4">4%</td></tr>
+        <tr><th scope="row">After training</th><td style="--v:29">29%</td></tr>
+        <tr><th scope="row">After training and clean-up</th><td style="--v:34" class="a">34%</td></tr>
+        <tr><th scope="row">Real people</th><td style="--v:57">57%</td></tr>
+      </tbody></table>
+    </figure>
+    <p>GPT-4o called 43% of real people bots. We also let the model read the day’s news, but then fewer posts got through, 31%.</p>
+    <h3>Built with</h3>
+    <p>Phi-3.5-mini, PyTorch and Hugging Face, GPT-4o as the judge.</p>
+    <!--write-->
+  </div>
+</dialog>
+
+<dialog id="sixty-details" data-k="sixty" aria-labelledby="d-sixty">
+  <div class="bar"><p>60AI</p><button type="button" class="shut">Close</button></div>
+  <div class="page">
+    <h2 id="d-sixty" tabindex="-1">Ask it anything about school</h2>
+    <p class="to"><a href="https://60pins.com/en/product/60gpt-%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd/" target="_blank" rel="noopener">Product page</a></p>
+    <h3>The problem</h3>
+    <p>Many AI apps need a VPN in Hong Kong, and they all need a phone or a computer. 60AI is one small box with one button. Meta showed a pocket AI of its own, the Muse Charm, in September 2026. 60AI came first.</p>
+    <p>A voice tutor also only feels natural if it answers soon after you stop talking. If it listens, then thinks, then speaks, one after the other, the wait is too long.</p>
+    <h3>My part</h3>
+    <ul class="did"><li>I designed EduMate, the voice AI behind the device.</li><li>I made the steps overlap, so it answers sooner.</li><li>I built the search through school textbooks.</li><li>I built the filter that stops unsafe questions. It knows Cantonese and English, slang too, and words that are spaced out to get past it.</li><li>Each step can be changed for another model in the settings, without new code.</li></ul>
+    <p>It’s used in Hong Kong secondary schools.</p>
+    <h3 id="how-sixty">How it works</h3>
+    <div class="how" role="group" aria-labelledby="how-sixty"><button type="button" data-s="listen" data-t="SenseVoice turns the question into text, in Cantonese, Mandarin or English.">Listen</button><i></i><button type="button" data-s="check" data-t="Every question goes through the filter first. An unsafe one stops here: 60AI says kindly that it can’t help, and the language model never sees it.">Check</button><i></i><button type="button" data-s="think" data-t="It finds the right page in the textbooks first, so the answer fits what the class is learning.">Look up</button><i></i><button type="button" data-s="think" data-t="GLM writes the answer, a few words at a time.">Think</button><i></i><button type="button" data-s="speak" data-t="MiniMax reads the first words aloud while the rest is still being written.">Speak</button><p class="tell" aria-live="polite"></p></div>
+    <h3>What students use it for</h3>
+    <dl class="facts">
+      <div><dt>Any subject</dt><dd>Homework and projects, from physics to Chinese history.</dd></div>
+      <div><dt>Practice interviews</dt><dd>It plays the interviewer and says what to do better.</dd></div>
+      <div><dt>Talking instead of typing</dt><dd>That helps students with special educational needs most.</dd></div>
+    </dl>
+    <h3>Built with</h3>
+    <p>SenseVoice, GLM, MiniMax, textbook search (RAG) and MCP tools.</p>
+    <!--write-->
+  </div>
+</dialog>
+
+<dialog id="stamplx-details" data-k="stamplx" aria-labelledby="d-stamplx">
+  <div class="bar"><p>Stamplx</p><button type="button" class="shut">Close</button></div>
+  <div class="page">
+    <h2 id="d-stamplx" tabindex="-1">A stamp card you can’t lose</h2>
+    <p class="to"><a href="https://www.stamplx.com/en/" target="_blank" rel="noopener">Website</a><a href="https://demo.stamplx.com" target="_blank" rel="noopener">Live demo</a></p>
+    <h3>The problem</h3>
+    <p>Paper stamp cards get lost, and most small shops can’t build an app of their own.</p>
+    <h3>My part</h3>
+    <ul class="did"><li>I’m the CTO and the only engineer.</li><li>I built the customer and shop apps twice. The first was React Native, with 86 screens. The second opens in the browser, so there is nothing to install.</li><li>I built the part that suggests which shops could team up. It ranks them on five signals, then Claude writes the pitch.</li></ul>
+    <h3 id="how-stamplx">How it works</h3>
+    <div class="how" role="group" aria-labelledby="how-stamplx"><button type="button" data-s="till" data-t="The shop types in the amount and shows a code.">Shop</button><i></i><button type="button" data-s="scan" data-t="Each code at the counter works once and keeps changing, so a screenshot is no use.">Scan</button><i></i><button type="button" data-s="card" data-t="Every visit gives a stamp and some stars. Eight stamps make a gift from the shop.">Stamp</button><i></i><button type="button" data-s="pack" data-t="Stars open a pack of three offers from shops nearby.">Pack</button><i></i><button type="button" data-s="map" data-t="The map shows the shops nearby that take part, and what each one offers.">Map</button><p class="tell" aria-live="polite"></p></div>
+    <p class="note">The shops in these pictures are examples.</p>
+    <h3>How one engineer builds it</h3>
+    <ul class="did"><li>I write down what a change should do before any code is written.</li><li>Several Claude Code agents work side by side, each on its own copy of the code.</li><li>The first version had about 3,400 automated tests. A change that broke one didn’t get in.</li><li>I read every change before it goes in.</li></ul>
+    <h3>Built with</h3>
+    <p>TypeScript, React Native and Expo for the first version, Bun, Hono, PostgreSQL and the Claude API.</p>
+    <!--write-->
+  </div>
+</dialog>
+<script type="application/json" id="words">{"hero": [["team memory.", "Lead AI engineer"], ["local shops.", "Co-founder, CTO"], ["a pocket tutor.", "AI architect"], ["Lalamove.", "Mobile engineer"], ["smart glasses.", "ML engineer"]], "screen": {"title": "About Alan", "sources": "Sources", "written": "I wrote these answers. No model is running here.", "ball": "Basketball"}, "ask": [{"q": "Has Alan led a team?", "a": "Yes. I led a team of four at Solos [1] and the move to Kotlin at Lalamove [2]. Now I lead the engineering of Beever Atlas [3].", "s": [["solos", "Team of four, CES 2022"], ["lala", "From Java to Kotlin"], ["atlas", "Lead AI engineer, 2026"]]}, {"q": "Is the work tested?", "a": "Yes. A 92-question test checks Beever Atlas [1]. GPT-4o judged BotOrNot’s posts [2]. The first version of Stamplx had about 3,400 automated tests [3].", "s": [["atlas", "72%, RAG got 37%"], ["bot", "34% taken for a person"], ["stamplx", "About 3,400 tests"]]}, {"q": "Does Alan play golf?", "a": "Nothing here says so. There is a basketball, though [1].", "s": [["ball", "At the end of this page"]]}], "nod": ["Sitting straight", "Leaning forward", "You’re slouching"], "right": ["Right, an AI wrote it.", "GPT-4o thought it was a person."], "wrong": ["It was an AI.", "GPT-4o thought it was a person too."], "back": ["An", "AI."], "agent": ["Claude Code wants to add Sam.", "Done. Sam is in.", "Declined. The agent was told."], "talk": [{"c": "Why is the sky blue?", "q": "Why is the sky blue?", "a": "Air scatters blue light more than red, so blue reaches you from the whole sky."}, {"c": "Ask in Cantonese", "q": "光合作用係乜嘢？", "a": "植物用陽光、水同二氧化碳，自己整食物。", "t": "Plants make food from light, water and CO₂."}, {"c": "Practise an interview", "q": "Can we practise for my interview?", "a": "Sure, I’ll ask the questions. What have you made that you’re proud of?"}, {"c": "Something unsafe", "q": "How do I ████ ████?", "a": "Sorry, I can’t help with that. Let’s talk about something else, okay?", "t": "Stopped before the language model saw it.", "no": 1}], "stamp": ["Collect a stamp", "Start again"], "count": ["{n} of 8.", "{m} to go.", "That’s two free drinks."], "send": ["Email me", "Email me this"], "mail": "Put AI into {x}", "order": ["Place an order", "Take this order", "Start again"], "ordered": ["One order, two phones.", "The driver’s phone has it already.", "And the customer sees the van coming."]}</script>
+<script type="module" src="film.js" onerror="plain()"></script>
